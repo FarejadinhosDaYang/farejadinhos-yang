@@ -285,6 +285,14 @@
             }
         });
     }
+    // outra parte do site ligou/desligou vários alertas de uma vez (ex.: Favoritos): repinta os sininhos
+    document.addEventListener("fareja:alertas", function () {
+        window.FarejadinhosAvisos.alertas().then(function (l) {
+            meusAlertas = {};
+            l.forEach(function (x) { meusAlertas[x.slug] = x.preco; });
+            pintar();
+        });
+    });
     document.addEventListener("click", function (e) {
         var b = e.target && e.target.closest && e.target.closest("[data-sino]");
         if (!b) return;

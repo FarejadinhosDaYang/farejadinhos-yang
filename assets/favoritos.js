@@ -27,11 +27,27 @@
         else l.unshift({ slug: dados.slug, produto: dados.produto || "", preco: dados.preco || "", img: dados.img || "", t: Date.now() });
         gravar(l);
         atualizarTudo();
-        if (i < 0) aviso("❤️ Salvo nos favoritos");
+        vigiar(dados, i < 0);
+        if (i < 0) aviso(avisosLigados() ? "❤️ Salvo · 🔔 a Yang avisa se baixar" : "❤️ Salvo nos favoritos");
         return i < 0;
     }
 
-    window.FarejadinhosFavoritos = { ler: ler, gravar: gravar, tem: tem, alternar: alternar };
+    // 🔔 "avisar quando algum favorito baixar" (ligado na página /favoritos/):
+    // quem ligou ganha o alerta de queda de preço em todo favorito novo, e perde ao tirar
+    var CHAVE_AVISOS = "fareja_fav_avisos";
+    function avisosLigados() { try { return localStorage.getItem(CHAVE_AVISOS) === "1"; } catch (e) { return false; } }
+    function numero(p) {
+        var m = String(p || "").replace(/[^\d,\.]/g, "").match(/[\d\.]+(,\d{1,2})?/);
+        return m ? Number(m[0].replace(/\./g, "").replace(",", ".")) || 0 : 0;
+    }
+    function vigiar(dados, entrou) {
+        var A = window.FarejadinhosAvisos;
+        if (!avisosLigados() || !A || A.suporte() !== "ok" || !dados.slug) return;
+        if (entrou) { var n = numero(dados.preco); if (n > 0) A.avisarQuandoBaixar(dados.slug, n).catch(function () {}); }
+        else A.cancelarAlerta(dados.slug).catch(function () {});
+    }
+
+    window.FarejadinhosFavoritos = { ler: ler, gravar: gravar, tem: tem, alternar: alternar, avisosLigados: avisosLigados, numero: numero, CHAVE_AVISOS: CHAVE_AVISOS };
 
     // ---------- estilo ----------
     var css = document.createElement("style");

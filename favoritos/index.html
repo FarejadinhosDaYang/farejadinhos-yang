@@ -41,6 +41,13 @@ h1{font:800 30px/1.1 'Baloo 2',sans-serif;margin:6px 0 4px}
 .vazio a{display:inline-block;background:var(--red);color:#fff;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:12px}
 .obs{margin-top:18px;font-size:12px;color:var(--muted);text-align:center;line-height:1.6}
 .obs a{color:var(--red-dark)}
+.avisos-fav{display:flex;align-items:center;gap:12px;background:#fff;border:2px solid var(--orange);border-radius:16px;padding:12px 14px;margin:0 0 14px;box-shadow:0 4px 14px rgba(43,27,18,.06)}
+.avisos-fav .ic{font-size:26px}
+.avisos-fav .tx{flex:1;font-size:13.5px;line-height:1.4;color:var(--ink)}
+.avisos-fav .tx b{display:block;font-size:15px}
+.avisos-fav button{font:700 14px 'Work Sans',sans-serif;border:0;border-radius:12px;padding:10px 14px;background:var(--orange);color:#fff;cursor:pointer;white-space:nowrap}
+.avisos-fav.on{border-color:var(--green);background:#F2FAF4}
+.avisos-fav.on button{background:#fff;color:var(--muted);border:1.5px solid var(--line)}
 @media(max-width:480px){.fav{grid-template-columns:80px 1fr;gap:10px}.fav img{width:80px;height:80px}}
 </style>
 </head>
@@ -49,6 +56,7 @@ h1{font:800 30px/1.1 'Baloo 2',sans-serif;margin:6px 0 4px}
 <div class="wrap">
 <h1>❤️ Meus favoritos</h1>
 <p class="sub" id="sub">As ofertas que você salvou, com o preço de agora.</p>
+<div class="avisos-fav" id="avisosFav" hidden></div>
 <div class="lista" id="lista"></div>
 <p class="obs">Os favoritos ficam guardados só neste celular/navegador — não precisa de cadastro.<br>
 Os links das lojas são de afiliado: você paga o mesmo preço e a Yang ganha uma pequena comissão.
@@ -114,11 +122,65 @@ Os links das lojas são de afiliado: você paga o mesmo preço e a Yang ganha um
         }).join("");
     }
 
+    // ---------- 🔔 avisar quando algum favorito baixar ----------
+    const caixa = document.getElementById("avisosFav");
+    const ligado = () => FarejadinhosFavoritos.avisosLigados();
+    const marcar = v => { try { v ? localStorage.setItem(FarejadinhosFavoritos.CHAVE_AVISOS, "1") : localStorage.removeItem(FarejadinhosFavoritos.CHAVE_AVISOS); } catch(e){} };
+    const precoDe = f => { const o = noAr[f.slug]; return (o && num(o.preco)) || FarejadinhosFavoritos.numero(f.preco); };
+    function caixaAvisos(){
+        const A = window.FarejadinhosAvisos;
+        if(!A || !favs().length){ caixa.hidden = true; return; }
+        const sup = A.suporte();
+        caixa.hidden = false;
+        if(sup === "ios"){
+            caixa.className = "avisos-fav";
+            caixa.innerHTML = `<span class="ic">🔔</span><div class="tx"><b>Quer saber quando baixar?</b>No iPhone, toque em <b style="display:inline">Compartilhar → Adicionar à Tela de Início</b> e abra o site por lá pra ligar os avisos.</div>`;
+            return;
+        }
+        if(sup !== "ok"){ caixa.hidden = true; return; }
+        const on = ligado();
+        caixa.className = "avisos-fav" + (on ? " on" : "");
+        caixa.innerHTML = on
+            ? `<span class="ic">✅</span><div class="tx"><b>Avisos ligados</b>A Yang te manda uma notificação quando algum favorito baixar de preço.</div><button type="button" data-av="off">Desligar</button>`
+            : `<span class="ic">🔔</span><div class="tx"><b>Avisar quando baixar</b>Receba uma notificação quando qualquer favorito ficar mais barato.</div><button type="button" data-av="on">Ativar avisos</button>`;
+    }
+    async function ligarTodos(){
+        const A = window.FarejadinhosAvisos, l = favs().filter(f => noAr[f.slug] && precoDe(f) > 0);
+        if(!l.length) return;
+        await A.avisarQuandoBaixar(l[0].slug, precoDe(l[0]));        // o 1º pede a permissão do celular
+        await Promise.all(l.slice(1).map(f => A.avisarQuandoBaixar(f.slug, precoDe(f)).catch(() => null)));
+    }
+    caixa.addEventListener("click", async e => {
+        const b = e.target.closest("[data-av]");
+        if(!b) return;
+        b.disabled = true; b.textContent = "…";
+        try{
+            if(b.dataset.av === "on"){ await ligarTodos(); marcar(true); }
+            else { await Promise.all(favs().map(f => FarejadinhosAvisos.cancelarAlerta(f.slug).catch(() => null))); marcar(false); }
+        }catch(err){
+            alert(/negad|denied|permiss/i.test(String(err && err.message)) ? "As notificações estão bloqueadas neste navegador. Libere nas configurações do site e tente de novo." : "Não deu pra ligar agora. Tenta de novo daqui a pouco.");
+        }
+        caixaAvisos();
+        if(window.FarejadinhosAvisos) FarejadinhosAvisos.alertas().then(() => document.dispatchEvent(new Event("fareja:alertas")));
+    });
+    // quem já ligou: confere se algum favorito ficou sem alerta (salvo em outro aparelho/aba antes de carregar)
+    function sincronizar(){
+        const A = window.FarejadinhosAvisos;
+        if(!A || !ligado() || A.suporte() !== "ok") return;
+        A.alertas().then(tem => {
+            const ja = new Set((tem || []).map(a => a.slug));
+            favs().filter(f => noAr[f.slug] && !ja.has(f.slug) && precoDe(f) > 0)
+                  .forEach(f => A.avisarQuandoBaixar(f.slug, precoDe(f)).catch(() => null));
+        });
+    }
+    function quandoAvisos(fn){ window.FarejadinhosAvisos ? fn() : document.addEventListener("fareja:avisos", fn, { once: true }); }
+
     lista.addEventListener("click", e => {
         const b = e.target.closest("[data-tirar]");
         if(!b) return;
         const l = favs().filter(f => f.slug !== b.dataset.tirar);
         FarejadinhosFavoritos.gravar(l);
+        if(ligado() && window.FarejadinhosAvisos) FarejadinhosAvisos.cancelarAlerta(b.dataset.tirar).catch(() => null);
         desenhar();
         const a = document.querySelector(".fav-topo");
         if(a) a.innerHTML = "❤️ Favoritos" + (l.length ? "<b>" + l.length + "</b>" : "");
@@ -135,7 +197,8 @@ Os links das lojas são de afiliado: você paga o mesmo preço e a Yang ganha um
             visiveis.forEach(o => { noAr[o.slug] = V.comMelhorAnuncio ? V.comMelhorAnuncio(o) : o; });
             carregado = true;
             desenhar();
-        }).catch(() => { carregado = true; desenhar(); });
+            quandoAvisos(() => { caixaAvisos(); sincronizar(); });
+        }).catch(() => { carregado = true; desenhar(); quandoAvisos(caixaAvisos); });
     }
     comecar();
 })();

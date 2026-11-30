@@ -84,7 +84,7 @@ window.farejaIconesExtras();
     // ❤️ favoritos (coração nos cards, na página da oferta e atalho no topo)
     if (!/\/painel\//.test(location.pathname)) {
         var fv = document.createElement("script");
-        fv.src = base + "assets/favoritos.js?v=1";
+        fv.src = base + "assets/favoritos.js?v=2";
         fv.setAttribute("data-base", base);
         document.head.appendChild(fv);
     }
@@ -344,7 +344,7 @@ window.farejaIconesExtras();
     var base = (eu && eu.getAttribute("data-base")) || "";
     if (/\/painel\//.test(location.pathname)) return;
     var s = document.createElement("script");
-    s.src = base + "assets/avisos-push.js";
+    s.src = base + "assets/avisos-push.js?v=2";
     s.defer = true;
     document.head.appendChild(s);
 })();
