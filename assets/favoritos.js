@@ -154,8 +154,9 @@
             a = document.createElement("a");
             a.className = "fav-topo";
             a.href = base + "favoritos/";
-            var ref = nav.children[1] || null;
-            nav.insertBefore(a, ref);
+            // logo depois de "🎁 Presentes" (ou de "Ofertas do dia")
+            var depois = nav.querySelector('a[href$="presentes/"]') || nav.querySelector("a.destaque");
+            nav.insertBefore(a, depois ? depois.nextSibling : null);
         }
         var n = ler().length;
         a.innerHTML = "❤️ Favoritos" + (n ? "<b>" + n + "</b>" : "");

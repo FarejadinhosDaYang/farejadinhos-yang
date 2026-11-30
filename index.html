@@ -95,6 +95,15 @@ h1,h2,h3,.brand{
 
 /* três "papéis" diferentes, um por slide */
 .hero-slide.s-marca{ background:var(--red); color:var(--cream-2); }
+.hero-slide.s-presentes{ background:linear-gradient(135deg,#145A2B,#1E7B3C 60%,#2E8B4A); color:#fff; }
+.s-presentes .hero-texto h2{ color:#fff; }
+.s-presentes .hero-texto h2 .linha:last-child{ color:#FFC94D; }
+.s-presentes .hero-cta{ background:#FFC94D; color:#2B1B12; box-shadow:0 6px 0 #B8862A; }
+.etiquetas-presente{ display:flex; flex-wrap:wrap; gap:10px; align-content:center; justify-content:center; max-width:340px; }
+.etiquetas-presente .tag{ background:#fff; color:#2B1B12; font-weight:700; font-size:15px; text-decoration:none; padding:10px 16px 10px 22px; border-radius:6px 999px 999px 6px; position:relative; box-shadow:0 4px 0 rgba(0,0,0,.18); transform:rotate(-2deg); }
+.etiquetas-presente .tag:nth-child(even){ transform:rotate(2deg); background:#FFF4D6; }
+@media(max-width:700px){ .etiquetas-presente{ gap:7px; max-width:none; } .etiquetas-presente .tag{ font-size:13px; padding:7px 12px 7px 18px; } .etiquetas-presente .tag:nth-child(n+4){ display:none; } }
+.etiquetas-presente .tag::before{ content:""; position:absolute; left:8px; top:50%; width:7px; height:7px; margin-top:-3.5px; border-radius:50%; background:#1E7B3C; }
 .hero-slide.s-conta{ background:var(--cream-2); color:var(--ink); }
 .hero-slide.s-insta{ background:var(--orange); color:var(--ink); }
 
@@ -1068,6 +1077,22 @@ footer a{ color:var(--red-dark); font-weight:600; text-decoration:none; }
 <img src="assets/yang-ilustrada.png" alt="Ilustração da Yang de gorro de urso, na caminha com o patinho de pelúcia" width="532" height="640">
 </picture>
 </figure>
+</section>
+
+<!-- 1b) Guia de presentes (Natal / amigo secreto) -->
+<section class="hero-slide s-presentes" aria-label="Guia de presentes da Yang">
+<div class="hero-texto">
+<h2><span class="linha">Amigo secreto</span><span class="linha">resolvido 🎁</span></h2>
+<p>Diz pra quem é e quanto quer gastar que a Yang fareja o presente certo, com o menor preço que ela achou.</p>
+<a class="hero-cta" href="presentes/?ate=amigo">Achar o presente</a>
+</div>
+<div class="hero-visual etiquetas-presente" aria-hidden="true">
+<a class="tag" href="presentes/?ate=30">até R$ 30</a>
+<a class="tag" href="presentes/?ate=50">até R$ 50</a>
+<a class="tag" href="presentes/?ate=100">até R$ 100</a>
+<a class="tag" href="presentes/?pra=cafe">☕ pra quem ama café</a>
+<a class="tag" href="presentes/?pra=pet">🐾 pra quem tem pet</a>
+</div>
 </section>
 
 <!-- 2) Calculadora: a conta em forma de cupom fiscal -->
