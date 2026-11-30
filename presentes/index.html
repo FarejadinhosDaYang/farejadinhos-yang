@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🎁 Guia de presentes da Yang | Farejadinhos da Yang</title>
+<meta name="description" content="Não sabe o que dar no Natal ou no amigo secreto? Diz pra quem é e quanto quer gastar que a Yang fareja o presente.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Farejadinhos da Yang">
+<meta property="og:title" content="🎁 Guia de presentes da Yang">
+<meta property="og:description" content="Diz pra quem é e quanto quer gastar: a Yang fareja o presente certo.">
+<meta property="og:image" content="../assets/og-padrao.png">
+<link rel="icon" href="../assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/nav.css">
+<link rel="stylesheet" href="../assets/topo.css">
+<style>
+:root{ --red:#E5232E; --red-dark:#C21A24; --orange:#F7941D; --cream:#FDF3E3; --cream-2:#FFFAF1; --ink:#2B1B12; --muted:#8A7563; --line:#F0DFC4; --green:#1E7B3C; --green-dark:#145A2B; --gold:#FFC94D; }
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);font-family:'Work Sans',Arial,sans-serif;color:var(--ink)}
+.wrap{max-width:1100px;margin:auto;padding:18px 16px 50px}
+
+/* topo do guia */
+.capa{position:relative;overflow:hidden;border-radius:22px;padding:26px 22px 22px;color:#fff;
+  background:radial-gradient(circle at 85% 15%,rgba(255,201,77,.35),transparent 40%),linear-gradient(135deg,var(--green-dark),var(--green) 55%,#2E8B4A)}
+.capa::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;
+  background-image:radial-gradient(#fff 1.2px,transparent 1.6px);background-size:26px 26px}
+.capa-linha{position:relative;z-index:1;display:flex;gap:18px;align-items:center}
+.capa img{width:92px;height:92px;border-radius:50%;border:4px solid var(--gold);background:#fff;flex:none}
+.capa h1{font:800 clamp(26px,5vw,40px)/1.02 'Baloo 2',sans-serif;margin:0}
+.capa h1 span{color:var(--gold)}
+.capa p{margin:6px 0 0;font-size:15px;opacity:.95;max-width:560px}
+@media(max-width:560px){.capa{padding:20px 16px 16px}.capa-linha{gap:12px;align-items:flex-start}.capa img{width:60px;height:60px;border-width:3px}.capa p{font-size:14px}}
+.contagem-natal{position:relative;z-index:1;display:inline-block;margin-top:14px;background:rgba(0,0,0,.22);border-radius:999px;padding:6px 12px;font-weight:700;font-size:13px}
+
+/* perguntas */
+.pergunta{margin:22px 0 0}
+.pergunta h2{font:800 20px 'Baloo 2',sans-serif;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.pergunta h2 small{font:500 13px 'Work Sans',sans-serif;color:var(--muted)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+@media(min-width:760px){.chips{flex-wrap:wrap;overflow:visible}}
+.chip{flex:none;display:flex;align-items:center;gap:7px;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:9px 14px;font:600 14px 'Work Sans',sans-serif;cursor:pointer;transition:border-color .15s,background .15s,transform .1s}
+.chip:hover{border-color:var(--orange)}
+.chip:active{transform:scale(.97)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip small{font-size:11.5px;opacity:.65;font-weight:600}
+.chip.amigo{border-color:var(--red);color:var(--red-dark)}
+.chip.amigo[aria-pressed="true"]{background:var(--red);color:#fff}
+
+/* resultado */
+.resultado-topo{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:24px 0 12px;flex-wrap:wrap}
+.resultado-topo h2{font:800 22px 'Baloo 2',sans-serif;margin:0}
+.sortear{border:2px solid var(--ink);background:var(--gold);color:var(--ink);font:700 14px 'Work Sans',sans-serif;border-radius:999px;padding:9px 16px;cursor:pointer;box-shadow:0 2px 0 var(--ink)}
+.sortear:active{transform:translateY(2px);box-shadow:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+@media(max-width:560px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.oferta-card{background:#fff;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 4px 14px rgba(43,27,18,.06)}
+.oferta-card.destaque-sorteio{outline:4px solid var(--gold);outline-offset:-2px;animation:pulo .5s ease}
+@keyframes pulo{40%{transform:scale(1.04)}}
+@media (prefers-reduced-motion:reduce){.oferta-card.destaque-sorteio{animation:none}}
+.card-link{color:inherit;text-decoration:none;display:block;flex:1}
+.img-wrap{position:relative;aspect-ratio:1;background:var(--cream-2)}
+.img-wrap img{width:100%;height:100%;object-fit:contain}
+.badge-desconto{position:absolute;top:8px;right:8px;background:var(--red);color:#fff;font-weight:800;font-size:11px;border-radius:999px;padding:4px 8px}
+.info{padding:10px 12px 4px}
+.info h3{font:600 13.5px/1.3 'Work Sans',sans-serif;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.info .old{font-size:12px;color:var(--muted);text-decoration:line-through;margin-top:4px}
+.info .preco{font:800 19px 'Baloo 2',sans-serif;color:var(--red-dark)}
+.info .preco small{font:600 11px 'Work Sans',sans-serif;color:var(--muted)}
+.acoes-card{padding:6px 12px 12px}
+.pegar-oferta{display:block;text-align:center;background:var(--red);color:#fff;font-weight:700;font-size:13.5px;text-decoration:none;border-radius:10px;padding:9px 6px}
+.pegar-oferta:hover{background:var(--red-dark)}
+.vazio{text-align:center;background:#fff;border:1.5px dashed var(--line);border-radius:16px;padding:26px 18px;color:var(--muted)}
+.vazio button{margin-top:10px}
+.mais{display:block;margin:18px auto 0;border:2px solid var(--ink);background:#fff;border-radius:999px;padding:10px 20px;font:700 14px 'Work Sans',sans-serif;cursor:pointer}
+.mais[hidden]{display:none}
+.dica{margin-top:22px;background:var(--cream-2);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.55}
+.dica b{color:var(--red-dark)}
+.obs{margin-top:18px;font-size:12px;color:var(--muted);text-align:center;line-height:1.6}
+.obs a{color:var(--red-dark)}
+</style>
+</head>
+<body>
+<script src="../assets/topo.js" data-base="../"></script>
+<div class="wrap">
+
+<section class="capa">
+  <div class="capa-linha">
+    <img src="../assets/yang-badge.png" alt="Yang, a mascote farejadora">
+    <div>
+      <h1 id="titulo">Guia de presentes <span>da Yang</span></h1>
+      <p id="subtitulo">Não sabe o que dar? Escolhe pra quem é e quanto quer gastar que a Yang fareja o presente.</p>
+    </div>
+  </div>
+  <div class="contagem-natal" id="contagemNatal" hidden></div>
+</section>
+
+<div class="pergunta">
+  <h2>1. Pra quem é o presente?</h2>
+  <div class="chips" id="chipsPra" role="group" aria-label="Pra quem é o presente"></div>
+</div>
+
+<div class="pergunta">
+  <h2>2. Quanto quer gastar? <small>preço de hoje na loja</small></h2>
+  <div class="chips" id="chipsAte" role="group" aria-label="Quanto quer gastar"></div>
+</div>
+
+<div class="resultado-topo">
+  <h2 id="tituloResultado">🎁 Ideias de presente</h2>
+  <button type="button" class="sortear" id="sortear">🎲 Me surpreende, Yang!</button>
+</div>
+<div class="grid" id="grid"></div>
+<button type="button" class="mais" id="mais" hidden>Ver mais ideias</button>
+
+<div class="dica" id="dica">
+  🐾 <b>Dica da Yang:</b> salva no <b>♡</b> as ideias que você gostou e compara tudo depois em <a href="../favoritos/">Meus favoritos</a>.
+  Quer ser avisado se baixar? Abre a oferta e toca no 🔔.
+</div>
+
+<p class="obs">Os preços mudam o tempo todo na loja — vale sempre o preço de lá. Os links são de afiliado: você paga o mesmo preço e a Yang ganha uma pequena comissão.
+<a href="../avisos/">Avisos e privacidade</a></p>
+</div>
+
+<script src="../assets/nav.js"></script>
+<script src="../assets/categorias-config.js"></script>
+<script src="../assets/vitrine.js"></script>
+<script>
+(function(){
+  // Pra quem é: categorias do site (e palavras do nome) que combinam com cada perfil.
+  // Sem "pra ele/pra ela": cada um gosta do que gosta.
+  const PERFIS = [
+    { id: "", nome: "Tanto faz", ic: "🎁" },
+    { id: "cozinha", nome: "Quem ama cozinhar", ic: "🍳", cats: ["Cozinha", "Eletrodomésticos"] },
+    { id: "cafe", nome: "Viciado(a) em café", ic: "☕", cats: ["Café"] },
+    { id: "cuidar", nome: "Quem ama se cuidar", ic: "💄", cats: ["Beleza", "Skincare"] },
+    { id: "treino", nome: "Quem treina", ic: "🏋️", cats: ["Academia"] },
+    { id: "pet", nome: "Quem tem pet", ic: "🐾", cats: ["Pet"] },
+    { id: "tech", nome: "Fã de tecnologia", ic: "🎧", cats: ["Eletrônicos", "Automação", "Celulares"] },
+    { id: "casa", nome: "Quem ama a casa", ic: "🏠", cats: ["Casa", "Utilidades"] },
+    { id: "ferramentas", nome: "Quem gosta de consertar", ic: "🔧", cats: ["Ferramentas"] },
+    { id: "moda", nome: "Quem ama moda", ic: "👜", cats: ["Moda"] }
+  ];
+  const FAIXAS = [
+    { id: "", nome: "Qualquer valor", min: 0, max: Infinity },
+    { id: "amigo", nome: "🎁 Amigo secreto", min: 15, max: 60, amigo: true },
+    { id: "30", nome: "Até R$ 30", min: 0, max: 30 },
+    { id: "50", nome: "Até R$ 50", min: 0, max: 50 },
+    { id: "100", nome: "Até R$ 100", min: 0, max: 100 },
+    { id: "200", nome: "Até R$ 200", min: 0, max: 200 },
+    { id: "mais", nome: "Caprichado (+R$ 200)", min: 200, max: 2500 }
+  ];
+  // não são presente: enfeite de Natal, peça de reposição, coisa de piscina, celular caro…
+  const FORA_CATS = ["Natal", "Piscina"];
+  const FORA_NOME = /pel[ií]cula|capinha|capa (de |para )?celular|refil|reposi[cç][aã]o|cabo usb|adaptador|resist[eê]ncia|parafuso|bucha|kit de reparo/i;
+
+  const esc = t => { const d = document.createElement("div"); d.textContent = t == null ? "" : t; return d.innerHTML; };
+  const params = new URLSearchParams(location.search);
+  let pra = PERFIS.some(p => p.id === params.get("pra")) ? params.get("pra") : "";
+  let ate = FAIXAS.some(f => f.id === params.get("ate")) ? params.get("ate") : "";
+  let ofertas = [], lista = [], mostrando = 12;
+
+  // ---- Natal: contagem e textos (depois do dia 25 vira guia de presentes pra qualquer ocasião) ----
+  const hoje = new Date();
+  const natal = new Date(hoje.getFullYear(), 11, 25);
+  const ehNatal = hoje.getMonth() === 10 && hoje.getDate() >= 15 || hoje.getMonth() === 11 && hoje.getDate() <= 25;
+  if(ehNatal){
+    document.getElementById("titulo").innerHTML = 'Presentes de Natal <span>da Yang</span> 🎄';
+    document.getElementById("subtitulo").textContent = "Amigo secreto, família, aquele tio difícil… Escolhe pra quem é e quanto quer gastar que a Yang fareja o presente.";
+    const dias = Math.ceil((natal - new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate())) / 86400000);
+    const el = document.getElementById("contagemNatal");
+    el.textContent = dias > 1 ? `🎄 Faltam ${dias} dias pro Natal — compra com tempo pra chegar!` : dias === 1 ? "🎄 Amanhã é Natal!" : "🎄 Feliz Natal!";
+    el.hidden = false;
+    document.title = "🎄 Presentes de Natal da Yang | Farejadinhos da Yang";
+  }
+
+  const preco = o => FarejadinhosVitrine.numeroPreco(o.preco);
+  function desconto(o){
+    const p = preco(o), a = FarejadinhosVitrine.numeroPreco(o.precoAntigo);
+    return p && a && a > p ? Math.round((1 - p / a) * 100) : 0;
+  }
+  function cats(o){ return FarejadinhosVitrine.categoriasDe(o).map(FarejadinhosVitrine.grupoCategoria); }
+  function serve(o, perfil, faixa){
+    const p = preco(o);
+    if(!p || p < faixa.min || p > faixa.max) return false;
+    if(perfil && perfil.cats && !cats(o).some(c => perfil.cats.includes(c))) return false;
+    // celular aparece só em "Fã de tecnologia" e na faixa caprichada
+    if(cats(o).includes("Celulares") && /iphone|galaxy|xiaomi|redmi|motorola|moto g|smartphone/i.test(o.produto) && p > 600) return false;
+    return true;
+  }
+
+  function contar(perfil, faixa){ return ofertas.filter(o => serve(o, perfil, faixa)).length; }
+
+  function montarChips(){
+    const perfil = PERFIS.find(p => p.id === pra), faixa = FAIXAS.find(f => f.id === ate);
+    document.getElementById("chipsPra").innerHTML = PERFIS.map(p => {
+      const n = contar(p, faixa);
+      return `<button type="button" class="chip" data-pra="${p.id}" aria-pressed="${p.id === pra}"${n || p.id === pra ? "" : " hidden"}>${p.ic} ${esc(p.nome)} <small>${n}</small></button>`;
+    }).join("");
+    document.getElementById("chipsAte").innerHTML = FAIXAS.map(f => {
+      const n = contar(perfil, f);
+      return `<button type="button" class="chip${f.amigo ? " amigo" : ""}" data-ate="${f.id}" aria-pressed="${f.id === ate}">${esc(f.nome)} <small>${n}</small></button>`;
+    }).join("");
+  }
+
+  function cardHtml(o){
+    const pagina = `../ofertas/${encodeURIComponent(o.slug)}/`;
+    const link = /^https?:\/\//i.test(o.link || "") ? o.link : pagina;
+    const pct = desconto(o);
+    return `<article class="oferta-card" data-slug="${esc(o.slug)}">
+      <a class="card-link" href="${pagina}">
+        <div class="img-wrap"><img src="${o.imagemUrl ? esc(o.imagemUrl) : "../assets/" + encodeURIComponent(o.imagem || "")}" alt="${esc(o.produto)}" loading="lazy">
+          ${pct >= 5 ? `<div class="badge-desconto">-${pct}%</div>` : ""}</div>
+        <div class="info"><h3>${esc(o.produto)}</h3>
+          ${o.precoAntigo && pct >= 5 ? `<div class="old">${esc(o.precoAntigo)}</div>` : ""}
+          <div class="preco">${o.aPartirDe ? "<small>a partir de</small> " : ""}${esc(o.preco)}</div></div>
+      </a>
+      <div class="acoes-card"><a class="pegar-oferta" href="${esc(link)}"${link === pagina ? "" : ' target="_blank" rel="sponsored noopener"'}>🎁 Pegar oferta</a></div>
+    </article>`;
+  }
+
+  function atualizarUrl(){
+    const u = new URL(location.href);
+    pra ? u.searchParams.set("pra", pra) : u.searchParams.delete("pra");
+    ate ? u.searchParams.set("ate", ate) : u.searchParams.delete("ate");
+    history.replaceState(null, "", u);
+  }
+
+  function aplicar(){
+    const perfil = PERFIS.find(p => p.id === pra), faixa = FAIXAS.find(f => f.id === ate);
+    lista = ofertas.filter(o => serve(o, perfil, faixa));
+    // melhores primeiro: desconto de verdade, depois mais novas; e varia as categorias
+    lista.sort((a, b) => desconto(b) - desconto(a) || FarejadinhosVitrine.dataOrdem(b, hoje) - FarejadinhosVitrine.dataOrdem(a, hoje));
+    lista = misturar(lista);
+    const partes = [];
+    if(perfil && perfil.id) partes.push(perfil.nome.toLowerCase());
+    if(faixa && faixa.id) partes.push(faixa.amigo ? "amigo secreto (R$ 15 a 60)" : faixa.nome.toLowerCase());
+    document.getElementById("tituloResultado").textContent = `🎁 ${lista.length} ideia${lista.length === 1 ? "" : "s"}` + (partes.length ? " · " + partes.join(" · ") : "");
+    mostrando = 12;
+    desenhar();
+    montarChips();
+    atualizarUrl();
+  }
+
+  // não deixa 6 air fryers seguidas: intercala as categorias
+  function misturar(l){
+    const filas = {};
+    l.forEach(o => { const c = cats(o)[0] || "-"; (filas[c] = filas[c] || []).push(o); });
+    const saida = [], chaves = Object.keys(filas);
+    while(saida.length < l.length){
+      chaves.forEach(c => { if(filas[c].length) saida.push(filas[c].shift()); });
+    }
+    return saida;
+  }
+
+  function desenhar(){
+    const grid = document.getElementById("grid");
+    if(!lista.length){
+      grid.innerHTML = `<div class="vazio" style="grid-column:1/-1">A Yang não achou nada nessa combinação 😕<br>
+        <button type="button" class="sortear" data-limpar>Ver todas as ideias</button></div>`;
+      document.getElementById("mais").hidden = true;
+      return;
+    }
+    grid.innerHTML = lista.slice(0, mostrando).map(cardHtml).join("");
+    document.getElementById("mais").hidden = lista.length <= mostrando;
+  }
+
+  document.addEventListener("click", e => {
+    const c = e.target.closest(".chip");
+    if(c){
+      if(c.dataset.pra !== undefined) pra = c.dataset.pra;
+      if(c.dataset.ate !== undefined) ate = c.dataset.ate;
+      aplicar();
+      return;
+    }
+    if(e.target.closest("[data-limpar]")){ pra = ""; ate = ""; aplicar(); }
+  });
+  document.getElementById("mais").addEventListener("click", () => { mostrando += 12; desenhar(); });
+  document.getElementById("sortear").addEventListener("click", () => {
+    if(!lista.length) return;
+    // sorteia uma ideia e põe ela em primeiro, com destaque
+    const i = Math.floor(Math.random() * lista.length);
+    const [o] = lista.splice(i, 1);
+    lista.unshift(o);
+    desenhar();
+    const card = document.querySelector("#grid .oferta-card");
+    card.classList.add("destaque-sorteio");
+    card.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+
+  fetch("../ofertas.json", { cache: "no-store" }).then(r => r.json()).then(todas => {
+    const V = FarejadinhosVitrine;
+    ofertas = V.selecionar(Array.isArray(todas) ? todas : [todas], new Date()).visiveis
+      .map(o => V.comMelhorAnuncio ? V.comMelhorAnuncio(o) : o)
+      .filter(o => !cats(o).some(c => FORA_CATS.includes(c)) && !FORA_NOME.test(o.produto || ""));
+    // tira repetidas (mesma oferta em duas categorias)
+    const vistos = new Set();
+    ofertas = ofertas.filter(o => !vistos.has(o.slug) && vistos.add(o.slug));
+    aplicar();
+  }).catch(() => {
+    document.getElementById("grid").innerHTML = '<div class="vazio" style="grid-column:1/-1">Não deu pra carregar as ofertas agora. Tenta de novo daqui a pouco 🐾</div>';
+  });
+})();
+</script>
+</body>
+</html>

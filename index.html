@@ -885,6 +885,9 @@ h1,h2,h3,.brand{
 .trilho-seta.esq{ left:-12px; }
 .trilho-seta.dir{ right:-12px; }
 .trilho-seta[hidden]{ display:none; }
+.pegados-prateleira .badge-canto{display:none}
+.selo-pegados{position:absolute;left:8px;top:8px;z-index:3;white-space:nowrap;max-width:calc(100% - 56px);overflow:hidden;text-overflow:ellipsis;background:#2B1B12;color:#fff;font:600 11.5px/1 'Work Sans',sans-serif;padding:5px 8px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.selo-pegados b{color:#FFC94D;font-weight:800}
 
 @media(max-width:700px){
     .trilho{ grid-auto-columns:150px; }
@@ -1385,6 +1388,7 @@ async function carregar(){
     montarProvaHero();
     montarPodio();
     montarPrateleiras();
+    montarMaisPegados();
     montarCategorias();
     montarLojas();
     aplicarFiltros();
@@ -1555,7 +1559,13 @@ function montarPrateleiras(){
         });
     });
 
+    ligarTrilhos(container);
+}
+
+function ligarTrilhos(container){
     container.querySelectorAll(".trilho-wrap").forEach(wrap => {
+        if(wrap.dataset.ligado) return;
+        wrap.dataset.ligado = "1";
         const trilho = wrap.querySelector(".trilho");
         const esq = wrap.querySelector(".esq");
         const dir = wrap.querySelector(".dir");
@@ -1569,6 +1579,53 @@ function montarPrateleiras(){
         window.addEventListener("resize", atualizar);
         atualizar();
     });
+}
+
+// 🔥 Os mais pegados da semana: as ofertas que mais receberam clique pra loja
+// nos últimos 7 dias (contador da Cloudflare). Guarda 1 h no navegador.
+const CONTADOR_URL = "https://farejadinhos-contador.bernard-shimizu.workers.dev";
+function montarMaisPegados(){
+    const container = document.getElementById("prateleiras");
+    const desenhar = (rel) => {
+        if(!rel || !Array.isArray(rel.maisClicadas)) return;
+        const porSlug = {};
+        ofertas.forEach(o => { porSlug[o.slug] = o; });
+        const lista = rel.maisClicadas.filter(x => porSlug[x.slug] && x.cliques >= 2).slice(0, 12);
+        if(lista.length < 4 || document.getElementById("pegadosSecao")) return;
+        const cards = lista.map((x, i) => {
+            const html = cardHtml(porSlug[x.slug]);
+            const selo = `<div class="selo-pegados"><b>${i + 1}º</b>${x.cliques >= 5 ? ` · ${x.cliques} pegaram` : ""}</div>`;
+            return html.replace('<div class="img-wrap">', '<div class="img-wrap">' + selo);
+        }).join("");
+        const secao = document.createElement("div");
+        secao.innerHTML = `
+        <section class="prateleira pegados-prateleira" id="pegadosSecao">
+            <div class="secao-head">
+                <h2 class="prateleira-titulo"><span class="ic" style="background:#E5232E">🔥</span>Os mais pegados da semana</h2>
+                <span class="contagem">o que o pessoal mais levou nos últimos 7 dias</span>
+            </div>
+            <div class="trilho-wrap">
+                <button type="button" class="trilho-seta esq" aria-label="Voltar" hidden>‹</button>
+                <div class="trilho">${cards}</div>
+                <button type="button" class="trilho-seta dir" aria-label="Avançar">›</button>
+            </div>
+        </section>`;
+        const el = secao.firstElementChild;
+        const black = document.getElementById("blackSecao");
+        if(black) black.after(el); else container.prepend(el);
+        ligarTrilhos(el);
+    };
+    let guardado = null;
+    try { guardado = JSON.parse(sessionStorage.getItem("fareja_pegados") || "null"); } catch(e) {}
+    if(guardado && Date.now() - guardado.t < 3600000){ desenhar(guardado.rel); return; }
+    fetch(CONTADOR_URL + "/relatorio?dias=7")
+        .then(r => r.ok ? r.json() : null)
+        .then(rel => {
+            if(!rel) return;
+            try { sessionStorage.setItem("fareja_pegados", JSON.stringify({ t: Date.now(), rel: { maisClicadas: rel.maisClicadas } })); } catch(e) {}
+            desenhar(rel);
+        })
+        .catch(() => {});
 }
 
 const ICONES_CATEGORIA = window.FAREJA_ICONES_CAT || {};   // definido em assets/topo.js

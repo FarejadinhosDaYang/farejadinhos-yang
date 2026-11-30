@@ -61,6 +61,7 @@ window.farejaIconesExtras();
         '<div class="topo-atalhos">' +
         '<nav aria-label="Atalhos">' +
         '<a class="destaque" href="' + ancora + '#tituloGrid">Ofertas do dia</a>' +
+        '<a href="' + base + 'presentes/">🎁 Presentes</a>' +
         '<a href="' + ancora + '#podioSecao">Maiores descontos</a>' +
         '<a href="' + ancora + '#cuponsSecao">Cupons de hoje</a>' +
         '<a href="' + base + 'pedir/">Pede pra Yang</a>' +
@@ -79,6 +80,14 @@ window.farejaIconesExtras();
     vt.setAttribute("data-base", base);
     if (home) vt.setAttribute("data-home", "1");
     document.head.appendChild(vt);
+
+    // ❤️ favoritos (coração nos cards, na página da oferta e atalho no topo)
+    if (!/\/painel\//.test(location.pathname)) {
+        var fv = document.createElement("script");
+        fv.src = base + "assets/favoritos.js?v=1";
+        fv.setAttribute("data-base", base);
+        document.head.appendChild(fv);
+    }
 
     // Temporada especial (Black November): na página inicial o index.html
     // carrega direto, antes do carrossel; nas outras, carrega daqui.
