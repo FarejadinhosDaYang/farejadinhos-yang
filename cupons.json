@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30T12:33:32Z",
+  "atualizado": "2026-11-30T15:37:46Z",
   "paginas": {
     "Shopee": "https://s.shopee.com.br/4VdOXKYQfW",
     "Mercado Livre": "https://www.mercadolivre.com.br/cupons?source_page=mperfil#nav-header"
@@ -64,6 +64,30 @@
       "obs": "",
       "link": "https://www.mercadolivre.com.br/social/olhadapromos/lists",
       "ate": "2026-12-01T12:33:05Z"
+    },
+    {
+      "codigo": "MELIHAZ",
+      "loja": "Mercado Livre",
+      "tipo": "%",
+      "valor": 15.0,
+      "minimo": 80.0,
+      "teto": 30.0,
+      "titulo": "",
+      "obs": "",
+      "link": "",
+      "ate": "2026-12-01T15:31:55Z"
+    },
+    {
+      "codigo": "NH0MELI",
+      "loja": "Mercado Livre",
+      "tipo": "R$",
+      "valor": 40.0,
+      "minimo": 119.0,
+      "teto": 0.0,
+      "titulo": "",
+      "obs": "",
+      "link": "",
+      "ate": "2026-12-01T15:31:55Z"
     }
   ]
 }
