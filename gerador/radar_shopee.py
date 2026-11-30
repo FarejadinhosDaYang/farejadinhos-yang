@@ -31,6 +31,7 @@ from shopee_api import API_URL, chaves  # noqa: E402
 
 PASTA = os.path.join(SITE, "radar")
 CONFIG = os.path.join(PASTA, "config.json")
+HYPE_ARQ = os.path.join(PASTA, "hype.json")   # produtos bombando na internet (TikTok, Instagram...), atualizado toda semana
 SAIDA = os.path.join(PASTA, "radar.json")
 IDS_SITE = os.path.join(SITE, "precos", "shopee-ids.json")
 TESTE = "--teste" in sys.argv
@@ -217,6 +218,19 @@ def main():
     vistos, erros, pesquisas = set(), [], 0
 
     tarefas = [(c, p) for c, ps in cfg["categorias"].items() for p in ps]
+    # 🔥 HYPE: produtos que estão bombando fora da Shopee (lista em radar/hype.json).
+    # Cada um vira uma pesquisa a mais; o que achar ganha a marca "hype" no painel.
+    HYPE = {}
+    try:
+        with open(HYPE_ARQ, encoding="utf-8") as f:
+            for h in json.load(f).get("itens", []):
+                if h.get("palavra") and h.get("categoria"):
+                    HYPE[h["palavra"]] = {k: h.get(k) for k in ("palavra", "fonte", "porque", "url", "desde")}
+                    tarefas.append((h["categoria"], h["palavra"]))
+    except FileNotFoundError:
+        pass
+    except Exception as e:  # noqa: BLE001
+        print("radar/hype.json com problema:", e)
     falhas = []
     for rodada in (1, 2):
         if rodada == 2:
@@ -229,7 +243,7 @@ def main():
             erros = []
         for categoria, palavra in tarefas:
             try:
-                nodes = buscar_paciente(palavra, cfg.get("porBusca", 30), campos)
+                nodes = buscar_paciente(palavra, 10 if palavra in HYPE else cfg.get("porBusca", 30), campos)
                 pesquisas += 1
             except Exception as e:  # noqa: BLE001
                 msg = str(e)
@@ -280,6 +294,8 @@ def main():
                     p["categorias"].append(categoria)
                 if palavra not in p.setdefault("palavras", []):
                     p["palavras"] = (p["palavras"] + [palavra])[-5:]
+                if palavra in HYPE:
+                    p["hype"] = HYPE[palavra]
                 if pid not in vistos and "sales" in campos:
                     vendas = int(numero(n.get("sales")))
                     # a Shopee às vezes RECONTA e o total cai: recomeça a contagem
@@ -301,6 +317,12 @@ def main():
         if de_iso(p.get("visto", p.get("primeiro", t))) < limite:
             del P[pid]
             continue
+        # lista de bloqueio vale também pro que já estava guardado (saúde, consumíveis...)
+        if bloqueado(p.get("nome", ""), cfg.get("bloquear", [])):
+            del P[pid]
+            continue
+        if p.get("hype") and p["hype"].get("palavra") not in HYPE:
+            p.pop("hype", None)   # saiu da lista de hype
         p["noSite"] = pid in no_site_ids or norm(p.get("nome")) in no_site_nomes
         p["vendasTotal"] = p["vendas"][-1][1] if p.get("vendas") else None
         p["porDia"], p["porDiaSemana"] = ritmo(p.get("vendas") or [])
@@ -315,7 +337,8 @@ def main():
         # quem está ACELERANDO (tendência da semana) ganha um empurrão, quem está esfriando perde
         base = p["porDia"] if p["porDia"] is not None else (p["vendasTotal"] or 0) / 365
         acel = max(-50, min(150, p["tendencia"] or 0)) / 25
-        p["pontos"] = round(math.log10(1 + base) * 10 + (p.get("nota") or 0) + p.get("desconto", 0) / 20 + acel, 2)
+        p["pontos"] = round(math.log10(1 + base) * 10 + (p.get("nota") or 0) + p.get("desconto", 0) / 20 + acel
+                            + (3 if p.get("hype") else 0), 2)
 
     hist["atualizado"] = t
     hist["rodadas"] = (hist.get("rodadas") or [])[-29:] + [t]

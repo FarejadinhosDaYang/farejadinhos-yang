@@ -73,6 +73,8 @@ h1{font-family:'Baloo 2',sans-serif;color:var(--red-dark);font-size:26px;margin:
 .status.ok{color:var(--verde)} .status.erro{color:#a3141c}
 .dica{margin-top:22px;padding:14px 16px;border:1.5px dashed var(--line);border-radius:14px;font-size:13.5px;line-height:1.6;background:var(--cream-2)}
 .dados .tend.sobe b{color:#1E7B3C}.dados .tend.desce b{color:#8A7563}
+.foto .hype{position:absolute;left:8px;bottom:38px;background:#6A4C93;color:#fff;font-size:11px;font-weight:700;border-radius:999px;padding:3px 8px;max-width:calc(100% - 16px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hype-porque{font-size:11.5px;color:#6A4C93;margin-top:4px;line-height:1.35}.hype-porque a{color:#6A4C93;font-weight:700}
 </style>
 </head>
 <body>
@@ -89,6 +91,7 @@ h1{font-family:'Baloo 2',sans-serif;color:var(--red-dark);font-size:26px;margin:
     <input type="search" id="busca" placeholder="Buscar no radar…" aria-label="Buscar no radar">
     <select id="ordem" aria-label="Ordem">
         <option value="alta">🔥 Em alta (vendendo mais rápido)</option>
+        <option value="hype">🌐 Hype da internet (TikTok, Instagram…)</option>
         <option value="subindo">📈 Acelerando (vendas subindo nesta semana)</option>
         <option value="vendidos">Mais vendidos de todos os tempos</option>
         <option value="comissao">Maior comissão</option>
@@ -163,7 +166,8 @@ function visiveis(){
         desconto: (a, b) => b.desconto - a.desconto || b.pontos - a.pontos,
         novos: (a, b) => b.primeiro.localeCompare(a.primeiro) || b.pontos - a.pontos,
     }[ordem];
-    return l.sort(cmp);
+    // 🌐 hype: só o que veio da lista de produtos bombando fora da Shopee (radar/hype.json)
+    return (ordem === "hype" ? l.filter(p => p.hype) : l).sort(cmp || ((a, b) => b.pontos - a.pontos));
 }
 
 function card(p){
@@ -178,6 +182,11 @@ function card(p){
     if(p.desconto >= 5) foto.appendChild(el("span", "off", "-" + p.desconto + "%"));
     if(p.porDia != null && p.porDia > 0) foto.appendChild(el("span", "fogo", "🔥 +" + mil(Math.round(p.porDia)) + " vendidos/dia"));
     else if(p.novo) foto.appendChild(el("span", "fogo novo", "✨ novo no radar"));
+    if(p.hype){
+        const hb = el("span", "hype", "🌐 hype · " + (p.hype.fonte || "internet"));
+        hb.title = p.hype.porque || "";
+        foto.appendChild(hb);
+    }
     c.appendChild(foto);
 
     const info = el("div", "info");
@@ -200,6 +209,11 @@ function card(p){
         d.appendChild(s2);
     }
     info.appendChild(d);
+    if(p.hype){
+        const hl = el("div", "hype-porque", "🌐 " + (p.hype.porque || "Bombando na internet"));
+        if(p.hype.url){ const a = el("a", null, " ver fonte"); a.href = p.hype.url; a.target = "_blank"; a.rel = "noopener"; hl.appendChild(a); }
+        info.appendChild(hl);
+    }
     if(p.noSite) info.appendChild(el("span", "tag", "✓ já está no site"));
     else if(enviados.has(p.id)) info.appendChild(el("span", "tag", "🚀 enviado"));
 
