@@ -220,17 +220,20 @@ def main():
     tarefas = [(c, p) for c, ps in cfg["categorias"].items() for p in ps]
     # 🔥 HYPE: produtos que estão bombando fora da Shopee (lista em radar/hype.json).
     # Cada um vira uma pesquisa a mais; o que achar ganha a marca "hype" no painel.
-    HYPE = {}
+    HYPE, tarefas_hype = {}, []
     try:
         with open(HYPE_ARQ, encoding="utf-8") as f:
             for h in json.load(f).get("itens", []):
                 if h.get("palavra") and h.get("categoria"):
                     HYPE[h["palavra"]] = {k: h.get(k) for k in ("palavra", "fonte", "porque", "url", "desde")}
-                    tarefas.append((h["categoria"], h["palavra"]))
+                    tarefas_hype.append((h["categoria"], h["palavra"]))
     except FileNotFoundError:
         pass
     except Exception as e:  # noqa: BLE001
         print("radar/hype.json com problema:", e)
+    # hype primeiro: são poucas pesquisas e as mais valiosas (a busca da Shopee falha
+    # muito por acaso e, no fim da rodada, já não sobra tempo pra tentar de novo)
+    tarefas = tarefas_hype + tarefas
     falhas = []
     for rodada in (1, 2):
         if rodada == 2:
