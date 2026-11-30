@@ -134,6 +134,7 @@
                 .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok && !j.produtos) throw new Error(j.erro || "Não deu pra farejar agora."); return j; }); });
             Promise.all([site, shopee.catch(function (e) { return { erro: e.message }; })]).then(function (x) {
                 var doSite = x[0], j = x[1] || {};
+                if (opcoes.filtro && j.produtos) j.produtos = j.produtos.filter(opcoes.filtro);
                 var html = "";
                 if (doSite.length) html += '<div class="pedir-titulo">✅ Já tem no site</div><div class="pedir-grade">' + doSite.map(cardSite).join("") + "</div>";
                 if (j.produtos && j.produtos.length) html += '<div class="pedir-titulo">🐶 A Yang farejou na Shopee</div><div class="pedir-grade">' + j.produtos.map(cardShopee).join("") + "</div>";

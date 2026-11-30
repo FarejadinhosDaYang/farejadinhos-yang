@@ -51,6 +51,30 @@ body{margin:0;background:var(--cream);font-family:'Work Sans',Arial,sans-serif;c
 .chip.amigo{border-color:var(--red);color:var(--red-dark)}
 .chip.amigo[aria-pressed="true"]{background:var(--red);color:#fff}
 
+.chip.ok[aria-pressed="true"]{background:var(--green);border-color:var(--green)}
+.pergunta .ajuda{font-size:13px;color:var(--muted);margin:-4px 0 8px}
+.faixa{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px}
+.faixa-valor{font:800 22px 'Baloo 2',sans-serif;color:var(--red-dark);text-align:center;margin-bottom:4px}
+.duplo{position:relative;height:34px}
+.duplo input{position:absolute;left:0;right:0;top:8px;width:100%;margin:0;pointer-events:none;-webkit-appearance:none;appearance:none;background:none;height:18px}
+.duplo input::-webkit-slider-thumb{pointer-events:auto;-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--red);border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3);cursor:pointer}
+.duplo input::-moz-range-thumb{pointer-events:auto;width:22px;height:22px;border-radius:50%;background:var(--red);border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3);cursor:pointer}
+.duplo .trilho{position:absolute;left:0;right:0;top:15px;height:6px;border-radius:9px;background:var(--line)}
+.duplo .cheio{position:absolute;top:15px;height:6px;border-radius:9px;background:var(--orange)}
+.faixa .atalhos{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:8px}
+.faixa .atalhos .chip{padding:6px 11px;font-size:13px}
+.top5{display:grid;gap:12px;counter-reset:top}
+.top5 .oferta-card{display:grid;grid-template-columns:130px 1fr;position:relative}
+.top5 .oferta-card::before{counter-increment:top;content:counter(top) "º";position:absolute;top:8px;left:8px;z-index:3;background:var(--gold);color:var(--ink);font:800 16px 'Baloo 2',sans-serif;border-radius:999px;padding:2px 10px;border:2px solid var(--ink)}
+.top5 .card-link{display:contents}
+.top5 .img-wrap{grid-row:1/3}
+.top5 .info h3{-webkit-line-clamp:3;font-size:14.5px}
+.top5 .porque{font-size:12.5px;color:var(--green);font-weight:600;margin-top:4px}
+.top5 .acoes-card{align-self:end}
+@media(min-width:760px){.top5 .oferta-card{grid-template-columns:170px 1fr}}
+.shopee-box{margin-top:26px}
+.shopee-box h2{font:800 21px 'Baloo 2',sans-serif;margin:0 0 6px}
+.shopee-box p{margin:0 0 10px;color:var(--muted);font-size:14px}
 /* resultado */
 .resultado-topo{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:24px 0 12px;flex-wrap:wrap}
 .resultado-topo h2{font:800 22px 'Baloo 2',sans-serif;margin:0}
@@ -93,28 +117,54 @@ body{margin:0;background:var(--cream);font-family:'Work Sans',Arial,sans-serif;c
     <img src="../assets/yang-badge.png" alt="Yang, a mascote farejadora">
     <div>
       <h1 id="titulo">Guia de presentes <span>da Yang</span></h1>
-      <p id="subtitulo">Não sabe o que dar? Escolhe pra quem é e quanto quer gastar que a Yang fareja o presente.</p>
+      <p id="subtitulo">Não sabe o que dar? Conta pra quem é, do que a pessoa gosta e quanto quer gastar — a Yang separa os 5 melhores presentes.</p>
     </div>
   </div>
   <div class="contagem-natal" id="contagemNatal" hidden></div>
 </section>
 
 <div class="pergunta">
-  <h2>1. Pra quem é o presente?</h2>
-  <div class="chips" id="chipsPra" role="group" aria-label="Pra quem é o presente"></div>
+  <h2>1. Pra quem é?</h2>
+  <div class="chips" id="chipsQuem" role="group" aria-label="Pra quem é o presente"></div>
 </div>
 
 <div class="pergunta">
-  <h2>2. Quanto quer gastar? <small>preço de hoje na loja</small></h2>
-  <div class="chips" id="chipsAte" role="group" aria-label="Quanto quer gastar"></div>
+  <h2>2. Do que a pessoa gosta? <small>pode marcar vários</small></h2>
+  <div class="chips" id="chipsPra" role="group" aria-label="Do que a pessoa gosta"></div>
+</div>
+
+<div class="pergunta">
+  <h2>3. Mais sobre a pessoa <small>opcional</small></h2>
+  <div class="chips" id="chipsExtra" role="group" aria-label="Mais sobre a pessoa"></div>
+</div>
+
+<div class="pergunta">
+  <h2>4. Quanto quer gastar? <small>preço de hoje na loja</small></h2>
+  <div class="faixa">
+    <div class="faixa-valor" id="faixaValor"></div>
+    <div class="duplo"><div class="trilho"></div><div class="cheio" id="faixaCheio"></div>
+      <input type="range" id="pMin" min="0" max="1000" step="5" aria-label="Valor mínimo">
+      <input type="range" id="pMax" min="0" max="1000" step="5" aria-label="Valor máximo"></div>
+    <div class="atalhos" id="atalhos"></div>
+  </div>
 </div>
 
 <div class="resultado-topo">
-  <h2 id="tituloResultado">🎁 Ideias de presente</h2>
+  <h2 id="tituloResultado">🏆 Top 5 da Yang</h2>
   <button type="button" class="sortear" id="sortear">🎲 Me surpreende, Yang!</button>
 </div>
+<div class="top5" id="top5"></div>
+
+<h2 id="tituloMais" style="font:800 20px 'Baloo 2',sans-serif;margin:26px 0 12px" hidden>Mais ideias</h2>
 <div class="grid" id="grid"></div>
 <button type="button" class="mais" id="mais" hidden>Ver mais ideias</button>
+
+<section class="shopee-box" id="shopeeBox">
+  <h2>🔎 Não curtiu nenhum? A Yang fareja mais</h2>
+  <p>Busca na Shopee com base no que você marcou. Toca numa ideia ou escreve o que quiser.</p>
+  <div class="chips" id="chipsShopee"></div>
+  <div id="pedirShopee"></div>
+</section>
 
 <div class="dica" id="dica">
   🐾 <b>Dica da Yang:</b> salva no <b>♡</b> as ideias que você gostou e compara tudo depois em <a href="../favoritos/">Meus favoritos</a>.
@@ -128,39 +178,57 @@ body{margin:0;background:var(--cream);font-family:'Work Sans',Arial,sans-serif;c
 <script src="../assets/nav.js"></script>
 <script src="../assets/categorias-config.js"></script>
 <script src="../assets/vitrine.js"></script>
+<script src="../assets/pedir.js" data-base="../"></script>
 <script>
 (function(){
   // Pra quem é: categorias do site (e palavras do nome) que combinam com cada perfil.
   // Sem "pra ele/pra ela": cada um gosta do que gosta.
   const PERFIS = [
+    { id: "cozinha", nome: "Cozinhar", ic: "🍳", cats: ["Cozinha", "Eletrodomésticos"], busca: "utensílios de cozinha criativos" },
+    { id: "cafe", nome: "Café", ic: "☕", cats: ["Café"], busca: "kit café presente" },
+    { id: "cuidar", nome: "Se cuidar / beleza", ic: "💄", cats: ["Beleza", "Skincare"], busca: "kit skincare presente" },
+    { id: "treino", nome: "Treinar", ic: "🏋️", cats: ["Academia"], busca: "acessórios academia treino" },
+    { id: "pet", nome: "Pets", ic: "🐾", cats: ["Pet"], busca: "presente para dono de pet" },
+    { id: "tech", nome: "Tecnologia", ic: "🎧", cats: ["Eletrônicos", "Automação", "Celulares", "Acessórios de Celular"], busca: "gadgets tecnologia presente" },
+    { id: "casa", nome: "Casa organizada", ic: "🏠", cats: ["Casa", "Utilidades"], busca: "organizador casa criativo" },
+    { id: "ferramentas", nome: "Consertar / ferramentas", ic: "🔧", cats: ["Ferramentas"], busca: "kit ferramentas presente" },
+    { id: "moda", nome: "Moda", ic: "👜", cats: ["Moda"], busca: "acessórios moda presente" }
+  ];
+  const QUEM = [
     { id: "", nome: "Tanto faz", ic: "🎁" },
-    { id: "cozinha", nome: "Quem ama cozinhar", ic: "🍳", cats: ["Cozinha", "Eletrodomésticos"] },
-    { id: "cafe", nome: "Viciado(a) em café", ic: "☕", cats: ["Café"] },
-    { id: "cuidar", nome: "Quem ama se cuidar", ic: "💄", cats: ["Beleza", "Skincare"] },
-    { id: "treino", nome: "Quem treina", ic: "🏋️", cats: ["Academia"] },
-    { id: "pet", nome: "Quem tem pet", ic: "🐾", cats: ["Pet"] },
-    { id: "tech", nome: "Fã de tecnologia", ic: "🎧", cats: ["Eletrônicos", "Automação", "Celulares"] },
-    { id: "casa", nome: "Quem ama a casa", ic: "🏠", cats: ["Casa", "Utilidades"] },
-    { id: "ferramentas", nome: "Quem gosta de consertar", ic: "🔧", cats: ["Ferramentas"] },
-    { id: "moda", nome: "Quem ama moda", ic: "👜", cats: ["Moda"] }
+    { id: "ela", nome: "Mulher", ic: "👩", fora: /\bmasculin|\bpara homens?\b|\bbarba\b|barbeador/i, palavra: "feminino" },
+    { id: "ele", nome: "Homem", ic: "👨", fora: /\bfeminin|\bpara mulher|\bmaquiagem|\bcílios|\bcilios|\bunhas?\b|\bsutiã|\bcalcinha/i, palavra: "masculino" }
   ];
-  const FAIXAS = [
-    { id: "", nome: "Qualquer valor", min: 0, max: Infinity },
-    { id: "amigo", nome: "🎁 Amigo secreto", min: 15, max: 60, amigo: true },
-    { id: "30", nome: "Até R$ 30", min: 0, max: 30 },
-    { id: "50", nome: "Até R$ 50", min: 0, max: 50 },
-    { id: "100", nome: "Até R$ 100", min: 0, max: 100 },
-    { id: "200", nome: "Até R$ 200", min: 0, max: 200 },
-    { id: "mais", nome: "Caprichado (+R$ 200)", min: 200, max: 2500 }
+  // "mais sobre a pessoa": não filtra, só empurra pra cima o que combina
+  const EXTRAS = [
+    { id: "ape", nome: "Mora sozinho(a) / 1º apê", ic: "🔑", cats: ["Casa", "Utilidades", "Cozinha", "Eletrodomésticos"], busca: "utilidades primeiro apartamento" },
+    { id: "correria", nome: "Vive na correria", ic: "⏱️", nome2: /port[aá]til|r[aá]pid|autom[aá]tic|el[eé]tric|recarreg/i, busca: "gadgets praticidade dia a dia" },
+    { id: "viagem", nome: "Adora viajar", ic: "✈️", nome2: /viagem|mala|port[aá]til|garrafa|necessaire|v[aá]cuo|dobr[aá]vel/i, busca: "acessórios de viagem" },
+    { id: "homeoffice", nome: "Trabalha em casa", ic: "💻", nome2: /mesa|fone|notebook|lumin[aá]ria|cadeira|teclado|mouse|suporte|caneca/i, busca: "acessórios home office" },
+    { id: "kids", nome: "Tem criança em casa", ic: "🧸", nome2: /infantil|crian[cç]a|beb[eê]|kids|brinquedo|pipoca|sorvete|lancheira/i, busca: "presente criança" },
+    { id: "festa", nome: "Gosta de receber gente", ic: "🥂", nome2: /pipoc|churras|petisc|ta[cç]a|drink|vinho|cerveja|fondue|sanduich|waffle/i, busca: "utensílios para receber visitas" }
   ];
+  const ATALHOS = [
+    { nome: "🎁 Amigo secreto", min: 15, max: 60, amigo: true },
+    { nome: "Até R$ 50", min: 0, max: 50 },
+    { nome: "Até R$ 100", min: 0, max: 100 },
+    { nome: "Até R$ 200", min: 0, max: 200 },
+    { nome: "Qualquer valor", min: 0, max: 1000 }
+  ];
+  const TETO = 1000;   // a barra vai até R$ 1.000; no fim dela vale "R$ 1.000 ou mais"
   // não são presente: enfeite de Natal, peça de reposição, coisa de piscina, celular caro…
   const FORA_CATS = ["Natal", "Piscina"];
   const FORA_NOME = /pel[ií]cula|capinha|capa (de |para )?celular|refil|reposi[cç][aã]o|cabo usb|adaptador|resist[eê]ncia|parafuso|bucha|kit de reparo/i;
 
   const esc = t => { const d = document.createElement("div"); d.textContent = t == null ? "" : t; return d.innerHTML; };
   const params = new URLSearchParams(location.search);
-  let pra = PERFIS.some(p => p.id === params.get("pra")) ? params.get("pra") : "";
-  let ate = FAIXAS.some(f => f.id === params.get("ate")) ? params.get("ate") : "";
+  const lerLista = (k, ok) => (params.get(k) || "").split(",").filter(x => ok.some(o => o.id === x));
+  let quem = QUEM.some(q => q.id === params.get("quem")) ? params.get("quem") : "";
+  let gostos = new Set(lerLista("pra", PERFIS));
+  let extras = new Set(lerLista("extra", EXTRAS));
+  let pMin = Math.max(0, Math.min(TETO, Number(params.get("min")) || 0));
+  let pMax = Math.max(pMin, Math.min(TETO, Number(params.get("max")) || TETO));
+  if(params.get("ate") === "amigo"){ pMin = 15; pMax = 60; }   // links antigos
   let ofertas = [], lista = [], mostrando = 12;
 
   // ---- Natal: contagem e textos (depois do dia 25 vira guia de presentes pra qualquer ocasião) ----
@@ -169,7 +237,7 @@ body{margin:0;background:var(--cream);font-family:'Work Sans',Arial,sans-serif;c
   const ehNatal = hoje.getMonth() === 10 && hoje.getDate() >= 15 || hoje.getMonth() === 11 && hoje.getDate() <= 25;
   if(ehNatal){
     document.getElementById("titulo").innerHTML = 'Presentes de Natal <span>da Yang</span> 🎄';
-    document.getElementById("subtitulo").textContent = "Amigo secreto, família, aquele tio difícil… Escolhe pra quem é e quanto quer gastar que a Yang fareja o presente.";
+    document.getElementById("subtitulo").textContent = "Amigo secreto, família, aquele tio difícil… Conta pra quem é, do que a pessoa gosta e quanto quer gastar — a Yang separa os 5 melhores presentes.";
     const dias = Math.ceil((natal - new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate())) / 86400000);
     const el = document.getElementById("contagemNatal");
     el.textContent = dias > 1 ? `🎄 Faltam ${dias} dias pro Natal — compra com tempo pra chegar!` : dias === 1 ? "🎄 Amanhã é Natal!" : "🎄 Feliz Natal!";
@@ -183,27 +251,54 @@ body{margin:0;background:var(--cream);font-family:'Work Sans',Arial,sans-serif;c
     return p && a && a > p ? Math.round((1 - p / a) * 100) : 0;
   }
   function cats(o){ return FarejadinhosVitrine.categoriasDe(o).map(FarejadinhosVitrine.grupoCategoria); }
-  function serve(o, perfil, faixa){
+  const reais = n => "R$ " + n.toLocaleString("pt-BR");
+  function serve(o){
     const p = preco(o);
-    if(!p || p < faixa.min || p > faixa.max) return false;
-    if(perfil && perfil.cats && !cats(o).some(c => perfil.cats.includes(c))) return false;
-    // celular aparece só em "Fã de tecnologia" e na faixa caprichada
-    if(cats(o).includes("Celulares") && /iphone|galaxy|xiaomi|redmi|motorola|moto g|smartphone/i.test(o.produto) && p > 600) return false;
+    if(!p || p < pMin || (pMax < TETO && p > pMax)) return false;
+    const q = QUEM.find(x => x.id === quem);
+    if(q && q.fora && q.fora.test(o.produto || "")) return false;
+    const c = cats(o);
+    if(gostos.size && !PERFIS.some(g => gostos.has(g.id) && c.some(x => g.cats.includes(x)))) return false;
+    // celular caro só pra quem marcou tecnologia e pôs orçamento alto
+    if(c.includes("Celulares") && /iphone|galaxy|xiaomi|redmi|motorola|moto g|smartphone|ipad|tab /i.test(o.produto) && (p > 600 || !gostos.has("tech"))) return false;
     return true;
   }
+  // nota do presente: quanto combina com o que marcou + desconto + tem vídeo
+  function nota(o){
+    const c = cats(o), nome = o.produto || "", motivos = [];
+    let n = 0;
+    PERFIS.forEach(g => { if(gostos.has(g.id) && c.some(x => g.cats.includes(x))){ n += 3; motivos.push(g.ic + " " + g.nome.toLowerCase()); } });
+    EXTRAS.forEach(x => {
+      if(!extras.has(x.id)) return;
+      if((x.cats && c.some(k => x.cats.includes(k))) || (x.nome2 && x.nome2.test(nome))){ n += 2.5; motivos.push(x.ic + " " + x.nome.toLowerCase()); }
+    });
+    const q = QUEM.find(x => x.id === quem);
+    if(q && q.palavra && new RegExp(q.palavra.slice(0, 7), "i").test(nome)) n += 1.5;
+    n += Math.min(desconto(o), 60) / 20;
+    if(c.includes("Vídeos")) n += 0.8;
+    if(o.fixo) n += 0.4;
+    return { n, motivos };
+  }
 
-  function contar(perfil, faixa){ return ofertas.filter(o => serve(o, perfil, faixa)).length; }
-
+  function chipsHtml(itens, ativo, attr, extraCls){
+    return itens.map(i => `<button type="button" class="chip${extraCls || ""}" data-${attr}="${i.id}" aria-pressed="${ativo(i.id)}">${i.ic} ${esc(i.nome)}</button>`).join("");
+  }
   function montarChips(){
-    const perfil = PERFIS.find(p => p.id === pra), faixa = FAIXAS.find(f => f.id === ate);
-    document.getElementById("chipsPra").innerHTML = PERFIS.map(p => {
-      const n = contar(p, faixa);
-      return `<button type="button" class="chip" data-pra="${p.id}" aria-pressed="${p.id === pra}"${n || p.id === pra ? "" : " hidden"}>${p.ic} ${esc(p.nome)} <small>${n}</small></button>`;
-    }).join("");
-    document.getElementById("chipsAte").innerHTML = FAIXAS.map(f => {
-      const n = contar(perfil, f);
-      return `<button type="button" class="chip${f.amigo ? " amigo" : ""}" data-ate="${f.id}" aria-pressed="${f.id === ate}">${esc(f.nome)} <small>${n}</small></button>`;
-    }).join("");
+    document.getElementById("chipsQuem").innerHTML = chipsHtml(QUEM, id => id === quem, "quem");
+    document.getElementById("chipsPra").innerHTML = chipsHtml(PERFIS, id => gostos.has(id), "pra", " ok");
+    document.getElementById("chipsExtra").innerHTML = chipsHtml(EXTRAS, id => extras.has(id), "extra", " ok");
+    document.getElementById("atalhos").innerHTML = ATALHOS.map((a, i) =>
+      `<button type="button" class="chip${a.amigo ? " amigo" : ""}" data-atalho="${i}" aria-pressed="${a.min === pMin && a.max === pMax}">${a.nome}</button>`).join("");
+  }
+  function pintarFaixa(){
+    const a = document.getElementById("pMin"), b = document.getElementById("pMax");
+    a.value = pMin; b.value = pMax;
+    document.getElementById("faixaValor").textContent = pMax >= TETO
+      ? (pMin ? `A partir de ${reais(pMin)}` : "Qualquer valor")
+      : `${reais(pMin)} a ${reais(pMax)}`;
+    const cheio = document.getElementById("faixaCheio");
+    cheio.style.left = (pMin / TETO * 100) + "%";
+    cheio.style.width = ((pMax - pMin) / TETO * 100) + "%";
   }
 
   function cardHtml(o){
@@ -216,7 +311,8 @@ body{margin:0;background:var(--cream);font-family:'Work Sans',Arial,sans-serif;c
           ${pct >= 5 ? `<div class="badge-desconto">-${pct}%</div>` : ""}</div>
         <div class="info"><h3>${esc(o.produto)}</h3>
           ${o.precoAntigo && pct >= 5 ? `<div class="old">${esc(o.precoAntigo)}</div>` : ""}
-          <div class="preco">${o.aPartirDe ? "<small>a partir de</small> " : ""}${esc(o.preco)}</div></div>
+          <div class="preco">${o.aPartirDe ? "<small>a partir de</small> " : ""}${esc(o.preco)}</div>
+          ${o._porque ? `<div class="porque">✓ ${esc(o._porque)}</div>` : ""}</div>
       </a>
       <div class="acoes-card"><a class="pegar-oferta" href="${esc(link)}"${link === pagina ? "" : ' target="_blank" rel="sponsored noopener"'}>🎁 Pegar oferta</a></div>
     </article>`;
@@ -224,25 +320,52 @@ body{margin:0;background:var(--cream);font-family:'Work Sans',Arial,sans-serif;c
 
   function atualizarUrl(){
     const u = new URL(location.href);
-    pra ? u.searchParams.set("pra", pra) : u.searchParams.delete("pra");
-    ate ? u.searchParams.set("ate", ate) : u.searchParams.delete("ate");
+    const pôr = (k, v) => v ? u.searchParams.set(k, v) : u.searchParams.delete(k);
+    pôr("quem", quem); pôr("pra", [...gostos].join(",")); pôr("extra", [...extras].join(","));
+    pôr("min", pMin || ""); pôr("max", pMax < TETO ? pMax : ""); u.searchParams.delete("ate");
     history.replaceState(null, "", u);
   }
 
+  let topo = [];
   function aplicar(){
-    const perfil = PERFIS.find(p => p.id === pra), faixa = FAIXAS.find(f => f.id === ate);
-    lista = ofertas.filter(o => serve(o, perfil, faixa));
-    // melhores primeiro: desconto de verdade, depois mais novas; e varia as categorias
-    lista.sort((a, b) => desconto(b) - desconto(a) || FarejadinhosVitrine.dataOrdem(b, hoje) - FarejadinhosVitrine.dataOrdem(a, hoje));
-    lista = misturar(lista);
+    const comNota = ofertas.filter(serve).map(o => { const r = nota(o); return Object.assign({}, o, { _n: r.n, _porque: r.motivos.slice(0, 2).join(" · ") }); });
+    comNota.sort((a, b) => b._n - a._n || FarejadinhosVitrine.dataOrdem(b, hoje) - FarejadinhosVitrine.dataOrdem(a, hoje));
+    // Top 5: os de nota mais alta, sem repetir categoria (se der)
+    // e sem dois do mesmo tipo (duas chaleiras) — o tipo é a 1ª palavra do nome
+    topo = []; const usadas = new Set(), tipos = new Set();
+    const tipo = o => (o.produto || "").toLowerCase().normalize("NFD").replace(/[^a-z ]/g, "").split(" ").filter(w => w.length > 2)[0] || o.slug;
+    comNota.forEach(o => { const c = cats(o)[0]; if(topo.length < 5 && !usadas.has(c) && !tipos.has(tipo(o))){ topo.push(o); usadas.add(c); tipos.add(tipo(o)); } });
+    comNota.forEach(o => { if(topo.length < 5 && !topo.includes(o) && !tipos.has(tipo(o))){ topo.push(o); tipos.add(tipo(o)); } });
+    comNota.forEach(o => { if(topo.length < 5 && !topo.includes(o)) topo.push(o); });
+    lista = misturar(comNota.filter(o => !topo.includes(o)));
     const partes = [];
-    if(perfil && perfil.id) partes.push(perfil.nome.toLowerCase());
-    if(faixa && faixa.id) partes.push(faixa.amigo ? "amigo secreto (R$ 15 a 60)" : faixa.nome.toLowerCase());
-    document.getElementById("tituloResultado").textContent = `🎁 ${lista.length} ideia${lista.length === 1 ? "" : "s"}` + (partes.length ? " · " + partes.join(" · ") : "");
+    const q = QUEM.find(x => x.id === quem); if(q && q.id) partes.push("pra " + (q.id === "ela" ? "ela" : "ele"));
+    if(pMin || pMax < TETO) partes.push(document.getElementById("faixaValor").textContent.toLowerCase());
+    document.getElementById("tituloResultado").textContent = "🏆 Top 5 da Yang" + (partes.length ? " · " + partes.join(" · ") : "");
     mostrando = 12;
     desenhar();
     montarChips();
+    montarShopee();
     atualizarUrl();
+  }
+
+  // ideias de busca na Shopee a partir do que a pessoa marcou
+  let farejador = null;
+  function montarShopee(){
+    const q = QUEM.find(x => x.id === quem);
+    const sufixo = q && q.palavra ? " " + q.palavra : "";
+    const ideias = [];
+    PERFIS.forEach(g => { if(gostos.has(g.id)) ideias.push(g.busca + sufixo); });
+    EXTRAS.forEach(x => { if(extras.has(x.id)) ideias.push(x.busca); });
+    if(!ideias.length) ideias.push("presente criativo" + sufixo, "presente amigo secreto" + sufixo, "presente útil para casa");
+    if(pMax <= 60) ideias.unshift("presente barato amigo secreto" + sufixo);
+    document.getElementById("chipsShopee").innerHTML = [...new Set(ideias)].slice(0, 6)
+      .map(t => `<button type="button" class="chip" data-shopee="${esc(t)}">🔎 ${esc(t)}</button>`).join("");
+    if(!window.FarejadinhosPedir) return;
+    const caixa = document.getElementById("pedirShopee");
+    if(!farejador) farejador = FarejadinhosPedir.montar(caixa, { semSite: true, compacto: true,
+      // só mostra o que cabe no orçamento marcado
+      filtro: p => { const v = FarejadinhosVitrine.numeroPreco(p.preco); return !v || (v >= pMin * 0.9 && (pMax >= TETO || v <= pMax * 1.1)); } });
   }
 
   // não deixa 6 air fryers seguidas: intercala as categorias
@@ -257,39 +380,60 @@ body{margin:0;background:var(--cream);font-family:'Work Sans',Arial,sans-serif;c
   }
 
   function desenhar(){
-    const grid = document.getElementById("grid");
-    if(!lista.length){
-      grid.innerHTML = `<div class="vazio" style="grid-column:1/-1">A Yang não achou nada nessa combinação 😕<br>
-        <button type="button" class="sortear" data-limpar>Ver todas as ideias</button></div>`;
-      document.getElementById("mais").hidden = true;
+    const grid = document.getElementById("grid"), top5 = document.getElementById("top5");
+    if(!topo.length){
+      top5.innerHTML = `<div class="vazio">A Yang não achou nada nessa combinação no site 😕<br>
+        Tenta aumentar o valor, tirar um gosto — ou fareja na Shopee aqui embaixo 👇<br>
+        <button type="button" class="sortear" data-limpar>Recomeçar</button></div>`;
+      grid.innerHTML = ""; document.getElementById("mais").hidden = true; document.getElementById("tituloMais").hidden = true;
       return;
     }
-    grid.innerHTML = lista.slice(0, mostrando).map(cardHtml).join("");
+    top5.innerHTML = topo.map(cardHtml).join("");
+    grid.innerHTML = lista.slice(0, mostrando).map(o => cardHtml(Object.assign({}, o, { _porque: "" }))).join("");
+    document.getElementById("tituloMais").hidden = !lista.length;
     document.getElementById("mais").hidden = lista.length <= mostrando;
   }
 
+  let tAplicar = 0;
+  const depois = () => { clearTimeout(tAplicar); tAplicar = setTimeout(aplicar, 180); };
   document.addEventListener("click", e => {
     const c = e.target.closest(".chip");
     if(c){
-      if(c.dataset.pra !== undefined) pra = c.dataset.pra;
-      if(c.dataset.ate !== undefined) ate = c.dataset.ate;
+      const d = c.dataset;
+      if(d.quem !== undefined) quem = d.quem;
+      else if(d.pra) gostos.has(d.pra) ? gostos.delete(d.pra) : gostos.add(d.pra);
+      else if(d.extra) extras.has(d.extra) ? extras.delete(d.extra) : extras.add(d.extra);
+      else if(d.atalho !== undefined){ const a = ATALHOS[+d.atalho]; pMin = a.min; pMax = a.max; pintarFaixa(); }
+      else if(d.shopee){
+        const caixa = document.getElementById("pedirShopee");
+        if(farejador) farejador.farejar(d.shopee);
+        caixa.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+      else return;
       aplicar();
       return;
     }
-    if(e.target.closest("[data-limpar]")){ pra = ""; ate = ""; aplicar(); }
+    if(e.target.closest("[data-limpar]")){ quem = ""; gostos.clear(); extras.clear(); pMin = 0; pMax = TETO; pintarFaixa(); aplicar(); }
   });
+  ["pMin", "pMax"].forEach(id => document.getElementById(id).addEventListener("input", e => {
+    const v = +e.target.value;
+    if(id === "pMin") pMin = Math.min(v, pMax - 5); else pMax = Math.max(v, pMin + 5);
+    pintarFaixa(); depois();
+  }));
   document.getElementById("mais").addEventListener("click", () => { mostrando += 12; desenhar(); });
   document.getElementById("sortear").addEventListener("click", () => {
-    if(!lista.length) return;
-    // sorteia uma ideia e põe ela em primeiro, com destaque
-    const i = Math.floor(Math.random() * lista.length);
-    const [o] = lista.splice(i, 1);
-    lista.unshift(o);
+    const todos = topo.concat(lista);
+    if(!todos.length) return;
+    const o = todos[Math.floor(Math.random() * todos.length)];
+    topo = [o].concat(topo.filter(x => x !== o)).slice(0, 5);
+    lista = todos.filter(x => !topo.includes(x));
     desenhar();
-    const card = document.querySelector("#grid .oferta-card");
+    const card = document.querySelector("#top5 .oferta-card");
     card.classList.add("destaque-sorteio");
     card.scrollIntoView({ behavior: "smooth", block: "center" });
   });
+  pintarFaixa();
 
   fetch("../ofertas.json", { cache: "no-store" }).then(r => r.json()).then(todas => {
     const V = FarejadinhosVitrine;
