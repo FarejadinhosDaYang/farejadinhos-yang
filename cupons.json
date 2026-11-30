@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30T15:37:46Z",
+  "atualizado": "2026-11-30T18:24:02Z",
   "paginas": {
     "Shopee": "https://s.shopee.com.br/4VdOXKYQfW",
     "Mercado Livre": "https://www.mercadolivre.com.br/cupons?source_page=mperfil#nav-header"
@@ -75,7 +75,7 @@
       "titulo": "",
       "obs": "",
       "link": "",
-      "ate": "2026-12-01T15:31:55Z"
+      "ate": "2026-12-01T18:18:07Z"
     },
     {
       "codigo": "NH0MELI",
@@ -87,7 +87,31 @@
       "titulo": "",
       "obs": "",
       "link": "",
-      "ate": "2026-12-01T15:31:55Z"
+      "ate": "2026-12-01T18:18:07Z"
+    },
+    {
+      "codigo": "7HCMELI",
+      "loja": "Mercado Livre",
+      "tipo": "%",
+      "valor": 15.0,
+      "minimo": 150.0,
+      "teto": 50.0,
+      "titulo": "",
+      "obs": "",
+      "link": "",
+      "ate": "2026-12-01T18:18:07Z"
+    },
+    {
+      "codigo": "KEKMELI",
+      "loja": "Mercado Livre",
+      "tipo": "R$",
+      "valor": 150.0,
+      "minimo": 1099.0,
+      "teto": 0.0,
+      "titulo": "",
+      "obs": "",
+      "link": "",
+      "ate": "2026-12-01T18:18:07Z"
     }
   ]
 }
