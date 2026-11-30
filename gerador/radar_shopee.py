@@ -138,6 +138,38 @@ def ritmo(vendas):
     return round(por_dia, 1), (round(sem, 1) if sem is not None else None)
 
 
+def tendencia(vendas):
+    """% de aceleração: ritmo dos últimos ~2 dias comparado com o ritmo dos dias antes disso.
+    +50 = está vendendo 50% mais rápido que no começo da semana (bombando agora);
+    negativo = esfriando. None = pouca leitura ou vende pouco demais pra comparar."""
+    if len(vendas) < 3:
+        return None
+    t1, v1 = de_iso(vendas[-1][0]), vendas[-1][1]
+    meio = None
+    for t, v in reversed(vendas[:-1]):
+        if (t1 - de_iso(t)).total_seconds() >= 1.8 * 86400:
+            meio = (de_iso(t), v)
+            break
+    if meio is None:
+        return None
+    ini = None
+    for t, v in vendas:
+        d = (meio[0] - de_iso(t)).total_seconds() / 86400
+        if d >= 1.8:
+            ini = (de_iso(t), v)
+        else:
+            break
+    if ini is None:
+        return None
+    d_rec = (t1 - meio[0]).total_seconds() / 86400
+    d_old = (meio[0] - ini[0]).total_seconds() / 86400
+    r_rec = max(0.0, (v1 - meio[1]) / d_rec)
+    r_old = max(0.0, (meio[1] - ini[1]) / d_old)
+    if r_old < 3:      # menos de 3 vendas/dia: qualquer variação vira % gigante
+        return None
+    return int(round((r_rec / r_old - 1) * 100))
+
+
 def main():
     app_id, secret = chaves()
     if not app_id or not secret:
@@ -278,9 +310,12 @@ def main():
         elif g and p["porDiaSemana"] is not None:
             p.pop("ritmoGuardado", None)
         p["novo"] = de_iso(p["primeiro"]) > agora() - timedelta(hours=30)
-        # pontuação do "em alta": ritmo de vendas (escala log), nota e desconto ajudam um pouco
+        p["tendencia"] = tendencia(p.get("vendas") or [])
+        # pontuação do "em alta": ritmo de vendas (escala log), nota e desconto ajudam um pouco;
+        # quem está ACELERANDO (tendência da semana) ganha um empurrão, quem está esfriando perde
         base = p["porDia"] if p["porDia"] is not None else (p["vendasTotal"] or 0) / 365
-        p["pontos"] = round(math.log10(1 + base) * 10 + (p.get("nota") or 0) + p.get("desconto", 0) / 20, 2)
+        acel = max(-50, min(150, p["tendencia"] or 0)) / 25
+        p["pontos"] = round(math.log10(1 + base) * 10 + (p.get("nota") or 0) + p.get("desconto", 0) / 20 + acel, 2)
 
     hist["atualizado"] = t
     hist["rodadas"] = (hist.get("rodadas") or [])[-29:] + [t]

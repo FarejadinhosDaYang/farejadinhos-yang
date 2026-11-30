@@ -72,6 +72,7 @@ h1{font-family:'Baloo 2',sans-serif;color:var(--red-dark);font-size:26px;margin:
 .status{flex:1 1 100%;font-size:13.5px}
 .status.ok{color:var(--verde)} .status.erro{color:#a3141c}
 .dica{margin-top:22px;padding:14px 16px;border:1.5px dashed var(--line);border-radius:14px;font-size:13.5px;line-height:1.6;background:var(--cream-2)}
+.dados .tend.sobe b{color:#1E7B3C}.dados .tend.desce b{color:#8A7563}
 </style>
 </head>
 <body>
@@ -88,6 +89,7 @@ h1{font-family:'Baloo 2',sans-serif;color:var(--red-dark);font-size:26px;margin:
     <input type="search" id="busca" placeholder="Buscar no radar…" aria-label="Buscar no radar">
     <select id="ordem" aria-label="Ordem">
         <option value="alta">🔥 Em alta (vendendo mais rápido)</option>
+        <option value="subindo">📈 Acelerando (vendas subindo nesta semana)</option>
         <option value="vendidos">Mais vendidos de todos os tempos</option>
         <option value="comissao">Maior comissão</option>
         <option value="desconto">Maior desconto</option>
@@ -154,6 +156,8 @@ function visiveis(){
     const ordem = document.getElementById("ordem").value;
     const cmp = {
         alta: (a, b) => b.pontos - a.pontos,
+        // acelerando: só quem vende pelo menos 10/dia (senão 2→6 vendas vira +200%)
+        subindo: (a, b) => ((b.porDia >= 10 ? b.tendencia : null) ?? -999) - ((a.porDia >= 10 ? a.tendencia : null) ?? -999) || b.pontos - a.pontos,
         vendidos: (a, b) => (b.vendasTotal || 0) - (a.vendasTotal || 0),
         comissao: (a, b) => b.comissao - a.comissao || b.pontos - a.pontos,
         desconto: (a, b) => b.desconto - a.desconto || b.pontos - a.pontos,
@@ -187,6 +191,14 @@ function card(p){
     if(p.vendasTotal != null) add("vendidos", mil(p.vendasTotal));
     add("comissão", String(p.comissao).replace(".", ",") + "%");
     if(p.porDiaSemana != null) add("média 7 dias", "+" + mil(Math.round(p.porDiaSemana)) + "/dia");
+    if(p.tendencia != null && p.porDia >= 10){
+        const t = Math.max(-99, p.tendencia);
+        const s2 = el("span", "tend " + (t >= 20 ? "sobe" : t <= -20 ? "desce" : ""), (t >= 20 ? "📈 " : t <= -20 ? "📉 " : "➡️ ") + "tendência ");
+        // +100% ou mais fica mais fácil de ler como "×": +250% = vendendo 3,5× mais rápido
+        s2.appendChild(el("b", null, t >= 100 ? (1 + t / 100).toFixed(1).replace(".", ",").replace(",0", "") + "× mais rápido" : (t > 0 ? "+" : "") + t + "%"));
+        s2.title = "Ritmo de vendas dos últimos 2 dias comparado com o do começo da semana";
+        d.appendChild(s2);
+    }
     info.appendChild(d);
     if(p.noSite) info.appendChild(el("span", "tag", "✓ já está no site"));
     else if(enviados.has(p.id)) info.appendChild(el("span", "tag", "🚀 enviado"));
