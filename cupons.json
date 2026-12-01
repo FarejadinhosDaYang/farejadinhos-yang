@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30T18:24:02Z",
+  "atualizado": "2026-12-01T12:11:10Z",
   "paginas": {
     "Shopee": "https://s.shopee.com.br/4VdOXKYQfW",
     "Mercado Livre": "https://www.mercadolivre.com.br/cupons?source_page=mperfil#nav-header"
@@ -112,6 +112,114 @@
       "obs": "",
       "link": "",
       "ate": "2026-12-01T18:18:07Z"
+    },
+    {
+      "codigo": "HOMETECH",
+      "loja": "Mercado Livre",
+      "tipo": "%",
+      "valor": 10.0,
+      "minimo": 199.0,
+      "teto": 150.0,
+      "titulo": "",
+      "obs": "",
+      "link": "",
+      "ate": "2026-12-02T12:10:43Z"
+    },
+    {
+      "codigo": "MUNDOINFANTIL",
+      "loja": "Mercado Livre",
+      "tipo": "%",
+      "valor": 12.0,
+      "minimo": 129.0,
+      "teto": 50.0,
+      "titulo": "",
+      "obs": "",
+      "link": "",
+      "ate": "2026-12-02T12:10:43Z"
+    },
+    {
+      "codigo": "CUIDADOESSENCIAL",
+      "loja": "Mercado Livre",
+      "tipo": "%",
+      "valor": 10.0,
+      "minimo": 129.0,
+      "teto": 50.0,
+      "titulo": "",
+      "obs": "",
+      "link": "",
+      "ate": "2026-12-02T12:10:43Z"
+    },
+    {
+      "codigo": "LARCOMESTILO",
+      "loja": "Mercado Livre",
+      "tipo": "%",
+      "valor": 8.0,
+      "minimo": 129.0,
+      "teto": 30.0,
+      "titulo": "",
+      "obs": "",
+      "link": "",
+      "ate": "2026-12-02T12:10:43Z"
+    },
+    {
+      "codigo": "RODALIVRE",
+      "loja": "Mercado Livre",
+      "tipo": "%",
+      "valor": 8.0,
+      "minimo": 129.0,
+      "teto": 30.0,
+      "titulo": "",
+      "obs": "",
+      "link": "",
+      "ate": "2026-12-02T12:10:43Z"
+    },
+    {
+      "codigo": "CASAINTELIGENTE",
+      "loja": "Mercado Livre",
+      "tipo": "%",
+      "valor": 8.0,
+      "minimo": 199.0,
+      "teto": 100.0,
+      "titulo": "",
+      "obs": "",
+      "link": "",
+      "ate": "2026-12-02T12:10:43Z"
+    },
+    {
+      "codigo": "MODODIVA",
+      "loja": "Mercado Livre",
+      "tipo": "%",
+      "valor": 10.0,
+      "minimo": 79.0,
+      "teto": 30.0,
+      "titulo": "",
+      "obs": "",
+      "link": "",
+      "ate": "2026-12-02T12:10:43Z"
+    },
+    {
+      "codigo": "GLOWUP",
+      "loja": "Mercado Livre",
+      "tipo": "%",
+      "valor": 10.0,
+      "minimo": 120.0,
+      "teto": 20.0,
+      "titulo": "",
+      "obs": "",
+      "link": "",
+      "ate": "2026-12-02T12:10:43Z"
+    },
+    {
+      "codigo": "OBRAPRO",
+      "loja": "Mercado Livre",
+      "tipo": "%",
+      "valor": 10.0,
+      "minimo": 129.0,
+      "teto": 40.0,
+      "titulo": "",
+      "obs": "",
+      "link": "https://www.mercadolivre.com.br/social/olhadapromos/lists",
+      "ate": "2026-12-02T12:10:43Z"
     }
   ]
 }
