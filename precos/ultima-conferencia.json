@@ -1,338 +1,332 @@
 {
-  "quando": "2026-12-14T22:28:47Z",
+  "quando": "2026-12-15T16:45:08Z",
   "origem": "schedule",
   "total": 522,
-  "iguais": 406,
+  "iguais": 405,
   "mudaram": [
-    {
-      "slug": "garrafa-forma-de-gelo-2-em-1-portatil-silicone",
-      "produto": "Garrafa Forma De Gelo 2 Em 1 Portátil Silicone",
-      "de": "R$ 32,82",
-      "para": "32,81"
-    },
-    {
-      "slug": "fita-teste-piscina-cloro-ph-alcalinidade",
-      "produto": "Fita Teste Piscina Cloro, Ph, Alcalinidade",
-      "de": "R$ 45,90",
-      "para": "26,62"
-    },
-    {
-      "slug": "clorador-flutuante-para-piscina-suporte",
-      "produto": "Clorador Flutuante Para Piscina Suporte",
-      "de": "R$ 29,90",
-      "para": "26,91"
-    },
-    {
-      "slug": "peneira-metalica-com-engate-rapido-limpeza",
-      "produto": "Peneira Metálica com Engate Rápido Limpeza",
-      "de": "R$ 39,93",
-      "para": "37,69"
-    },
     {
       "slug": "escova-curva-piscina-engate-rapido-limpeza-fundo",
       "produto": "Escova Curva Piscina Engate Rápido Limpeza Fundo",
-      "de": "R$ 35,90",
-      "para": "26,09"
+      "de": "R$ 26,09",
+      "para": "35,90"
     },
     {
-      "slug": "necessaire-organizadora-bolsa-portatil-celular",
-      "produto": "Necessaire organizadora bolsa portatil celular",
-      "de": "R$ 17,60",
-      "para": "R$ 16,50"
+      "slug": "mini-ventilador-soprador-ar-potente-turbo",
+      "produto": "Mini Ventilador Soprador Ar Potente Turbo",
+      "de": "R$ 43,90",
+      "para": "46,90"
     },
     {
-      "slug": "celular-samsung-galaxy-s26-5g-256gb-12gb-ram-cmera",
-      "produto": "Samsung Galaxy S26 5G",
-      "de": "R$ 4.666,00",
-      "para": "4665,56"
+      "slug": "organizador-de-cosmetico-maquiagem-acrilico-2",
+      "produto": "Organizador De Cosmético Maquiagem Acrílico",
+      "de": "R$ 45,90",
+      "para": "R$ 36,90"
+    },
+    {
+      "slug": "kit-com-2-mesas-de-cabeceira-max-com-porta-celular",
+      "produto": "Kit com 2 Mesas de Cabeceira MAX com porta celular",
+      "de": "R$ 128,99",
+      "para": "R$ 129,37"
+    },
+    {
+      "slug": "kit-2-prateleiras-reto-adesivo-premium-suporte",
+      "produto": "Kit 2 Prateleiras Reto Adesivo Premium Suporte",
+      "de": "R$ 49,80",
+      "para": "R$ 77,90"
+    },
+    {
+      "slug": "organizador-algodao-e-cotonetes-acrilico-kit",
+      "produto": "Organizador Algodão E Cotonetes Acrílico Kit",
+      "de": "R$ 13,20",
+      "para": "R$ 13,19"
     },
     {
       "slug": "aspirador-manual-piscina-herbinject-azul",
       "produto": "Aspirador Manual Piscina Herbinject Azul",
-      "de": "R$ 39,91",
-      "para": "42,90"
+      "de": "R$ 42,90",
+      "para": "40,21"
     },
     {
-      "slug": "dispenser-giratorio-organizador-alimentos",
-      "produto": "Dispenser Giratorio Organizador Alimentos",
-      "de": "R$ 78,99",
-      "para": "75,99"
+      "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
+      "produto": "Samsung Galaxy A37 5G",
+      "de": "R$ 1.929,00",
+      "para": "1736,00"
     },
     {
-      "slug": "fritadeira-eletrica-air-fryer-mondial-family-af-30",
-      "produto": "Fritadeira Elétrica Air Fryer Mondial Family AF-30",
-      "de": "R$ 196,11",
-      "para": "R$ 217,90"
+      "slug": "extratora-e-higienizadora-portatil-wap-spotcleaner",
+      "produto": "Extratora e Higienizadora Portatil WAP SpotCleaner",
+      "de": "R$ 522,99",
+      "para": "R$ 589,99"
     },
     {
-      "slug": "misturador-eletrico-recarregavel-usb-3-velocidades",
-      "produto": "Misturador Elétrico Recarregável USB 3 Velocidades",
-      "de": "R$ 17,99",
-      "para": "R$ 18,89"
+      "slug": "frigideira-ceramica-antiaderente-inducao-azul",
+      "produto": "Frigideira Cerâmica Antiaderente Indução Azul",
+      "de": "R$ 51,99",
+      "para": "77,99"
     },
     {
-      "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
-      "produto": "Samsung Galaxy S26 Ultra 5G",
-      "de": "R$ 6.261,00",
-      "para": "5921,00"
+      "slug": "aparador-de-pelos-super-groom-10-mondial",
+      "produto": "Aparador de Pelos Super Groom 10 Mondial",
+      "de": "R$ 104,17",
+      "para": "103,86"
     },
     {
-      "slug": "pre-treino-evolution-300g-soldiers-nutrition-pre",
-      "produto": "Pré Treino Evolution 300g Soldiers Nutrition Pre",
-      "de": "R$ 45,90",
-      "para": "R$ 44,90"
+      "slug": "cozedor-de-ovos-eletrico-portatil-a-vapor-para-ate",
+      "produto": "Cozedor de Ovos Elétrico Portátil a Vapor para até",
+      "de": "R$ 41,90",
+      "para": "39,90"
     },
     {
-      "slug": "parafusadeira-furadeira-48v-profissional",
-      "produto": "Parafusadeira Furadeira 48v Profissional",
-      "de": "R$ 123,40",
-      "para": "129,90"
-    },
-    {
-      "slug": "aparelho-medidor-de-pressao-digital-de-braco-bsp11",
-      "produto": "Aparelho medidor de pressão digital de braço BSP11",
-      "de": "R$ 100,74",
-      "para": "98,19"
-    },
-    {
-      "slug": "kit-5-elastico-para-exercicios-mini-band-crossfit",
-      "produto": "Kit 5 Elástico para Exercícios Mini Band Crossfit",
-      "de": "R$ 9,50",
-      "para": "R$ 14,98"
+      "slug": "lixadeira-de-unhas-eletrica-com-broca-e-motor",
+      "produto": "Lixadeira de Unhas Elétrica com Broca e Motor",
+      "de": "R$ 21,99",
+      "para": "R$ 22,69"
     },
     {
       "slug": "cafeteira-portatil-3-em-1-expresso-eletrica",
       "produto": "Cafeteira Portátil 3 em 1 Expresso Elétrica",
-      "de": "R$ 158,99",
-      "para": "R$ 159,99"
+      "de": "R$ 159,99",
+      "para": "R$ 158,99"
     },
     {
-      "slug": "cozedor-eletrico-multifuncional-de-ovo-milho",
-      "produto": "Cozedor Elétrico Multifuncional De Ovo Milho",
-      "de": "R$ 32,99",
-      "para": "R$ 43,98"
-    },
-    {
-      "slug": "fritadeira-sem-oleo-air-fryer-digital-4l-mondial",
-      "produto": "Fritadeira Sem Óleo Air Fryer Digital 4L Mondial",
-      "de": "R$ 282,55",
-      "para": "249,90"
+      "slug": "panela-eletrica-de-arroz-mondial-pratic-10i",
+      "produto": "Panela Elétrica de Arroz Mondial Pratic 10i",
+      "de": "R$ 319,90",
+      "para": "R$ 269,90"
     },
     {
       "slug": "panela-de-arroz-fast-rice-5-mondial-400w-npe-08-5x",
       "produto": "Panela De Arroz Fast Rice 5 Mondial 400W - NPE-08-5X -",
-      "de": "R$ 174,99",
-      "para": "147,99"
+      "de": "R$ 147,99",
+      "para": "169,99"
     },
     {
       "slug": "panela-eletrica-de-arroz-mondial-700w-pe-42-10x",
       "produto": "Panela Elétrica de Arroz, Mondial, 700W - PE-42-10X -",
-      "de": "R$ 195,78",
-      "para": "200,33"
-    },
-    {
-      "slug": "panela-de-arroz-eletrica-mondial-fast-rice-5",
-      "produto": "Panela de Arroz Elétrica Mondial Fast Rice 5",
-      "de": "R$ 147,26",
-      "para": "R$ 150,21"
-    },
-    {
-      "slug": "saia-para-arvore-de-natal-tapete-base-decorativa",
-      "produto": "Saia para Árvore de Natal Tapete Base Decorativa",
-      "de": "R$ 10,58",
-      "para": "R$ 10,26"
+      "de": "R$ 200,33",
+      "para": "206,53"
     },
     {
       "slug": "arvore-de-natal-pinheiro-1-5m-1-8m-2-1m-2-4m",
       "produto": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m",
-      "de": "R$ 119,99",
-      "para": "R$ 98,91"
+      "de": "R$ 98,91",
+      "para": "R$ 119,99"
     },
     {
-      "slug": "carregador-iphone-turbo-tipo-c-20w-cabo",
-      "produto": "Carregador iPhone Turbo Tipo-C 20W + Cabo",
-      "de": "R$ 17,99",
-      "para": "R$ 18,49"
+      "slug": "festao-aramado-natal-grosso-2-7m-galhos-verde",
+      "produto": "Festão Aramado Natal Grosso 2,7m Galhos Verde",
+      "de": "R$ 41,90",
+      "para": "R$ 53,90"
     },
     {
-      "slug": "bolsa-organizadora-de-cabos-e-eletronicos",
-      "produto": "Bolsa Organizadora de Cabos e Eletrônicos",
-      "de": "R$ 20,59",
-      "para": "R$ 23,68"
+      "slug": "pisca-100-leds-branco-quente-8-funcoes-10mts",
+      "produto": "Pisca 100 LEDs Branco Quente 8 Funções 10Mts",
+      "de": "R$ 24,90",
+      "para": "R$ 17,49"
     },
     {
-      "slug": "conjunto-potes-vidro-hermetico-mantimentos-marmita",
-      "produto": "Conjunto Potes Vidro Hermético Mantimentos Marmita",
-      "de": "R$ 21,00",
-      "para": "R$ 27,89"
+      "slug": "portatil-abdominais-ventosas-fortes-3-ajustes",
+      "produto": "Portátil Abdominais Ventosas Fortes 3 Ajustes",
+      "de": "R$ 38,99",
+      "para": "R$ 41,99"
     },
     {
-      "slug": "creatina-monohidratada-500g-pouch",
-      "produto": "Creatina Monohidratada 500g Pouch",
-      "de": "R$ 74,90",
-      "para": "69,90"
+      "slug": "kit-potes-640ml-marmita-vidro-yab-hermetico-tampa",
+      "produto": "Kit Potes 640ml Marmita Vidro Yab Hermético Tampa",
+      "de": "R$ 39,95",
+      "para": "R$ 39,99"
     },
     {
-      "slug": "kit-4-shorts-2-em-1-duplo-dryfit-masculino",
-      "produto": "Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino",
-      "de": "R$ 92,99",
-      "para": "84,99"
+      "slug": "colchonete-academia-eva-tapete-yoga-pilates",
+      "produto": "Colchonete Academia EVA Tapete Yoga Pilates",
+      "de": "R$ 20,58",
+      "para": "R$ 20,98"
     },
     {
-      "slug": "eps-6905-baianca-epsilon-inteligente-bluetooth",
-      "produto": "Eps-6905 BaIança Epsilon Inteligente Bluetooth",
-      "de": "R$ 25,19",
-      "para": "24,90"
+      "slug": "l-oreal-paris-elseve-oleo-extraordinario-100ml",
+      "produto": "L'Oréal Paris Elseve Óleo Extraordinário 100ml",
+      "de": "R$ 34,90",
+      "para": "35,90"
     },
     {
-      "slug": "kit-jogo-de-ferramentas-aco-carbono-titanium",
-      "produto": "Kit Jogo De Ferramentas Aço Carbono Titanium",
-      "de": "R$ 21,90",
-      "para": "25,00"
+      "slug": "liquidificador-pratic-turbo-mondial",
+      "produto": "Liquidificador Pratic Turbo, Mondial",
+      "de": "R$ 90,08",
+      "para": "97,78"
     },
     {
-      "slug": "parafusadeira-furadeira-de-impacto-the-black-tools",
-      "produto": "Parafusadeira Furadeira De Impacto The Black Tools",
-      "de": "R$ 159,90",
-      "para": "169,90"
+      "slug": "balanca-digital-bioimpedancia-profissional-smart",
+      "produto": "Balança Digital Bioimpedância Profissional smart",
+      "de": "R$ 29,61",
+      "para": "25,19"
     },
     {
-      "slug": "mixer-power-inox-3-em-1-600w-elgin-lunar",
-      "produto": "Mixer Power Inox 3 Em 1 600w Elgin Lunar -",
-      "de": "R$ 122,99",
-      "para": "125,00"
+      "slug": "cafeteira-espresso-philips-walita-cor-preto",
+      "produto": "Cafeteira Espresso Philips Walita Cor Preto",
+      "de": "R$ 212,90",
+      "para": "282,40"
     },
     {
       "slug": "air-fryer-oven-12l-wap-10-funcoes-pre-programadas",
       "produto": "Air Fryer Oven 12L WAP 10 Funções Pré-Programadas",
-      "de": "R$ 899,91",
-      "para": "764,92"
+      "de": "R$ 764,92",
+      "para": "799,92"
+    },
+    {
+      "slug": "fritadeira-eletrica-philips-walita-sem-oleo-220v",
+      "produto": "Fritadeira Elétrica Philips Walita sem Óleo 220V",
+      "de": "R$ 331,55",
+      "para": "367,37"
+    },
+    {
+      "slug": "kit-6-sacos-edredom-organizadores-guarda-roupa",
+      "produto": "Kit 6 Sacos Edredom Organizadores Guarda Roupa",
+      "de": "R$ 63,70",
+      "para": "61,50"
     },
     {
       "slug": "varal-de-chao-dobravel-kontuz-3-andares-e-rodinhas",
       "produto": "Varal de Chão Dobrável KONTUZ 3 Andares e Rodinhas",
-      "de": "R$ 78,80",
-      "para": "69,64"
+      "de": "R$ 69,64",
+      "para": "74,90"
     },
     {
       "slug": "filtro-coador-de-cafe-inox-103-reutilizavel",
       "produto": "Filtro Coador De Café Inox 103 Reutilizável",
-      "de": "R$ 28,85",
-      "para": "29,40"
+      "de": "R$ 29,40",
+      "para": "27,54"
     },
     {
-      "slug": "sanduicheira-eletrica-cadence-san400-preta",
-      "produto": "Sanduicheira Elétrica Cadence SAN400 Preta",
-      "de": "R$ 94,95",
-      "para": "93,89"
+      "slug": "frigideira-panquequeira-antiaderente-22cm-nacional",
+      "produto": "Frigideira Panquequeira Antiaderente 22Cm Nacional",
+      "de": "R$ 28,82",
+      "para": "R$ 26,97"
     },
     {
-      "slug": "massageador-pistola-eletrica-profissional-muscular",
-      "produto": "Massageador Pistola Elétrica Profissional Muscular",
-      "de": "R$ 49,90",
-      "para": "29,90"
+      "slug": "pipoqueira-eletrica-sem-oleo-rapida-e-pratica",
+      "produto": "Pipoqueira Elétrica Sem Óleo Rápida e Prática",
+      "de": "R$ 71,94",
+      "para": "R$ 69,53"
     },
     {
-      "slug": "kit-2-tapete-de-banheiro-antiderrapante-soft-macio",
-      "produto": "Kit 2 Tapete de Banheiro Antiderrapante Soft Macio",
-      "de": "R$ 18,23",
-      "para": "R$ 23,98"
+      "slug": "1-8-litros-chaleira-eletrica-inox-vidro-bule",
+      "produto": "1,8 Litros Chaleira Elétrica Inox Vidro Bule",
+      "de": "R$ 59,90",
+      "para": "R$ 37,90"
     },
     {
-      "slug": "liquidificador-mondial-l-99-turbo",
-      "produto": "Liquidificador Mondial L‑99 Turbo",
-      "de": "R$ 112,99",
-      "para": "R$ 107,34"
+      "slug": "chaleira-eletrica-inox-1-8l-1000w-ou-1200w",
+      "produto": "Chaleira Elétrica Inox 1,8L 1000W ou 1200W",
+      "de": "R$ 44,98",
+      "para": "R$ 42,74"
     },
     {
-      "slug": "apple-2025-ipad-air-de-13-polegadas",
-      "produto": "Apple iPad Air 13\" (M3)",
-      "de": "R$ 7.759,99",
-      "para": "10999,99"
+      "slug": "kit-formas-assadeira-papel-manteiga-descartavel",
+      "produto": "KIT Formas Assadeira Papel Manteiga Descartável",
+      "de": "R$ 12,89",
+      "para": "R$ 12,88"
     },
     {
-      "slug": "celular-samsung-galaxy-s26-5g-256gb-5",
-      "produto": "Samsung Galaxy S26+ 5G",
-      "de": "R$ 5.554,44",
-      "para": "5299,00"
+      "slug": "ar-condicionado-split-12000-btus-inverter-lite",
+      "produto": "Ar-Condicionado Split 12000 BTUs Inverter Lite",
+      "de": "R$ 2.153,46",
+      "para": "2299,00"
     },
     {
-      "slug": "ar-condicionado-inverter-midea-ecomaster-12000btu",
-      "produto": "Ar Condicionado Inverter Midea Ecomaster 12000Btu",
-      "de": "R$ 2.686,00",
-      "para": "3290,00"
+      "slug": "cafeteira-eletrica-jarra-de-inox-30-xicaras-family",
+      "produto": "Cafeteira Elétrica Jarra de Inox 30 Xícaras Family",
+      "de": "R$ 159,99",
+      "para": "R$ 154,99"
     },
     {
-      "slug": "ar-condicionado-split-elgin-eco-inverter-ii-wifi",
-      "produto": "Ar Condicionado Split Elgin Eco Inverter II WiFi",
-      "de": "R$ 2.299,99",
-      "para": "2499,00"
-    },
-    {
-      "slug": "ar-condicionado-split-hw-lg-ai-smart-inverter",
-      "produto": "Ar Condicionado Split HW LG AI Smart Inverter",
-      "de": "R$ 2.399,00",
-      "para": "2409,00"
-    },
-    {
-      "slug": "oleo-nutritivo-ox-nutre-3-em-1-120ml",
-      "produto": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-      "de": "R$ 24,99",
-      "para": "R$ 26,50"
+      "slug": "cafe-aromatizado-torrado-e-moido-italle-sabores",
+      "produto": "Café Aromatizado Torrado e Moido Italle Sabores",
+      "de": "R$ 24,21",
+      "para": "R$ 25,12"
     },
     {
       "slug": "mini-maquina-seladora-de-embalagem",
       "produto": "Mini Máquina Seladora De Embalagem",
-      "de": "R$ 11,98",
-      "para": "R$ 12,98"
+      "de": "R$ 12,98",
+      "para": "R$ 11,98"
     },
     {
-      "slug": "grade-portao-de-protecao-pet-cachorro-caes",
-      "produto": "Grade Portão de Proteção Pet Cachorro Cães",
-      "de": "R$ 59,79",
-      "para": "R$ 58,49"
+      "slug": "caixa-de-areia-higienica-para-gatos-com-bandeja",
+      "produto": "Caixa de Areia Higiênica para Gatos Com Bandeja",
+      "de": "R$ 13,90",
+      "para": "R$ 15,90"
     },
     {
-      "slug": "conjunto-infantil-masculino-de-verao",
-      "produto": "Conjunto Infantil Masculino De Verão",
-      "de": "R$ 39,90",
-      "para": "R$ 39,92"
+      "slug": "brinquedo-pet-corda-kit-com-6-unidades-mordedor",
+      "produto": "Brinquedo Pet Corda, kit com 6 Unidades Mordedor",
+      "de": "R$ 25,80",
+      "para": "R$ 26,49"
+    },
+    {
+      "slug": "tenis-feminino-casual-sapatenis-branco-leve",
+      "produto": "Tenis feminino Casual Sapatenis Branco Leve",
+      "de": "R$ 31,90",
+      "para": "R$ 23,90"
     },
     {
       "slug": "camisa-polo-poliamida-premium-camiseta-masculina",
       "produto": "Camisa Polo Poliamida Premium Camiseta Masculina",
-      "de": "R$ 49,89",
-      "para": "R$ 39,89"
+      "de": "R$ 39,89",
+      "para": "R$ 49,89"
     },
     {
-      "slug": "parafusadeira-e-furadeira-a-bateria-12v-25nm-wf",
-      "produto": "Parafusadeira e Furadeira a Bateria 12V 25Nm WF",
-      "de": "R$ 129,90",
-      "para": "R$ 169,90"
+      "slug": "camisa-social-masculina-manga-longa-slim-fit",
+      "produto": "Camisa Social Masculina Manga longa Slim Fit",
+      "de": "R$ 48,00",
+      "para": "R$ 38,00"
     },
     {
-      "slug": "infantil-caixa-de-som-com-microfones-crianca",
-      "produto": "Infantil Caixa De Som com Microfones Criança",
-      "de": "R$ 33,58",
-      "para": "R$ 33,99"
+      "slug": "kit-adaptador-de-serra-eletrica-tico-sabre",
+      "produto": "Kit Adaptador de Serra Elétrica Tico Sabre",
+      "de": "R$ 27,78",
+      "para": "R$ 27,79"
     },
     {
-      "slug": "camera-externa-ip-a-prova-d-agua-4mp-wifi-ptz",
-      "produto": "Câmera Externa Ip a Prova D'água 4mp wifi ptz",
-      "de": "R$ 58,99",
-      "para": "R$ 59,99"
+      "slug": "colchonete-academia-eva-tapete-yoga-pilates-2",
+      "produto": "Colchonete Academia EVA Tapete Yoga Pilates",
+      "de": "R$ 29,09",
+      "para": "R$ 29,99"
     },
     {
-      "slug": "garrafa-termica-watersy-500ml",
-      "produto": "Garrafa Térmica WATERSY 500ml",
-      "de": "R$ 27,98",
-      "para": "R$ 27,99"
+      "slug": "tapete-de-yoga-nbr-antiderrapante-com-bolsa",
+      "produto": "Tapete de Yoga NBR Antiderrapante Com Bolsa",
+      "de": "R$ 69,90",
+      "para": "R$ 69,80"
     },
     {
-      "slug": "protetor-solar-stick-tonalizante-fps-80",
-      "produto": "Protetor Solar Stick Tonalizante FPS 80",
-      "de": "R$ 119,00",
-      "para": "R$ 129,00"
+      "slug": "conjunto-academia-feminino-canelado-e-legging",
+      "produto": "Conjunto Academia Feminino Canelado e Legging",
+      "de": "R$ 71,89",
+      "para": "R$ 67,36"
+    },
+    {
+      "slug": "escova-secadora-britania-4-em-1-nanoceramica-1300w",
+      "produto": "Escova Secadora Britânia 4 em 1 Nanocerâmica 1300W",
+      "de": "R$ 84,90",
+      "para": "R$ 89,90"
+    },
+    {
+      "slug": "escova-secadora-110v-alisador-eletrica-quente",
+      "produto": "Escova Secadora 110V Alisador Elétrica Quente",
+      "de": "R$ 44,99",
+      "para": "R$ 40,99"
+    },
+    {
+      "slug": "luminaria-de-mesa-led-recarregavel",
+      "produto": "Luminária de Mesa LED Recarregável",
+      "de": "R$ 22,90",
+      "para": "R$ 21,90"
+    },
+    {
+      "slug": "ganchos-adesivos-para-varao-de-cortina-sem-furar",
+      "produto": "Ganchos Adesivos Para Varão de Cortina Sem Furar",
+      "de": "R$ 14,90",
+      "para": "R$ 12,90"
     }
   ],
   "semPreco": [
@@ -427,6 +421,12 @@
       "motivo": "API Shopee: a API não achou esse produto (pode ter saído do ar ou do programa de afiliados)"
     },
     {
+      "slug": "celular-samsung-galaxy-s25-43-5g-512gb-2",
+      "produto": "Celular Samsung Galaxy S25+; 5g, 512gb",
+      "link": "https://meli.la/28FNDG2",
+      "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): nada | pagina (navegador): nada | pagina (WhatsApp): nome, foto"
+    },
+    {
       "slug": "travesseiro-ortopedico-cervical-borboleta-coop",
       "produto": "Travesseiro Ortopédico Cervical Borboleta Coop",
       "link": "https://meli.la/33rtMtr",
@@ -436,18 +436,24 @@
       "slug": "interruptor-inteligente-tuya-wifi-touch-brasil-6-botoes",
       "produto": "Interruptor Inteligente Tuya Wifi Touch Brasil (6 botões)",
       "link": "https://s.click.aliexpress.com/e/_c3avZPJd",
-      "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): nada | pagina (navegador): nada | pagina (WhatsApp): nome, foto | destino: https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=4d2794ce7950456cb31496ee609f05cf-1797287967810-01716-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff"
+      "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): Too many redirects.https://s.click.aliexpress.com/e/_c3avZPJd, https://www.aliexpress.com/item/1005005278664613.html?aff_fcid=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&terminal_id=5a294a5f02274d9b962fdc874c4ccedc&afSmartRedirect=y, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&terminal_id=5a294a5f02274d9b962fdc874c4ccedc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26terminal_id%3D5a294a5f02274d9b962fdc874c4ccedc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=36889e0635c040c4b7ab678d6fd98043&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26terminal_id%3D5a294a5f02274d9b962fdc874c4ccedc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.398842020175080.1797353740377, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&terminal_id=5a294a5f02274d9b962fdc874c4ccedc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26terminal_id%3D5a294a5f02274d9b962fdc874c4ccedc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=c90064d40bf94956b54aed8c73dbdefe&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26terminal_id%3D5a294a5f02274d9b962fdc874c4ccedc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.687319665175079.1797353741126, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&terminal_id=5a294a5f02274d9b962fdc874c4ccedc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26terminal_id%3D5a294a5f02274d9b962fdc874c4ccedc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=9c57279a2a924860a6740e20e9bacb04&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26terminal_id%3D5a294a5f02274d9b962fdc874c4ccedc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.935966496175079.1797353741384, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&terminal_id=5a294a5f02274d9b962fdc874c4ccedc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26terminal_id%3D5a294a5f02274d9b962fdc874c4ccedc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=f5894241fb2546ba9e808004412d68c8&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26terminal_id%3D5a294a5f02274d9b962fdc874c4ccedc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1710737678175079.1797353741704, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&terminal_id=5a294a5f02274d9b962fdc874c4ccedc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26terminal_id%3D5a294a5f02274d9b962fdc874c4ccedc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=5702113771e54473801d6ac4c2f44f24&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26terminal_id%3D5a294a5f02274d9b962fdc874c4ccedc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.636580119175079.1797353741982, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&terminal_id=5a294a5f02274d9b962fdc874c4ccedc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26terminal_id%3D5a294a5f02274d9b962fdc874c4ccedc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=e2cdfc00611d47d194a88ea2422fcf5e&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd%26terminal_id%3D5a294a5f02274d9b962fdc874c4ccedc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.11882601175079.1797353742205, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=5c996de8122142c79f0851dbd6a39632-1797353739303-04147-_c3avZPJd&terminal_id=5a294a5f02274d9b962fdc874c4ccedc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US | pagina (navegador): Too many redirects.https://s.click.aliexpress.com/e/_c3avZPJd, https://www.aliexpress.com/item/1005005278664613.html?aff_fcid=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&terminal_id=83a4da3eda794b7db48d2822071edc0a&afSmartRedirect=y, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&terminal_id=83a4da3eda794b7db48d2822071edc0a&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26terminal_id%3D83a4da3eda794b7db48d2822071edc0a%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=2d2626c5e57c42c3ad3e8a98c83a8f38&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26terminal_id%3D83a4da3eda794b7db48d2822071edc0a%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.903769881175080.1797353742801, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&terminal_id=83a4da3eda794b7db48d2822071edc0a&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26terminal_id%3D83a4da3eda794b7db48d2822071edc0a%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=ec7e6f63c2274d76977257f07d74fe84&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26terminal_id%3D83a4da3eda794b7db48d2822071edc0a%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1692172193175080.1797353743105, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&terminal_id=83a4da3eda794b7db48d2822071edc0a&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26terminal_id%3D83a4da3eda794b7db48d2822071edc0a%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=cda52ede263f4cdc9325226dbe840772&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26terminal_id%3D83a4da3eda794b7db48d2822071edc0a%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.643591995175079.1797353743374, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&terminal_id=83a4da3eda794b7db48d2822071edc0a&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26terminal_id%3D83a4da3eda794b7db48d2822071edc0a%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=bc6577f68ddd4b1fb0b57b59c5c59b71&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26terminal_id%3D83a4da3eda794b7db48d2822071edc0a%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.2044293658175080.1797353743629, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&terminal_id=83a4da3eda794b7db48d2822071edc0a&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26terminal_id%3D83a4da3eda794b7db48d2822071edc0a%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=9ee6eaebc4ef415fa4419b523b188ee0&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26terminal_id%3D83a4da3eda794b7db48d2822071edc0a%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1718469404175079.1797353744046, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&terminal_id=83a4da3eda794b7db48d2822071edc0a&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26terminal_id%3D83a4da3eda794b7db48d2822071edc0a%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=ee839aded7684032b198d6b7832d1e7c&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd%26terminal_id%3D83a4da3eda794b7db48d2822071edc0a%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1080887691175079.1797353744387, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=0960f8c8fcc3492a9e36f1b01897db1f-1797353742419-02431-_c3avZPJd&terminal_id=83a4da3eda794b7db48d2822071edc0a&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US | pagina (WhatsApp): nome, foto | destino: https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=eb15570031d04792aec55c342e76cc75-1797353744670-03238-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff"
     },
     {
       "slug": "interruptor-de-luz-inteligente-tuya-wifi-touch-brasil",
       "produto": "Interruptor de Luz Inteligente Tuya Wifi Touch Brasil",
       "link": "https://s.click.aliexpress.com/e/_c3EOGQpd",
-      "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): nada | pagina (navegador): nada | pagina (WhatsApp): nome, foto | destino: https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=b0f3bfe8cf0f4fbf90620114eaf60527-1797287975389-07601-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff"
+      "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): nada | pagina (navegador): nada | pagina (WhatsApp): nome, foto | destino: https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=ab4790fed83744be8f0f83c589875f58-1797353753148-09175-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff"
     },
     {
       "slug": "apple-iphone-16-128-gb",
       "produto": "Apple iPhone 16",
       "link": "https://meli.la/1wL976k",
+      "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): nada | pagina (navegador): nada | pagina (WhatsApp): nome, foto"
+    },
+    {
+      "slug": "iphone-17e-256gb-preto-distribuidor-autorizado",
+      "produto": "Apple iPhone 17e",
+      "link": "https://meli.la/2JcC7BW",
       "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): nada | pagina (navegador): nada | pagina (WhatsApp): nome, foto"
     },
     {
@@ -469,6 +475,18 @@
       "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): nada | pagina (navegador): nada | pagina (WhatsApp): nome, foto"
     },
     {
+      "slug": "wap-extratora-portatil-spot-cleaner-power-brush-3-em-1",
+      "produto": "WAP Extratora Portátil SPOT CLEANER POWER BRUSH 3 em 1",
+      "link": "https://link.amazon/B06UgjVOR",
+      "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): status 404 | pagina (navegador): status 404 | pagina (WhatsApp): nome, foto | destino: https://amzlinks.in/B06UgjVOR"
+    },
+    {
+      "slug": "bola-voadora-magica-interativa-disco-voador",
+      "produto": "Bola Voadora Mágica Interativa Disco Voador",
+      "link": "https://s.shopee.com.br/8AXznim4oJ",
+      "motivo": "API Shopee: a API não achou esse produto (pode ter saído do ar ou do programa de afiliados)"
+    },
+    {
       "slug": "lava-pelo-pet-escova-banho-cachorro-gato-dispenser",
       "produto": "Lava Pelo Pet Escova Banho Cachorro Gato Dispenser",
       "link": "https://s.shopee.com.br/5q9k73ImNO",
@@ -484,12 +502,6 @@
       "slug": "tenis-street-life-masculino-feminino-queridino",
       "produto": "Tenis Street Life Masculino Feminino Queridino",
       "link": "https://s.shopee.com.br/1W14H6T1k8",
-      "motivo": "API Shopee: a API não achou esse produto (pode ter saído do ar ou do programa de afiliados)"
-    },
-    {
-      "slug": "escova-secadora-britania-4-em-1-nanoceramica-1300w",
-      "produto": "Escova Secadora Britânia 4 em 1 Nanocerâmica 1300W",
-      "link": "https://s.shopee.com.br/9zzcOadQ4J",
       "motivo": "API Shopee: a API não achou esse produto (pode ter saído do ar ou do programa de afiliados)"
     },
     {
@@ -522,7 +534,7 @@
       "produto": "Apple iPhone 18 Pro Max",
       "link": "https://meli.la/2fXqW9L",
       "atual": "R$ 10.289,00",
-      "lido": "961,17",
+      "lido": "10578,00",
       "referencia": "preco posto a mao em 18/10 23:09"
     },
     {
@@ -530,7 +542,7 @@
       "produto": "iPhone 17 Pro Max 256GB - Laranja-cósmico",
       "link": "https://meli.la/2wS1Uaq",
       "atual": "R$ 9.099,00",
-      "lido": "893,79",
+      "lido": "857,35",
       "referencia": "R$ 8.199,00"
     },
     {
@@ -558,12 +570,12 @@
       "referencia": "R$ 2.550,00"
     },
     {
-      "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
-      "produto": "Samsung Galaxy A37 5G",
-      "link": "https://meli.la/2yTLtgG",
-      "atual": "R$ 1.929,00",
-      "lido": "193,38",
-      "referencia": "R$ 1.619,00"
+      "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
+      "produto": "Samsung Galaxy S26 Ultra 5G",
+      "link": "https://meli.la/2mkji2E",
+      "atual": "R$ 5.921,00",
+      "lido": "672,72",
+      "referencia": "R$ 6.749,00"
     },
     {
       "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
@@ -572,6 +584,14 @@
       "atual": "R$ 3.248,00",
       "lido": "333,20",
       "referencia": "R$ 2.948,00"
+    },
+    {
+      "slug": "fritadeira-sem-oleo-air-fryer-digital-4l-mondial",
+      "produto": "Fritadeira Sem Óleo Air Fryer Digital 4L Mondial",
+      "link": "https://meli.la/1eFBrXD",
+      "atual": "R$ 249,90",
+      "lido": "49,33",
+      "referencia": "R$ 157,56"
     },
     {
       "slug": "panela-de-arroz-bianca-rice-5-mondial-400w-npe-05-5x",
@@ -614,6 +634,14 @@
       "referencia": "R$ 495,69"
     },
     {
+      "slug": "kit-jogo-de-ferramentas-aco-carbono-titanium",
+      "produto": "Kit Jogo De Ferramentas Aço Carbono Titanium",
+      "link": "https://meli.la/2TUExAZ",
+      "atual": "R$ 25,00",
+      "lido": "49,99",
+      "referencia": "R$ 13,45"
+    },
+    {
       "slug": "air-fryer-elgin-facilita-fry-3-5l-1400w",
       "produto": "Air Fryer Elgin Facilita Fry 3,5L 1400W",
       "link": "https://meli.la/2mnyAnA",
@@ -636,14 +664,6 @@
       "atual": "R$ 454,09",
       "lido": "48,25",
       "referencia": "R$ 422,75"
-    },
-    {
-      "slug": "celular-samsung-galaxy-s25-43-5g-512gb-2",
-      "produto": "Celular Samsung Galaxy S25+; 5g, 512gb",
-      "link": "https://meli.la/28FNDG2",
-      "atual": "R$ 3.499,00",
-      "lido": "659,90",
-      "referencia": "R$ 2.518,00"
     },
     {
       "slug": "amazon-echo-dot-5-geracao-com-alexa-e-som",
@@ -682,7 +702,7 @@
       "produto": "Apple iPad 11ª geração (A16)",
       "link": "https://meli.la/1WGpzU1",
       "atual": "R$ 3.218,00",
-      "lido": "328,57",
+      "lido": "324,64",
       "referencia": "R$ 3.229,00"
     },
     {
@@ -698,7 +718,7 @@
       "produto": "Apple iPhone 17",
       "link": "https://meli.la/1d4TwCk",
       "atual": "R$ 5.683,00",
-      "lido": "622,39",
+      "lido": "622,10",
       "referencia": "R$ 5.593,00"
     },
     {
@@ -708,14 +728,6 @@
       "atual": "R$ 3.165,00",
       "lido": "329,90",
       "referencia": "R$ 3.149,00"
-    },
-    {
-      "slug": "iphone-17e-256gb-preto-distribuidor-autorizado",
-      "produto": "Apple iPhone 17e",
-      "link": "https://meli.la/2JcC7BW",
-      "atual": "R$ 4.784,00",
-      "lido": "463,35",
-      "referencia": "R$ 4.499,00"
     },
     {
       "slug": "apple-iphone-15-128-gb",
@@ -730,7 +742,7 @@
       "produto": "Ar Condicionado 12000 Btus LG Dual Inverter IA",
       "link": "https://meli.la/1U7gE6d",
       "atual": "R$ 2.498,00",
-      "lido": "299,99",
+      "lido": "312,70",
       "referencia": "R$ 2.299,00"
     },
     {
@@ -746,23 +758,15 @@
       "produto": "Ar Condicionado Split Zen Agratto 12000 Btus Frio",
       "link": "https://meli.la/2DYctmw",
       "atual": "R$ 1.979,00",
-      "lido": "234,90",
+      "lido": "212,90",
       "referencia": "R$ 1.804,00"
-    },
-    {
-      "slug": "ar-condicionado-split-12000-btus-inverter-lite",
-      "produto": "Ar-Condicionado Split 12000 BTUs Inverter Lite",
-      "link": "https://link.amazon/B0akagErm",
-      "atual": "R$ 2.153,46",
-      "lido": "132,00",
-      "referencia": "R$ 1.977,89"
     },
     {
       "slug": "cortador-fatiador-de-ovos-cozido-em-aco-inoxidavel",
       "produto": "Cortador Fatiador De Ovos Cozido em Aço Inoxidável",
       "link": "https://s.shopee.com.br/1BNgGgTF2f",
       "atual": "R$ 29,80",
-      "lido": "R$ 13,40",
+      "lido": "R$ 13,41",
       "referencia": "R$ 29,80"
     },
     {
@@ -770,7 +774,7 @@
       "produto": "Air Fryer Oven Philco PAF15C 15L 220V Preta - R$ 512,90",
       "link": "https://meli.la/1aK3Nq7",
       "atual": "R$ 479,00",
-      "lido": "52,89",
+      "lido": "46,32",
       "referencia": "R$ 512,90"
     }
   ],
@@ -1067,7 +1071,6 @@
     "kit-2-tapete-de-banheiro-antiderrapante-soft-macio",
     "kit-com-2-tapete-antiderrapante-absorvente",
     "bb-creambase-corretivo-com-esponja-com-formato",
-    "celular-samsung-galaxy-s25-43-5g-512gb-2",
     "romantic-crown-mochila-de-viagem-expansivel",
     "romantic-crown-mochila-viagem-feminina-masculina",
     "liquidificador-britania-2-6l-4-velocidades",
@@ -1103,7 +1106,6 @@
     "apple-ipad-wifi-9th-geracao-cinza-espacial-a2602",
     "iphone-17-256-gb-branco-distribuidor-autorizado",
     "iphone-16e-128-gb-preto-distribuidor-autorizado",
-    "iphone-17e-256gb-preto-distribuidor-autorizado",
     "apple-iphone-15-128-gb",
     "apple-ipad-pro-wi-fi-de-12-9-polegadas-cellular",
     "apple-ipad-pro-wi-fi-de-11-polegadas-1-tb",
@@ -1168,8 +1170,6 @@
     "iogurteira-eletrica-para-fazer-iogurte-grego-em-casa",
     "tapete-de-banheiro-antiderrapante-bolinha-macarrao",
     "5-caixa-para-panetone-500g-com-tampa-de-acetato",
-    "wap-extratora-portatil-spot-cleaner-power-brush-3-em-1",
-    "bola-voadora-magica-interativa-disco-voador",
     "brinquedo-de-cachorro-pelucia-mordedor-pet",
     "kit-brinquedos-para-cachorro-galinha-gritante",
     "tela-de-protecao-para-cachorro-ou-bebe-cerca",
@@ -1245,6 +1245,7 @@
     "conjunto-academia-feminino-canelado-e-legging",
     "extensor-tensao-forte-faixa-elastica-2-elasticos",
     "fadvan-4d-w-eyelash-extensao-fas-falso-estilo",
+    "escova-secadora-britania-4-em-1-nanoceramica-1300w",
     "esmalte-metalizado-efeito-gel-seca-sem-cabine",
     "base-fortalecedora-blant-endurecedora-blindagem",
     "kit-3-bolsas-necessaires-washbag-transparente",
@@ -1273,7 +1274,7 @@
   ],
   "shopee": {
     "status": {
-      "quando": "2026-12-14T22:28:48Z",
+      "quando": "2026-12-15T16:45:09Z",
       "teste": false,
       "links": 392,
       "ok": 372,
@@ -1282,13 +1283,20 @@
   },
   "anuncios": {
     "conferidos": 168,
-    "iguais": 94,
+    "iguais": 87,
     "pendentes": [
       {
         "slug": "samsung-galaxy-s25-5g-256gb-12gb-camera-tripla",
         "loja": "Amazon",
-        "link": "https://link.amazon/B0dLfPPU4",
+        "link": "https://link.amazon/B04VwUtUN",
         "atual": "R$ 3.888,00",
+        "lido": "R$ 4.332,00"
+      },
+      {
+        "slug": "celular-samsung-galaxy-s26-fe-128gb-8gb-ram-tela",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B01aESrhc",
+        "atual": "R$ 3.887,77",
         "lido": "R$ 3.887,78"
       },
       {
@@ -1296,107 +1304,135 @@
         "loja": "Amazon",
         "link": "https://link.amazon/B0gjV7qSG",
         "atual": "R$ 10.752,81",
-        "lido": "R$ 10.761,84"
+        "lido": "R$ 10.760,71"
       },
       {
         "slug": "iphone-18-pro-256gb-preto-somente-esim",
         "loja": "Amazon",
         "link": "https://link.amazon/B005XNMIm",
         "atual": "R$ 10.772,73",
-        "lido": "R$ 10.767,33"
+        "lido": "R$ 10.764,14"
       },
       {
         "slug": "iphone-18-pro-256gb-preto-somente-esim",
         "loja": "Amazon",
         "link": "https://link.amazon/B0bgJJ3Qi",
         "atual": "R$ 10.619,42",
-        "lido": "R$ 10.610,43"
+        "lido": "R$ 10.605,55"
       },
       {
         "slug": "iphone-18-pro-256gb-preto-somente-esim",
         "loja": "Amazon",
         "link": "https://link.amazon/B00i1rCGe",
         "atual": "R$ 10.444,43",
-        "lido": "R$ 10.999,99"
+        "lido": "R$ 10.760,71"
       },
       {
-        "slug": "iphone-18-pro-max-256gb-preto-somente-esim",
-        "loja": "Mercado Livre",
-        "link": "https://meli.la/1ohUHDP",
-        "atual": "R$ 12.539,00",
-        "lido": "R$ 11.707,00"
+        "slug": "celular-samsung-galaxy-s25-ultra-5g-256gb",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B00uSmv1Q",
+        "atual": "R$ 5.977,17",
+        "lido": "R$ 5.624,90"
       },
       {
-        "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
-        "loja": "Outra loja",
-        "link": "https://link.amazon/B098ObooL",
-        "atual": "R$ 6.999,00",
-        "lido": "R$ 7.699,90"
+        "slug": "celular-samsung-galaxy-s25-ultra-5g-256gb",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B0aD3J6Lo",
+        "atual": "R$ 6.554,00",
+        "lido": "R$ 5.899,00"
       },
       {
         "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
         "loja": "Amazon",
-        "link": "https://link.amazon/B0hTD3IKp",
-        "atual": "R$ 2.999,00",
-        "lido": "R$ 3.887,78"
+        "link": "https://link.amazon/B03whGMBe",
+        "atual": "R$ 3.479,00",
+        "lido": "R$ 3.998,89"
+      },
+      {
+        "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B01wPudDv",
+        "atual": "R$ 3.479,00",
+        "lido": "R$ 3.989,00"
       },
       {
         "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
         "loja": "Amazon",
         "link": "https://link.amazon/B0eDWBHba",
         "atual": "R$ 3.811,18",
-        "lido": "R$ 3.809,04"
+        "lido": "R$ 3.760,25"
+      },
+      {
+        "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B03YuvRTr",
+        "atual": "R$ 3.479,00",
+        "lido": "R$ 3.998,89"
+      },
+      {
+        "slug": "medicube-pdrn-pink-collagen-volume-multi-balm-10g",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2FLd15n",
+        "atual": "R$ 75,99",
+        "lido": "R$ 90,00"
+      },
+      {
+        "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B03gBwdmU",
+        "atual": "R$ 4.864,79",
+        "lido": "R$ 4.834,11"
+      },
+      {
+        "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B0bOdid5e",
+        "atual": "R$ 4.823,50",
+        "lido": "R$ 5.208,86"
+      },
+      {
+        "slug": "celular-samsung-galaxy-s26-5g-256gb-5",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B0gZQr6hx",
+        "atual": "R$ 6.299,00",
+        "lido": "R$ 6.554,00"
+      }
+    ],
+    "mudaram": [
+      {
+        "slug": "samsung-galaxy-s25-5g-256gb-12gb-camera-tripla",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B0dLfPPU4",
+        "de": "R$ 3.888,00",
+        "para": "R$ 3.887,78"
+      },
+      {
+        "slug": "iphone-18-pro-max-256gb-preto-somente-esim",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1ohUHDP",
+        "de": "R$ 12.539,00",
+        "para": "R$ 11.707,00"
+      },
+      {
+        "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
+        "loja": "Outra loja",
+        "link": "https://link.amazon/B098ObooL",
+        "de": "R$ 6.999,00",
+        "para": "R$ 7.699,90"
       },
       {
         "slug": "panela-eletrica-de-arroz-pratic-rice-pe-43-6x-inox",
         "loja": "Mercado Livre",
         "link": "https://meli.la/2315FMj",
-        "atual": "R$ 249,00",
-        "lido": "R$ 319,90"
-      }
-    ],
-    "mudaram": [
-      {
-        "slug": "celular-samsung-galaxy-s26-5g-256gb-12gb-ram-cmera",
-        "loja": "Outra loja",
-        "link": "https://link.amazon/B0epLOItP",
-        "de": "R$ 4.666,00",
-        "para": "R$ 4.665,56"
+        "de": "R$ 249,00",
+        "para": "R$ 319,90"
       },
       {
-        "slug": "celular-samsung-galaxy-s25-ultra-5g-256gb",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B00uSmv1Q",
-        "de": "R$ 5.299,00",
-        "para": "R$ 5.977,17"
-      },
-      {
-        "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B0acaCsyw",
-        "de": "R$ 2.777,00",
-        "para": "R$ 2.776,67"
-      },
-      {
-        "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B01rKoMmq",
-        "de": "R$ 2.049,08",
-        "para": "R$ 2.221,00"
-      },
-      {
-        "slug": "bolsa-organizadora-de-cabos-e-eletronicos",
+        "slug": "strobo-pisca-cordao-natal-500-leds-50m-prova",
         "loja": "Shopee",
-        "link": "https://s.shopee.com.br/5q9RBMsnYc",
-        "de": "R$ 25,88",
-        "para": "R$ 25,02"
-      },
-      {
-        "slug": "conjunto-potes-vidro-hermetico-mantimentos-marmita",
-        "loja": "Shopee",
-        "link": "https://s.shopee.com.br/8VA2VQDdou",
-        "de": "R$ 21,00",
-        "para": "R$ 27,89"
+        "link": "https://s.shopee.com.br/30pFoFjYwh",
+        "de": "R$ 249,00",
+        "para": "R$ 219,90"
       }
     ],
     "barrados": [
@@ -1453,7 +1489,7 @@
         "slug": "celular-samsung-galaxy-s26-5g-256gb-12gb-ram-cmera",
         "loja": "Mercado Livre",
         "link": "https://meli.la/19gsDi4",
-        "lido": "R$ 466,60",
+        "lido": "R$ 480,49",
         "principal": "R$ 4.665,56"
       },
       {
@@ -1502,7 +1538,7 @@
         "slug": "celular-samsung-galaxy-s25-ultra-5g-256gb",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1M5wEHW",
-        "lido": "R$ 643,11",
+        "lido": "R$ 655,40",
         "principal": "R$ 4.798,00"
       },
       {
@@ -1523,21 +1559,21 @@
         "slug": "celular-samsung-galaxy-s25-ultra-5g-256gb",
         "loja": "Mercado Livre",
         "link": "https://meli.la/2zz9UHL",
-        "lido": "R$ 879,90",
+        "lido": "R$ 720,88",
         "principal": "R$ 4.798,00"
       },
       {
         "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1BRdN9x",
-        "lido": "R$ 222,10",
+        "lido": "R$ 189,33",
         "principal": "R$ 2.419,00"
       },
       {
         "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1Tzf8zK",
-        "lido": "R$ 242,60",
+        "lido": "R$ 269,90",
         "principal": "R$ 2.419,00"
       },
       {
@@ -1551,7 +1587,7 @@
         "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1WhcE1a",
-        "lido": "R$ 231,80",
+        "lido": "R$ 277,67",
         "principal": "R$ 2.419,00"
       },
       {
@@ -1565,42 +1601,42 @@
         "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1rCMkSR",
-        "lido": "R$ 174,99",
-        "principal": "R$ 1.929,00"
+        "lido": "R$ 176,70",
+        "principal": "R$ 1.736,00"
       },
       {
         "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1yNAJBz",
-        "lido": "R$ 163,50",
-        "principal": "R$ 1.929,00"
+        "lido": "R$ 209,90",
+        "principal": "R$ 1.736,00"
       },
       {
         "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
         "loja": "Mercado Livre",
         "link": "https://meli.la/17xzqfE",
         "lido": "R$ 209,90",
-        "principal": "R$ 1.929,00"
+        "principal": "R$ 1.736,00"
       },
       {
         "slug": "extratora-e-higienizadora-portatil-wap-spotcleaner",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1NqjND9",
         "lido": "R$ 52,90",
-        "principal": "R$ 522,99"
+        "principal": "R$ 589,99"
       },
       {
         "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1PdZsTk",
-        "lido": "R$ 851,10",
+        "lido": "R$ 720,99",
         "principal": "R$ 5.921,00"
       },
       {
         "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1gtPdfZ",
-        "lido": "R$ 799,90",
+        "lido": "R$ 720,99",
         "principal": "R$ 5.921,00"
       },
       {
@@ -1621,14 +1657,14 @@
         "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1uKWzjz",
-        "lido": "R$ 14.199,00",
+        "lido": "R$ 12.999,00",
         "principal": "R$ 5.921,00"
       },
       {
         "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1yVXM5E",
-        "lido": "R$ 272,97",
+        "lido": "R$ 318,80",
         "principal": "R$ 3.248,00"
       },
       {
@@ -1642,7 +1678,14 @@
         "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
         "loja": "Mercado Livre",
         "link": "https://meli.la/2iaFhf3",
-        "lido": "R$ 313,34",
+        "lido": "R$ 318,80",
+        "principal": "R$ 3.248,00"
+      },
+      {
+        "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B0hTD3IKp",
+        "lido": "R$ 1.199,00",
         "principal": "R$ 3.248,00"
       },
       {
@@ -1667,17 +1710,10 @@
         "principal": "R$ 503,64"
       },
       {
-        "slug": "medicube-pdrn-pink-collagen-volume-multi-balm-10g",
-        "loja": "Mercado Livre",
-        "link": "https://meli.la/2FLd15n",
-        "lido": "R$ 52,00",
-        "principal": "R$ 125,73"
-      },
-      {
         "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1LU5E25",
-        "lido": "R$ 379,70",
+        "lido": "R$ 385,10",
         "principal": "R$ 3.218,00"
       },
       {
@@ -1691,7 +1727,7 @@
         "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
         "loja": "Amazon",
         "link": "https://link.amazon/B0bELM6O4",
-        "lido": "R$ 7.299,00",
+        "lido": "R$ 7.499,00",
         "principal": "R$ 3.218,00"
       },
       {
@@ -1761,7 +1797,14 @@
         "slug": "apple-iphone-16-128-gb",
         "loja": "Mercado Livre",
         "link": "https://meli.la/131ADZ2",
-        "lido": "R$ 488,38",
+        "lido": "R$ 524,72",
+        "principal": "R$ 4.752,00"
+      },
+      {
+        "slug": "apple-iphone-16-128-gb",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/16D9G7n",
+        "lido": "R$ 541,98",
         "principal": "R$ 4.752,00"
       },
       {
@@ -1777,6 +1820,11 @@
         "slug": "iphone-18-pro-max-256gb-preto-somente-esim",
         "loja": "Mercado Livre",
         "link": "https://meli.la/2aqeq61"
+      },
+      {
+        "slug": "iphone-18-pro-max-256gb-preto-somente-esim",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2nLzYki"
       },
       {
         "slug": "celular-samsung-galaxy-s25-ultra-5g-256gb",
