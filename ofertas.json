@@ -57,7 +57,7 @@
         "link": "https://meli.la/2S99bBL",
         "loja": "Mercado Livre",
         "preco": "R$ 33,50",
-        "conferido": "2026-12-25T06:05:56Z",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/6e2cf82b-eb7c-47f2-8534-5ce3c40d140f.webp"
@@ -284,7 +284,7 @@
   },
   {
     "produto": "Kit 10 Pote Vidro Hermético Marmita 640ml",
-    "preco": "R$ 99,90",
+    "preco": "R$ 54,90",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Cozinha",
@@ -298,7 +298,7 @@
     "precoAPrazo": "",
     "liberacao": "2026-10-29T00:16:09Z",
     "fixo": true,
-    "precoConferido": "2026-12-25T13:52:19Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Organizador De Cosmético Maquiagem Acrílico",
@@ -789,7 +789,9 @@
         "imagem": "https://farejadinhosdayang.com.br/assets/b3296023-b631-4228-a910-b037345c24a4.jpg",
         "variacao": "Dourado",
         "cor": "#D8B66A",
-        "tamanho": "256GB"
+        "tamanho": "256GB",
+        "pendente": "R$ 7.498,00",
+        "pendenteEm": "2026-12-25T20:00:43Z"
       },
       {
         "link": "https://meli.la/17MjX5v",
@@ -801,7 +803,9 @@
         "imagem": "https://farejadinhosdayang.com.br/assets/da27405b-f838-40cf-99fc-a16de7e1d456.jpg",
         "variacao": "Prata",
         "cor": "#D9DCE1",
-        "tamanho": "256GB"
+        "tamanho": "256GB",
+        "pendente": "R$ 7.498,00",
+        "pendenteEm": "2026-12-25T20:00:43Z"
       },
       {
         "link": "https://meli.la/2HXsRws",
@@ -911,7 +915,9 @@
         "imagem": "https://farejadinhosdayang.com.br/assets/9361e4d6-9898-4dae-817b-1efcbaed41ee.jpg",
         "variacao": "Verde-pistache",
         "cor": "#B8D3A2",
-        "tamanho": "128GB"
+        "tamanho": "128GB",
+        "pendente": "R$ 3.659,90",
+        "pendenteEm": "2026-12-25T20:00:43Z"
       }
     ],
     "precoConferido": "2026-12-25T13:52:19Z"
@@ -940,16 +946,14 @@
       {
         "link": "https://link.amazon/B0gjV7qSG",
         "loja": "Amazon",
-        "preco": "R$ 10.199,15",
-        "conferido": "2026-12-24T13:59:58Z",
+        "preco": "R$ 10.747,80",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/f239387f-12a3-41b3-82df-8cce8f557681.jpg",
         "variacao": "Bordô",
         "cor": "#7A1F2B",
-        "tamanho": "256GB",
-        "pendente": "R$ 10.747,80",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "256GB"
       },
       {
         "link": "https://link.amazon/B005XNMIm",
@@ -966,16 +970,14 @@
       {
         "link": "https://link.amazon/B0bgJJ3Qi",
         "loja": "Amazon",
-        "preco": "R$ 10.588,06",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 10.595,35",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/235a555b-e059-45d2-a47a-17c93022a917.jpg",
         "variacao": "Prateado",
         "cor": "#D9DCE1",
-        "tamanho": "256GB",
-        "pendente": "R$ 10.595,35",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "256GB"
       },
       {
         "link": "https://link.amazon/B00i1rCGe",
@@ -1038,7 +1040,9 @@
         "imagem": "https://farejadinhosdayang.com.br/assets/fadb69a2-f483-4cfc-aaf7-86835124dae7.jpg",
         "variacao": "Prateado",
         "cor": "#D9DCE1",
-        "tamanho": "512GB"
+        "tamanho": "512GB",
+        "pendente": "R$ 10.199,00",
+        "pendenteEm": "2026-12-25T20:00:43Z"
       },
       {
         "link": "https://meli.la/1ohUHDP",
@@ -1068,7 +1072,7 @@
   },
   {
     "produto": "iPhone 17 Pro Max 256GB - Laranja-cósmico",
-    "preco": "R$ 9.099,00",
+    "preco": "R$ 8.341,00",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Celulares",
@@ -1078,12 +1082,12 @@
     "url": "https://farejadinhosdayang.com.br/ofertas/iphone-17-pro-max-256gb-laranja-cosmico/",
     "slug": "iphone-17-pro-max-256gb-laranja-cosmico",
     "data": "2026-10-18T15:10:05Z",
-    "precoAVista": "R$ 9.099,00",
+    "precoAVista": "R$ 8.341,00",
     "precoAPrazo": "10790,00",
     "liberacao": "2026-10-21T20:42:04Z",
     "precoManual": "2026-10-19T11:22:11Z",
     "parcelas": 10,
-    "precoConferido": "2026-12-19T06:24:01Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Apple iPhone 17 Pro",
@@ -1109,16 +1113,14 @@
       {
         "link": "https://link.amazon/B017sKQOO",
         "loja": "Amazon",
-        "preco": "R$ 9.799,00",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 8.599,00",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/bc320b4a-a6a1-4365-842b-0a48b8513585.jpg",
         "variacao": "Laranja-cósmico",
         "cor": "#E2742F",
-        "tamanho": "256GB",
-        "pendente": "R$ 8.599,00",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "256GB"
       },
       {
         "link": "https://link.amazon/B0b3Rh0DK",
@@ -1220,7 +1222,7 @@
         "link": "https://s.shopee.com.br/W7VW1nXUc",
         "loja": "Shopee",
         "preco": "R$ 13,96",
-        "conferido": "2026-12-25T06:05:56Z",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/5909e84a-a0aa-4101-86e6-527945314011.jpg"
@@ -1260,7 +1262,7 @@
   },
   {
     "produto": "Samsung Galaxy S25 Ultra 5G",
-    "preco": "R$ 5.898,00",
+    "preco": "R$ 5.711,00",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Celulares",
@@ -1270,7 +1272,7 @@
     "url": "https://farejadinhosdayang.com.br/ofertas/celular-samsung-galaxy-s25-ultra-5g-256gb/",
     "slug": "celular-samsung-galaxy-s25-ultra-5g-256gb",
     "data": "2026-10-18T15:10:05Z",
-    "precoAVista": "R$ 5.898,00",
+    "precoAVista": "R$ 5.711,00",
     "precoAPrazo": "6443,00",
     "liberacao": "2026-10-18T20:00:30Z",
     "precoManual": "2026-10-22T20:24:30Z",
@@ -1393,7 +1395,7 @@
         "link": "https://meli.la/2zz9UHL",
         "loja": "Mercado Livre",
         "preco": "R$ 3.499,00",
-        "conferido": "2026-12-25T06:05:56Z",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/a1b2a935-7ecb-4796-9e7a-4f9eaed4d832.jpg",
@@ -1402,7 +1404,7 @@
         "tamanho": "512GB"
       }
     ],
-    "precoConferido": "2026-12-24T00:29:53Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Samsung Galaxy A57 5G",
@@ -1437,7 +1439,7 @@
         "link": "https://meli.la/1Tzf8zK",
         "loja": "Mercado Livre",
         "preco": "R$ 2.499,00",
-        "conferido": "2026-12-25T06:05:56Z",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/7026b109-805d-4e92-bc28-663630ff06ed.jpg",
@@ -1448,16 +1450,14 @@
       {
         "link": "https://meli.la/1AzGze7",
         "loja": "Mercado Livre",
-        "preco": "R$ 2.692,00",
-        "conferido": "2026-12-24T13:59:58Z",
+        "preco": "R$ 2.465,00",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/aa497acc-8146-427f-857b-bdb99f944b03.jpg",
         "variacao": "Cinza",
         "cor": "#9AA0A6",
-        "tamanho": "256GB",
-        "pendente": "R$ 2.465,00",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "256GB"
       },
       {
         "link": "https://meli.la/1WhcE1a",
@@ -1487,15 +1487,13 @@
         "link": "https://link.amazon/B03VydtYP",
         "loja": "Amazon",
         "preco": "R$ 2.776,67",
-        "conferido": "2026-12-24T20:09:43Z",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/676deb1b-e569-4c88-9634-488f6c38e7f1.jpg",
         "variacao": "Azul-escuro",
         "cor": "#2C3E66",
-        "tamanho": "256GB",
-        "pendente": "R$ 2.600,00",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "256GB"
       },
       {
         "link": "https://link.amazon/B0acaCsyw",
@@ -1560,16 +1558,14 @@
       {
         "link": "https://link.amazon/B04pJlKfA",
         "loja": "Amazon",
-        "preco": "R$ 1.978,35",
-        "conferido": "2026-12-25T00:23:25Z",
+        "preco": "R$ 2.038,37",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/6aa17578-1757-4e7a-bdf4-01483b515bea.jpg",
         "variacao": "Azul-escuro",
         "cor": "#2C3E66",
-        "tamanho": "128GB",
-        "pendente": "R$ 2.038,37",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "128GB"
       },
       {
         "link": "https://link.amazon/B09NMtUSS",
@@ -1630,14 +1626,12 @@
       {
         "link": "https://meli.la/17xzqfE",
         "loja": "Mercado Livre",
-        "preco": "R$ 1.987,00",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 1.948,00",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "variacao": "Lilás",
-        "imagem": "https://farejadinhosdayang.com.br/assets/af7b1fc5-53d3-4249-8def-b97677e0ad0b.jpg",
-        "pendente": "R$ 1.948,00",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "imagem": "https://farejadinhosdayang.com.br/assets/af7b1fc5-53d3-4249-8def-b97677e0ad0b.jpg"
       },
       {
         "link": "https://link.amazon/B0cxsOo6f",
@@ -1769,7 +1763,9 @@
         "imagem": "https://farejadinhosdayang.com.br/assets/c79ff9c0-683d-4923-bb78-8e2252d1620c.jpg",
         "variacao": "Grafite",
         "cor": "#3A3D42",
-        "tamanho": "256GB"
+        "tamanho": "256GB",
+        "pendente": "R$ 2.210,00",
+        "pendenteEm": "2026-12-25T20:00:43Z"
       },
       {
         "link": "https://link.amazon/B02BDdRkq",
@@ -1883,7 +1879,7 @@
   },
   {
     "produto": "STARTOOLS Chaleira Jarra Elétrica 110V ou 220V 1.8",
-    "preco": "R$ 39,99",
+    "preco": "R$ 41,99",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Cozinha",
@@ -1897,8 +1893,7 @@
     "precoAPrazo": "",
     "liberacao": "2026-10-27T14:51:43Z",
     "fixo": true,
-    "precoConferido": "2026-12-23T00:03:23Z",
-    "semPrecoDesde": "2026-12-24T20:12:42Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Garrafa Coqueteleira com Repartição e Porta",
@@ -2067,7 +2062,7 @@
         "link": "https://meli.la/1NqjND9",
         "loja": "Mercado Livre",
         "preco": "R$ 549,90",
-        "conferido": "2026-12-25T06:05:56Z",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true
       }
@@ -2095,7 +2090,7 @@
   },
   {
     "produto": "Samsung Galaxy S26 Ultra 5G",
-    "preco": "R$ 5.898,00",
+    "preco": "R$ 5.711,00",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Celulares",
@@ -2105,7 +2100,7 @@
     "url": "https://farejadinhosdayang.com.br/ofertas/samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb/",
     "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
     "data": "2026-10-23T00:12:14Z",
-    "precoAVista": "R$ 5.898,00",
+    "precoAVista": "R$ 5.711,00",
     "precoAPrazo": "7499,00",
     "liberacao": "2026-10-23T20:20:00Z",
     "precoManual": "2026-10-28T00:17:48Z",
@@ -2134,8 +2129,8 @@
         "variacao": "Azul",
         "cor": "#3E6FB6",
         "tamanho": "256GB",
-        "pendente": "R$ 7.344,00",
-        "pendenteEm": "2026-12-25T00:23:25Z"
+        "pendente": "R$ 9.519,00",
+        "pendenteEm": "2026-12-25T20:00:43Z"
       },
       {
         "link": "https://meli.la/1gtPdfZ",
@@ -2178,16 +2173,14 @@
       {
         "link": "https://meli.la/1yGd4Kv",
         "loja": "Mercado Livre",
-        "preco": "R$ 8.114,00",
-        "conferido": "2026-12-25T06:05:56Z",
+        "preco": "R$ 8.175,00",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/9f64cd35-f31e-4954-8f12-821fb43d5b3a.jpg",
         "variacao": "Azul",
         "cor": "#3E6FB6",
-        "tamanho": "512GB",
-        "pendente": "R$ 8.175,00",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "512GB"
       },
       {
         "link": "https://meli.la/1wVtQsx",
@@ -2219,7 +2212,7 @@
     "variacao": "Preto",
     "cor": "#2B2B2B",
     "tamanho": "256GB",
-    "precoConferido": "2026-12-24T00:29:53Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Samsung Galaxy S25 FE 5G",
@@ -2277,16 +2270,14 @@
       {
         "link": "https://link.amazon/B03whGMBe",
         "loja": "Amazon",
-        "preco": "R$ 4.449,97",
-        "conferido": "2026-12-25T00:23:25Z",
+        "preco": "R$ 4.448,65",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/11dc8035-bc95-4dbb-a268-019405654b58.jpg",
         "variacao": "Azul-marinho",
         "cor": "#2F3E66",
-        "tamanho": "128GB",
-        "pendente": "R$ 4.448,65",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "128GB"
       },
       {
         "link": "https://link.amazon/B0hInp9wQ",
@@ -2783,7 +2774,7 @@
   },
   {
     "produto": "Mop Giratório 8l Rodinhas Esfregão Cesto Inox",
-    "preco": "R$ 73,99",
+    "preco": "R$ 54,93",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Casa",
@@ -2796,7 +2787,7 @@
     "precoAVista": "",
     "precoAPrazo": "",
     "liberacao": "2026-10-31T12:45:00Z",
-    "precoConferido": "2026-12-23T20:09:03Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Mop Slim Com Balde E Esfregão - Simplo",
@@ -2903,7 +2894,7 @@
   },
   {
     "produto": "Cuscuzeiro Individual Mini Tetinha Alumínio Polido",
-    "preco": "R$ 32,90",
+    "preco": "R$ 47,97",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Utilidades",
@@ -2916,7 +2907,7 @@
     "precoAVista": "",
     "precoAPrazo": "",
     "liberacao": "2026-10-29T17:37:53Z",
-    "precoConferido": "2026-12-25T13:52:19Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Torneira De Pia Gourmet Flexível De Parede Jato",
@@ -3704,13 +3695,11 @@
       {
         "link": "https://meli.la/2315FMj",
         "loja": "Mercado Livre",
-        "preco": "R$ 249,00",
-        "conferido": "2026-12-25T06:05:56Z",
+        "preco": "R$ 245,58",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
-        "imagem": "https://farejadinhosdayang.com.br/assets/d899a5b2-476c-4d3b-a393-486236660f92.jpg",
-        "pendente": "R$ 245,58",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "imagem": "https://farejadinhosdayang.com.br/assets/d899a5b2-476c-4d3b-a393-486236660f92.jpg"
       }
     ],
     "precoConferido": "2026-12-24T13:59:58Z"
@@ -3951,7 +3940,7 @@
   },
   {
     "produto": "Saia para Árvore de Natal Tapete Base Decorativa",
-    "preco": "R$ 10,99",
+    "preco": "R$ 11,41",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Natal",
@@ -3964,7 +3953,7 @@
     "precoAVista": "",
     "precoAPrazo": "",
     "liberacao": "2026-11-03T11:44:12Z",
-    "precoConferido": "2026-12-24T06:24:47Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Flores De Natal Premium Arvore Artificial",
@@ -4799,7 +4788,8 @@
     "precoAVista": "",
     "precoAPrazo": "",
     "liberacao": "2026-11-05T20:12:56Z",
-    "precoConferido": "2026-11-10T17:57:20Z"
+    "precoConferido": "2026-11-10T17:57:20Z",
+    "semPrecoDesde": "2026-12-25T20:03:43Z"
   },
   {
     "produto": "Globo de Neve Natalino Com Luzes Enfeite de Natal",
@@ -5463,7 +5453,7 @@
   },
   {
     "produto": "Carregador 45w Tipo C Turbo ORIGINALPara Galaxy",
-    "preco": "R$ 23,99",
+    "preco": "R$ 44,99",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Acessórios de Celular",
@@ -5477,7 +5467,7 @@
     "precoAPrazo": "",
     "liberacao": "2026-11-04T14:02:11Z",
     "anuncios": [],
-    "precoConferido": "2026-11-12T09:55:51Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Mini Lâmpada De Mesa LED Alimentada Por Bateria",
@@ -5657,7 +5647,7 @@
   },
   {
     "produto": "Grand Theft Auto VI - PlayStation 5",
-    "preco": "R$ 664,05",
+    "preco": "R$ 349,97",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Eletrônicos",
@@ -5667,11 +5657,11 @@
     "url": "https://farejadinhosdayang.com.br/ofertas/grand-theft-auto-vi-playstation-5/",
     "slug": "grand-theft-auto-vi-playstation-5",
     "data": "2026-11-03T18:03:24Z",
-    "precoAVista": "R$ 664,05",
+    "precoAVista": "R$ 349,97",
     "precoAPrazo": "449,90",
     "liberacao": "2026-11-03T21:53:15Z",
     "parcelas": 8,
-    "precoConferido": "2026-12-24T20:09:43Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "L'Oréal Paris Elseve Óleo Extraordinário 100ml",
@@ -5709,7 +5699,7 @@
   },
   {
     "produto": "Fritadeira Elétrica AFON-12L-BG Forno Oven",
-    "preco": "R$ 570,81",
+    "preco": "R$ 480,49",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Eletrodomésticos",
@@ -5719,7 +5709,7 @@
     "url": "https://farejadinhosdayang.com.br/ofertas/fritadeira-eletrica-afon-12l-bg-forno-oven/",
     "slug": "fritadeira-eletrica-afon-12l-bg-forno-oven",
     "data": "2026-11-03T18:03:25Z",
-    "precoAVista": "R$ 570,81",
+    "precoAVista": "R$ 480,49",
     "precoAPrazo": "522,40",
     "liberacao": "2026-11-05T11:45:00Z",
     "parcelas": 10,
@@ -5734,7 +5724,7 @@
         "imagem": "https://farejadinhosdayang.com.br/assets/8cf5a57f-8ef3-48c4-90a2-a682d0380f3a.jpg"
       }
     ],
-    "precoConferido": "2026-12-25T13:52:19Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Travesseiro Cervical Abranuv Ergonômico Espuma",
@@ -5914,7 +5904,7 @@
         "link": "https://meli.la/2ZjGkU8",
         "loja": "Mercado Livre",
         "preco": "R$ 31,90",
-        "conferido": "2026-12-25T06:05:56Z",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/8448dd52-bf9d-4aab-bf4a-1fbd70d899af.webp"
@@ -6928,7 +6918,7 @@
   },
   {
     "produto": "Travesseiro Ortopédico Cervical Borboleta Coop",
-    "preco": "R$ 129,00",
+    "preco": "R$ 119,99",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Casa, Vídeos",
@@ -6938,12 +6928,12 @@
     "url": "https://farejadinhosdayang.com.br/ofertas/travesseiro-ortopedico-cervical-borboleta-coop/",
     "slug": "travesseiro-ortopedico-cervical-borboleta-coop",
     "data": "2026-11-03T18:03:30Z",
-    "precoAVista": "R$ 129,00",
+    "precoAVista": "R$ 119,99",
     "precoAPrazo": "183,36",
     "liberacao": "2026-11-05T15:30:00Z",
     "precoManual": "2026-11-04T22:34:50Z",
     "parcelas": 6,
-    "precoConferido": "2026-12-25T13:52:19Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Avental Unissex Cozinha Profissional Ajustável",
@@ -7127,7 +7117,7 @@
   },
   {
     "produto": "Echo Show 15 Amazon Smart Display Full Hd 15,6''",
-    "preco": "R$ 1.978,00",
+    "preco": "R$ 1.116,00",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Automação",
@@ -7141,11 +7131,11 @@
     "precoAPrazo": "",
     "liberacao": "2026-11-05T20:11:21Z",
     "sub": "Assistentes e Controles",
-    "precoConferido": "2026-12-24T06:24:47Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Amazon Alexa Show 5 3a Geração Cor Preto",
-    "preco": "R$ 534,53",
+    "preco": "R$ 625,60",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Automação",
@@ -7170,7 +7160,7 @@
         "imagem": "https://farejadinhosdayang.com.br/assets/87ae73c7-5aae-4fed-a01f-85877f77aaa5.jpg"
       }
     ],
-    "precoConferido": "2026-12-24T06:24:47Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Echo Spot Com Alexa: Despertador Inteligente Preto",
@@ -7203,7 +7193,7 @@
   },
   {
     "produto": "Amazon Echo Show 11 Modelo Com Tela Vibrant Fullhd",
-    "preco": "R$ 1.978,00",
+    "preco": "R$ 1.735,00",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Automação",
@@ -7217,7 +7207,7 @@
     "precoAPrazo": "",
     "liberacao": "2026-11-05T20:12:56Z",
     "sub": "Assistentes e Controles",
-    "precoConferido": "2026-12-25T00:23:25Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Echo Pop (Geração mais recente)",
@@ -7595,7 +7585,7 @@
         "link": "https://meli.la/2gL3k5B",
         "loja": "Mercado Livre",
         "preco": "R$ 4.164,00",
-        "conferido": "2026-12-25T06:05:56Z",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/239cd51d-9343-4b36-9dca-5fb6c45e1ba3.jpg",
@@ -7607,17 +7597,15 @@
       {
         "link": "https://link.amazon/B04BKfcOJ",
         "loja": "Amazon",
-        "preco": "R$ 5.332,78",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 5.372,78",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/d4e50ac6-38c6-40d6-88f1-cc56f64841cd.jpg",
         "variacao": "Amarelo",
         "cor": "#F2D64B",
         "tamanho": "128GB",
-        "configuracao": "Wi-Fi",
-        "pendente": "R$ 5.372,78",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "configuracao": "Wi-Fi"
       },
       {
         "link": "https://link.amazon/B03gBwdmU",
@@ -7635,32 +7623,28 @@
       {
         "link": "https://link.amazon/B0bOdid5e",
         "loja": "Amazon",
-        "preco": "R$ 5.214,31",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 5.214,16",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/638e7e36-268b-4e8e-9639-269548ae89b9.jpg",
         "variacao": "Prateado",
         "cor": "#D9DCE1",
         "tamanho": "128GB",
-        "configuracao": "Wi-Fi",
-        "pendente": "R$ 5.214,16",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "configuracao": "Wi-Fi"
       },
       {
         "link": "https://link.amazon/B02dNIG9s",
         "loja": "Amazon",
-        "preco": "R$ 5.167,65",
-        "conferido": "2026-12-24T13:59:58Z",
+        "preco": "R$ 5.167,81",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/c58e1108-7ac3-4c73-92e2-ba81c92b3c85.jpg",
         "variacao": "Rosa",
         "cor": "#E9A3B4",
         "tamanho": "128GB",
-        "configuracao": "Wi-Fi",
-        "pendente": "R$ 5.167,81",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "configuracao": "Wi-Fi"
       },
       {
         "link": "https://link.amazon/B0bELM6O4",
@@ -7678,17 +7662,15 @@
       {
         "link": "https://link.amazon/B08Vq6QDF",
         "loja": "Amazon",
-        "preco": "R$ 6.481,33",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 7.578,00",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/788d34b8-9bb1-466d-9e0c-2be8a0c4c453.jpg",
         "variacao": "Prateado",
         "cor": "#D9DCE1",
         "tamanho": "128GB",
-        "configuracao": "Wi-Fi + Cellular",
-        "pendente": "R$ 7.578,00",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "configuracao": "Wi-Fi + Cellular"
       },
       {
         "link": "https://link.amazon/B0hT2Qcs8",
@@ -7777,7 +7759,9 @@
         "imagem": "https://farejadinhosdayang.com.br/assets/feec0052-8518-4f30-929f-10aa25b739db.jpg",
         "variacao": "Lavanda",
         "cor": "#C9B8E8",
-        "tamanho": "256GB"
+        "tamanho": "256GB",
+        "pendente": "R$ 6.763,00",
+        "pendenteEm": "2026-12-25T20:00:43Z"
       },
       {
         "link": "https://meli.la/1uyKpPq",
@@ -7808,7 +7792,7 @@
   },
   {
     "produto": "Apple iPhone 16e",
-    "preco": "R$ 3.181,00",
+    "preco": "R$ 3.205,00",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Celulares",
@@ -7836,22 +7820,20 @@
         "variacao": "Branco",
         "cor": "#F2F2F2",
         "tamanho": "128GB",
-        "pendente": "R$ 3.229,00",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "pendente": "R$ 3.231,00",
+        "pendenteEm": "2026-12-25T20:00:43Z"
       },
       {
         "link": "https://link.amazon/B08KF6g2R",
         "loja": "Amazon",
-        "preco": "R$ 3.299,00",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 3.348,67",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/a183d17c-88e8-4570-9977-6c9db27db38d.jpg",
         "variacao": "Preto",
         "cor": "#2B2B2B",
-        "tamanho": "128GB",
-        "pendente": "R$ 3.348,67",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "128GB"
       },
       {
         "link": "https://link.amazon/B0hj2pBal",
@@ -7864,11 +7846,11 @@
         "variacao": "Branco",
         "cor": "#F2F2F2",
         "tamanho": "128GB",
-        "pendente": "R$ 3.373,79",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "pendente": "R$ 3.376,72",
+        "pendenteEm": "2026-12-25T20:00:43Z"
       }
     ],
-    "precoConferido": "2026-12-25T06:05:56Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Apple iPhone 16",
@@ -7917,7 +7899,7 @@
         "link": "https://meli.la/131ADZ2",
         "loja": "Mercado Livre",
         "preco": "R$ 4.542,00",
-        "conferido": "2026-12-25T06:05:56Z",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/5937c126-dd7d-4a47-863e-047a653b7f65.jpg",
@@ -7940,72 +7922,62 @@
       {
         "link": "https://link.amazon/B05Xze2Si",
         "loja": "Amazon",
-        "preco": "R$ 5.110,00",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 5.148,33",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/c84cf8a4-124e-4081-a763-079a17b211b6.jpg",
         "variacao": "Branco",
         "cor": "#F2F2F2",
-        "tamanho": "128GB",
-        "pendente": "R$ 5.148,33",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "128GB"
       },
       {
         "link": "https://link.amazon/B00xHyOg1",
         "loja": "Amazon",
-        "preco": "R$ 4.776,67",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 4.856,29",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/4ee1d667-2cb9-46b9-bbe9-6529d9f2f79d.jpg",
         "variacao": "Preto",
         "cor": "#2B2B2B",
-        "tamanho": "128GB",
-        "pendente": "R$ 4.856,29",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "128GB"
       },
       {
         "link": "https://link.amazon/B03q9GNti",
         "loja": "Amazon",
-        "preco": "R$ 4.776,67",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 4.852,87",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/849ca2a1-0b3d-49ca-b7b0-c6217e1040bf.jpg",
         "variacao": "Rosa",
         "cor": "#E9A3B4",
-        "tamanho": "128GB",
-        "pendente": "R$ 4.852,87",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "128GB"
       },
       {
         "link": "https://link.amazon/B00GfZWJj",
         "loja": "Amazon",
-        "preco": "R$ 4.883,77",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 4.884,23",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/45d006f6-071f-45fa-abfb-a6645f9d1170.jpg",
         "variacao": "Ultramarino",
         "cor": "#5B6FD8",
-        "tamanho": "128GB",
-        "pendente": "R$ 4.884,23",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "128GB"
       },
       {
         "link": "https://link.amazon/B0gSsCjyT",
         "loja": "Amazon",
-        "preco": "R$ 5.110,00",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 5.221,11",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/1a597174-8980-48b1-8328-fc0659ba9ac6.jpg",
         "variacao": "Verde-acinzentado",
         "cor": "#9DB0A3",
-        "tamanho": "128GB",
-        "pendente": "R$ 5.221,11",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "128GB"
       }
     ],
     "precoConferido": "2026-12-25T06:05:56Z"
@@ -8040,22 +8012,20 @@
         "variacao": "Branco",
         "cor": "#F2F2F2",
         "tamanho": "256GB",
-        "pendente": "R$ 4.865,22",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "pendente": "R$ 4.887,78",
+        "pendenteEm": "2026-12-25T20:00:43Z"
       },
       {
         "link": "https://link.amazon/B01pAp3qR",
         "loja": "Amazon",
-        "preco": "R$ 4.633,49",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 4.668,24",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/3ebae2e9-a9cd-4411-bdde-6c35741a8007.jpg",
         "variacao": "Preto",
         "cor": "#2B2B2B",
-        "tamanho": "256GB",
-        "pendente": "R$ 4.668,24",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "tamanho": "256GB"
       },
       {
         "link": "https://link.amazon/B0gJWljEU",
@@ -8074,7 +8044,7 @@
   },
   {
     "produto": "Apple iPhone 15 (128 GB)",
-    "preco": "R$ 3.663,00",
+    "preco": "R$ 3.690,00",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Celulares",
@@ -8087,7 +8057,7 @@
     "precoAVista": "",
     "precoAPrazo": "",
     "liberacao": "2026-11-08T21:53:55Z",
-    "precoConferido": "2026-12-25T06:05:56Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Apple iPad Pro Wi-Fi de 12,9 polegadas + Cellular",
@@ -8172,17 +8142,15 @@
       {
         "link": "https://link.amazon/B07JHIMvz",
         "loja": "Amazon",
-        "preco": "R$ 11.472,61",
-        "conferido": "2026-12-24T20:09:43Z",
+        "preco": "R$ 9.999,99",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/acbd3400-b381-40c9-a28f-3d02c049ad21.jpg",
         "variacao": "Roxo",
         "cor": "#8E7CC3",
         "tamanho": "128GB",
-        "configuracao": "Wi-Fi",
-        "pendente": "R$ 9.999,99",
-        "pendenteEm": "2026-12-25T13:52:20Z"
+        "configuracao": "Wi-Fi"
       }
     ],
     "precoConferido": "2026-12-25T13:52:19Z"
@@ -8444,7 +8412,7 @@
         "link": "https://link.amazon/B0dh08P9a",
         "loja": "Amazon",
         "preco": "R$ 2.432,90",
-        "conferido": "2026-12-25T06:05:56Z",
+        "conferido": "2026-12-25T20:00:43Z",
         "manual": "",
         "confirmado": true,
         "imagem": "https://farejadinhosdayang.com.br/assets/2c5357d5-8f0d-446a-b744-d7026810b9e7.jpg"
@@ -8959,7 +8927,8 @@
     "data": "2026-11-11T11:58:29Z",
     "precoAVista": "R$ 103,42",
     "precoAPrazo": "96,96",
-    "precoConferido": "2026-12-25T06:05:56Z"
+    "precoConferido": "2026-12-25T06:05:56Z",
+    "semPrecoDesde": "2026-12-25T20:03:43Z"
   },
   {
     "produto": "Air Fryer Oven Philco 16L Digital com Visor PAF16C",
@@ -10200,7 +10169,7 @@
   },
   {
     "produto": "Parafusadeira Furadeira Impacto Brushless 48v",
-    "preco": "R$ 175,99",
+    "preco": "R$ 179,99",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Ferramentas",
@@ -10213,7 +10182,7 @@
     "precoAVista": "",
     "precoAPrazo": "",
     "liberacao": "2026-11-30T15:54:41Z",
-    "precoConferido": "2026-12-25T06:05:56Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "KINETX Chave De Impacto Parafusadeira Furadeira",
@@ -10810,7 +10779,7 @@
   },
   {
     "produto": "120 Tips Unha Postiça Super Amêndoa Curta",
-    "preco": "R$ 24,95",
+    "preco": "R$ 24,99",
     "precoAntigo": "",
     "cupom": "",
     "categoria": "Beleza",
@@ -10823,7 +10792,7 @@
     "precoAVista": "",
     "precoAPrazo": "",
     "liberacao": "2026-11-30T15:54:41Z",
-    "precoConferido": "2026-12-25T06:05:56Z"
+    "precoConferido": "2026-12-25T20:00:42Z"
   },
   {
     "produto": "Kit Manicure Completo Peças com Estojo Portátil",
