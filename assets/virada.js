@@ -38,7 +38,7 @@
         /cadeira de praia|guarda.?sol|sa[ií]da de praia|bolsa de praia|esteira de praia|protetor solar|[oó]culos de sol|toalhas? de banho|ventilador port[aá]til|mini ventilador/i,
         /t[eê]nis.*branc|branc[oa].*(t[eê]nis|vestido|camisa|blusa)|vestido branco|camisa branca|\b(camisa|vestido|blusa|bermuda|cal[cç]a|conjunto|saia|macac[aã]o)\b.*\bbranc/i
     ];
-    var FORA = /natal|natalin|[aá]rvore|azevinho|papai noel|panetone|academia|shaker|infantil|crian[cç]a|clorador|clarificante|suporte adesivo/i;
+    var FORA = /natal|natalin|[aá]rvore|azevinho|papai noel|panetone|academia|shaker|infantil|crian[cç]a|clorador|clarificante|suporte adesivo|pula corda/i;
     function grupo(o) {
         var n = (o && o.produto) || "";
         if (FORA.test(n)) return -1;
