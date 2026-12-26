@@ -1139,6 +1139,8 @@ footer a{ color:var(--red-dark); font-weight:600; text-decoration:none; }
 </div>
 <!-- Temporada especial (Black November): entra como 1º slide, antes do carrossel começar -->
 <script src="assets/temporada.js" data-base=""></script>
+<!-- Virada do Ano (26/12 a 1º/01): entra como 1º slide -->
+<script src="assets/virada.js?v=1" data-base=""></script>
 
 <!-- Botões de cupons das lojas -->
 <nav class="cupons-lojas" aria-label="Cupons das lojas">
@@ -1533,8 +1535,11 @@ function montarPrateleiras(){
     });
 
     // Só categorias com pelo menos 2 ofertas; as maiores primeiro
+    const viradaAtiva = window.FarejadinhosVirada && FarejadinhosVirada.ativa();
     const categorias = Object.keys(porCategoria)
         .filter(c => porCategoria[c].length >= 2)
+        // 🥂 na virada, a prateleira de enfeites de Natal sai da página inicial (volta no fim do ano)
+        .filter(c => !(viradaAtiva && c === "Natal"))
         .sort((a, b) => porCategoria[b].length - porCategoria[a].length || a.localeCompare(b, "pt-BR"));
 
     // 🖤 Black November: prateleira especial no topo (maiores descontos primeiro)
@@ -1556,7 +1561,25 @@ function montarPrateleiras(){
         </section>`;
     }
 
-    container.innerHTML = htmlBlack + categorias.map(c => {
+    // 🥂 Virada do Ano: prateleira "Pra virada" no topo
+    let htmlVirada = "";
+    const daVirada = viradaAtiva ? FarejadinhosVirada.daVirada(ofertas) : [];
+    if(daVirada.length >= 2){
+        htmlVirada = `
+        <section class="prateleira virada-prateleira" id="viradaSecao">
+            <div class="secao-head">
+                <h2 class="prateleira-titulo"><span class="ic">🥂</span>Tudo pra virada</h2>
+                <span class="contagem">${daVirada.length} achados · brinde, festa, som e look branco</span>
+            </div>
+            <div class="trilho-wrap">
+                <button type="button" class="trilho-seta esq" aria-label="Voltar" hidden>‹</button>
+                <div class="trilho">${daVirada.map(cardHtml).join("")}</div>
+                <button type="button" class="trilho-seta dir" aria-label="Avançar">›</button>
+            </div>
+        </section>`;
+    }
+
+    container.innerHTML = htmlVirada + htmlBlack + categorias.map(c => {
         const padrao = ICONES_CATEGORIA[c] || { icone: "📦", cor: "var(--muted)" };
         const lista = porCategoria[c];
         return `
@@ -1636,7 +1659,7 @@ function montarMaisPegados(){
             </div>
         </section>`;
         const el = secao.firstElementChild;
-        const black = document.getElementById("blackSecao");
+        const black = document.getElementById("blackSecao") || document.getElementById("viradaSecao");
         if(black) black.after(el); else container.prepend(el);
         ligarTrilhos(el);
     };
