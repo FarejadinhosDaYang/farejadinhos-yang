@@ -718,6 +718,22 @@ window.FarejadinhosConfigCategorias = {
     "morsa",
     "estilete"
    ]
+  },
+  {
+   "nome": "Praia",
+   "icone": "🏖️",
+   "palavras": [
+    "praia",
+    "guarda sol",
+    "guarda-sol",
+    "saída de praia",
+    "saida de praia",
+    "biquíni",
+    "biquini",
+    "sunga",
+    "esteira de praia",
+    "barraca de praia"
+   ]
   }
  ]
 };
