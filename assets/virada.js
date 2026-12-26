@@ -31,12 +31,12 @@
     // Produtos que combinam com a virada (o resto do site continua igual).
     // A ordem dos grupos é a ordem da prateleira.
     var GRUPOS = [
-        /ta[cç]as?\b|champanhe|espumante|balde de gelo/i,
+        /ano novo|r[eé]veillon|ta[cç]as?\b|champanhe|espumante|balde de gelo/i,
         /forma de gelo|coqueteleira|cooler|copo t[eé]rmico/i,
         /caixa de som|caixinha de som|speaker|karaok/i,
         /cortina de (led|luz)|cortina (luz )?led|cord[aã]o (led|de luz)|fio (de )?led|fio fada|luzes? corda|cascata (de )?led|pisca/i,
-        /protetor solar|[oó]culos de sol|toalhas? de banho|ventilador port[aá]til|mini ventilador/i,
-        /t[eê]nis.*branc|branc[oa].*(t[eê]nis|vestido|camisa|blusa)|vestido branco|camisa branca/i
+        /cadeira de praia|guarda.?sol|sa[ií]da de praia|bolsa de praia|esteira de praia|protetor solar|[oó]culos de sol|toalhas? de banho|ventilador port[aá]til|mini ventilador/i,
+        /t[eê]nis.*branc|branc[oa].*(t[eê]nis|vestido|camisa|blusa)|vestido branco|camisa branca|\b(camisa|vestido|blusa|bermuda|cal[cç]a|conjunto|saia|macac[aã]o)\b.*\bbranc/i
     ];
     var FORA = /natal|natalin|[aá]rvore|azevinho|papai noel|panetone|academia|shaker|infantil|crian[cç]a|piscina|suporte adesivo/i;
     function grupo(o) {

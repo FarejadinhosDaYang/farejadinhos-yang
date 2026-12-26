@@ -101,7 +101,7 @@ window.farejaIconesExtras();
     // Virada do Ano (26/12 a 1º/01): mesmo esquema da temporada acima
     if (!home && !window.FarejadinhosVirada) {
         var vr = document.createElement("script");
-        vr.src = base + "assets/virada.js?v=1";
+        vr.src = base + "assets/virada.js?v=2";
         vr.setAttribute("data-base", base);
         document.head.appendChild(vr);
     }
