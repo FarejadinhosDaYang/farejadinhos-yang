@@ -1,56 +1,110 @@
 {
-  "quando": "2026-12-27T20:38:22Z",
+  "quando": "2026-12-28T01:01:28Z",
   "origem": "schedule",
   "total": 576,
-  "iguais": 518,
+  "iguais": 510,
   "mudaram": [
-    {
-      "slug": "camera-lampada-de-seguranca-wifi-ip-app-yoosee",
-      "produto": "Câmera Lâmpada De Segurança Wifi Ip App Yoosee",
-      "de": "R$ 106,69",
-      "para": "109,99"
-    },
-    {
-      "slug": "celular-samsung-galaxy-s25-ultra-5g-256gb",
-      "produto": "Samsung Galaxy S25 Ultra 5G",
-      "de": "R$ 5.741,00",
-      "para": "5898,00"
-    },
-    {
-      "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
-      "produto": "Samsung Galaxy A37 5G",
-      "de": "R$ 1.862,00",
-      "para": "2110,00"
-    },
     {
       "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
       "produto": "Samsung Galaxy S26 Ultra 5G",
-      "de": "R$ 5.711,00",
-      "para": "5898,00"
+      "de": "R$ 5.898,00",
+      "para": "6999,00"
     },
     {
       "slug": "aparelho-medidor-de-pressao-digital-de-braco-bsp11",
       "produto": "Aparelho medidor de pressão digital de braço BSP11",
-      "de": "R$ 106,04",
-      "para": "109,99"
+      "de": "R$ 109,99",
+      "para": "108,90"
     },
     {
-      "slug": "aparador-de-pelos-super-groom-10-mondial",
-      "produto": "Aparador de Pelos Super Groom 10 Mondial",
-      "de": "R$ 106,50",
-      "para": "94,02"
+      "slug": "barra-de-proteina-integralmedica-crisp-bar-sabor",
+      "produto": "Barra de Proteína Integralmédica Crisp Bar sabor",
+      "de": "R$ 86,83",
+      "para": "68,97"
+    },
+    {
+      "slug": "panela-de-arroz-bianca-rice-5-mondial-400w-npe-05-5x",
+      "produto": "Panela De Arroz Bianca Rice 5 Mondial 400W NPE-05-5X -",
+      "de": "R$ 169,00",
+      "para": "155,10"
+    },
+    {
+      "slug": "panela-eletrica-de-arroz-mondial-700w-pe-42-10x",
+      "produto": "Panela Elétrica de Arroz, Mondial, 700W - PE-42-10X -",
+      "de": "R$ 243,82",
+      "para": "245,02"
+    },
+    {
+      "slug": "arvore-de-natal-premium-super-cheia-grande-luxo",
+      "produto": "Árvore de Natal Premium Super Cheia Grande Luxo",
+      "de": "R$ 239,99",
+      "para": "R$ 129,99"
+    },
+    {
+      "slug": "cortina-de-luz-led-branco-quente-300-leds-usb",
+      "produto": "Cortina de Luz LED Branco Quente 300 LEDs USB",
+      "de": "R$ 25,59",
+      "para": "R$ 28,98"
+    },
+    {
+      "slug": "l-oreal-paris-elseve-oleo-extraordinario-100ml",
+      "produto": "L'Oréal Paris Elseve Óleo Extraordinário 100ml",
+      "de": "R$ 38,20",
+      "para": "43,49"
     },
     {
       "slug": "liquidificador-pratic-turbo-mondial",
       "produto": "Liquidificador Pratic Turbo, Mondial",
-      "de": "R$ 106,83",
-      "para": "107,63"
+      "de": "R$ 107,63",
+      "para": "140,90"
     },
     {
-      "slug": "travesseiro-ortopedico-cervical-borboleta-coop",
-      "produto": "Travesseiro Ortopédico Cervical Borboleta Coop",
-      "de": "R$ 129,00",
-      "para": "98,99"
+      "slug": "electrolux-kit-3-bowls-tigelas-de-aco-inox",
+      "produto": "Electrolux Kit 3 Bowls Tigelas de Aço Inox",
+      "de": "R$ 109,99",
+      "para": "108,00"
+    },
+    {
+      "slug": "parafusadeira-furadeira-impacto-sem-fio-2-baterias",
+      "produto": "Parafusadeira Furadeira Impacto Sem Fio 2 Baterias",
+      "de": "R$ 126,90",
+      "para": "95,17"
+    },
+    {
+      "slug": "echo-show-15-amazon-smart-display-full-hd-15-6",
+      "produto": "Echo Show 15 Amazon Smart Display Full Hd 15,6''",
+      "de": "R$ 622,25",
+      "para": "735,15"
+    },
+    {
+      "slug": "echo-spot-com-alexa-despertador-inteligente-preto",
+      "produto": "Echo Spot Com Alexa: Despertador Inteligente Preto",
+      "de": "R$ 748,42",
+      "para": "846,20"
+    },
+    {
+      "slug": "iphone-16e-128-gb-preto-distribuidor-autorizado",
+      "produto": "Apple iPhone 16e",
+      "de": "R$ 3.229,00",
+      "para": "3231,00"
+    },
+    {
+      "slug": "ar-condicionado-12000-btus-lg-dual-inverter-ia",
+      "produto": "Ar Condicionado 12000 Btus LG Dual Inverter IA",
+      "de": "R$ 2.879,00",
+      "para": "3517,00"
+    },
+    {
+      "slug": "ar-condicionado-inverter-midea-ecomaster-12000btu",
+      "produto": "Ar Condicionado Inverter Midea Ecomaster 12000Btu",
+      "de": "R$ 1.970,00",
+      "para": "1999,00"
+    },
+    {
+      "slug": "tapete-de-yoga-nbr-antiderrapante-com-bolsa",
+      "produto": "Tapete de Yoga NBR Antiderrapante Com Bolsa",
+      "de": "R$ 69,60",
+      "para": "R$ 69,80"
     }
   ],
   "semPreco": [
@@ -172,13 +226,13 @@
       "slug": "interruptor-inteligente-tuya-wifi-touch-brasil-6-botoes",
       "produto": "Interruptor Inteligente Tuya Wifi Touch Brasil (6 botões)",
       "link": "https://s.click.aliexpress.com/e/_c3avZPJd",
-      "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): Too many redirects.https://s.click.aliexpress.com/e/_c3avZPJd, https://www.aliexpress.com/item/1005005278664613.html?aff_fcid=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&terminal_id=cf9b972a1b0b41609ec84e4930df8bcc&afSmartRedirect=y, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&terminal_id=cf9b972a1b0b41609ec84e4930df8bcc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26terminal_id%3Dcf9b972a1b0b41609ec84e4930df8bcc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=b84ad20bf49644fc8943a2ba9c505185&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26terminal_id%3Dcf9b972a1b0b41609ec84e4930df8bcc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1483930991137055.1798404551041, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&terminal_id=cf9b972a1b0b41609ec84e4930df8bcc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26terminal_id%3Dcf9b972a1b0b41609ec84e4930df8bcc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=66871b74a3f24dd79e76111e75a33f3c&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26terminal_id%3Dcf9b972a1b0b41609ec84e4930df8bcc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.511272053137055.1798404551661, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&terminal_id=cf9b972a1b0b41609ec84e4930df8bcc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26terminal_id%3Dcf9b972a1b0b41609ec84e4930df8bcc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=457c1515c714440b86b94a9c31428c8d&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26terminal_id%3Dcf9b972a1b0b41609ec84e4930df8bcc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1616410471137055.1798404551849, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&terminal_id=cf9b972a1b0b41609ec84e4930df8bcc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26terminal_id%3Dcf9b972a1b0b41609ec84e4930df8bcc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=cb928a81748a46ac873e10594e7d9ccc&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26terminal_id%3Dcf9b972a1b0b41609ec84e4930df8bcc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1924904288137055.1798404552149, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&terminal_id=cf9b972a1b0b41609ec84e4930df8bcc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26terminal_id%3Dcf9b972a1b0b41609ec84e4930df8bcc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=6348f3b89df442b49ae4e6e9b49f9b06&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26terminal_id%3Dcf9b972a1b0b41609ec84e4930df8bcc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.2133407719137055.1798404552374, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&terminal_id=cf9b972a1b0b41609ec84e4930df8bcc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26terminal_id%3Dcf9b972a1b0b41609ec84e4930df8bcc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=9f6addb557634b068b2dd32b758ea5e7&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd%26terminal_id%3Dcf9b972a1b0b41609ec84e4930df8bcc%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.103697306137055.1798404552557, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=818db8c66dff4c039949257407d12d83-1798404550302-05643-_c3avZPJd&terminal_id=cf9b972a1b0b41609ec84e4930df8bcc&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US | pagina (navegador): Too many redirects.https://s.click.aliexpress.com/e/_c3avZPJd, https://www.aliexpress.com/item/1005005278664613.html?aff_fcid=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&terminal_id=b7f0b695188548a990509ed4fd6ba9f4&afSmartRedirect=y, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&terminal_id=b7f0b695188548a990509ed4fd6ba9f4&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26terminal_id%3Db7f0b695188548a990509ed4fd6ba9f4%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=168b94dbb1df47088d427a70fa0e1953&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26terminal_id%3Db7f0b695188548a990509ed4fd6ba9f4%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1353744282137055.1798404552976, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&terminal_id=b7f0b695188548a990509ed4fd6ba9f4&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26terminal_id%3Db7f0b695188548a990509ed4fd6ba9f4%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=2f5c138ed41049cbbfc2d508088c6104&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26terminal_id%3Db7f0b695188548a990509ed4fd6ba9f4%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1047370070137055.1798404553165, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&terminal_id=b7f0b695188548a990509ed4fd6ba9f4&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26terminal_id%3Db7f0b695188548a990509ed4fd6ba9f4%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=facc2c99505449248478e48c3b85ac9d&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26terminal_id%3Db7f0b695188548a990509ed4fd6ba9f4%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1473045902137055.1798404553348, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&terminal_id=b7f0b695188548a990509ed4fd6ba9f4&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26terminal_id%3Db7f0b695188548a990509ed4fd6ba9f4%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=770f558b19f04fffaed199415a8712d7&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26terminal_id%3Db7f0b695188548a990509ed4fd6ba9f4%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.253731565137055.1798404553609, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&terminal_id=b7f0b695188548a990509ed4fd6ba9f4&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26terminal_id%3Db7f0b695188548a990509ed4fd6ba9f4%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=787fb4a5b917410b9e9e6207201f5eb7&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26terminal_id%3Db7f0b695188548a990509ed4fd6ba9f4%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.230709962137055.1798404553809, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&terminal_id=b7f0b695188548a990509ed4fd6ba9f4&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26terminal_id%3Db7f0b695188548a990509ed4fd6ba9f4%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=3ddba8a949574543a868d18e14dbbfb1&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd%26terminal_id%3Db7f0b695188548a990509ed4fd6ba9f4%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1967798311137055.1798404554026, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=31b77e92a9364a01bf4028069ed7f2ca-1798404552734-05530-_c3avZPJd&terminal_id=b7f0b695188548a990509ed4fd6ba9f4&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US | pagina (WhatsApp): nome, foto | destino: https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=aa3d6af98683410f88f9be6502f5c375-1798404554219-04102-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff"
+      "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): Too many redirects.https://s.click.aliexpress.com/e/_c3avZPJd, https://www.aliexpress.com/item/1005005278664613.html?aff_fcid=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&terminal_id=e087d05ab4f042b3a3bc39a6ef3806a3&afSmartRedirect=y, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&terminal_id=e087d05ab4f042b3a3bc39a6ef3806a3&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26terminal_id%3De087d05ab4f042b3a3bc39a6ef3806a3%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=4b937735816447518b764caa44559c44&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26terminal_id%3De087d05ab4f042b3a3bc39a6ef3806a3%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.394239233243224.1798420336897, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&terminal_id=e087d05ab4f042b3a3bc39a6ef3806a3&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26terminal_id%3De087d05ab4f042b3a3bc39a6ef3806a3%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=063779dd6e7d4dacac2f70a1fc092f3a&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26terminal_id%3De087d05ab4f042b3a3bc39a6ef3806a3%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1257593671243224.1798420337278, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&terminal_id=e087d05ab4f042b3a3bc39a6ef3806a3&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26terminal_id%3De087d05ab4f042b3a3bc39a6ef3806a3%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=61c562ca232a4dfd89160885906f90f4&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26terminal_id%3De087d05ab4f042b3a3bc39a6ef3806a3%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.163181470243224.1798420337554, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&terminal_id=e087d05ab4f042b3a3bc39a6ef3806a3&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26terminal_id%3De087d05ab4f042b3a3bc39a6ef3806a3%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=a0f6fa1291ad4fd39bba67995c9d7fa3&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26terminal_id%3De087d05ab4f042b3a3bc39a6ef3806a3%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.2095716998243224.1798420338120, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&terminal_id=e087d05ab4f042b3a3bc39a6ef3806a3&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26terminal_id%3De087d05ab4f042b3a3bc39a6ef3806a3%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=21a18b9083e045dfa137e4aa84471b8f&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26terminal_id%3De087d05ab4f042b3a3bc39a6ef3806a3%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1028274529243224.1798420338488, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&terminal_id=e087d05ab4f042b3a3bc39a6ef3806a3&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26terminal_id%3De087d05ab4f042b3a3bc39a6ef3806a3%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=e27f9dcb59c94253b8d9ec8868fc4601&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3Db8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd%26terminal_id%3De087d05ab4f042b3a3bc39a6ef3806a3%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.136013199243224.1798420338844, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=b8f3216d89804312839cc6a0efdf0daa-1798420336419-06988-_c3avZPJd&terminal_id=e087d05ab4f042b3a3bc39a6ef3806a3&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US | pagina (navegador): Too many redirects.https://s.click.aliexpress.com/e/_c3avZPJd, https://www.aliexpress.com/item/1005005278664613.html?aff_fcid=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&terminal_id=7c8017940bb14838a818237491fa896b&afSmartRedirect=y, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&terminal_id=7c8017940bb14838a818237491fa896b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26terminal_id%3D7c8017940bb14838a818237491fa896b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=2c08f1d4c65142b08bde8d08fb6fb1ba&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26terminal_id%3D7c8017940bb14838a818237491fa896b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.810424480243224.1798420339642, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&terminal_id=7c8017940bb14838a818237491fa896b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26terminal_id%3D7c8017940bb14838a818237491fa896b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=f30e6201a6354917ab439f81ae1fc55e&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26terminal_id%3D7c8017940bb14838a818237491fa896b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.272284564243224.1798420340120, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&terminal_id=7c8017940bb14838a818237491fa896b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26terminal_id%3D7c8017940bb14838a818237491fa896b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=c70ba609d0df426eb339548925d50555&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26terminal_id%3D7c8017940bb14838a818237491fa896b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.647794229243224.1798420340539, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&terminal_id=7c8017940bb14838a818237491fa896b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26terminal_id%3D7c8017940bb14838a818237491fa896b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=11ce1663bb7a434e89efc06cf2e29e62&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26terminal_id%3D7c8017940bb14838a818237491fa896b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.76062975243224.1798420341113, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&terminal_id=7c8017940bb14838a818237491fa896b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26terminal_id%3D7c8017940bb14838a818237491fa896b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=ead539c846d849f3907d69dce8fdc8d8&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26terminal_id%3D7c8017940bb14838a818237491fa896b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.439147859243224.1798420341410, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&terminal_id=7c8017940bb14838a818237491fa896b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26terminal_id%3D7c8017940bb14838a818237491fa896b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=f56f4b7417a5468d8b2d10ad4c8c71f1&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3avZPJd%26aff_platform%3DshareComponent-detail%26sk%3D_c3avZPJd%26aff_trace_key%3D9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd%26terminal_id%3D7c8017940bb14838a818237491fa896b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1178573983243224.1798420341753, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff_platform=shareComponent-detail&sk=_c3avZPJd&aff_trace_key=9cdd364abc0f4627a5f0881ffe139d44-1798420339158-08792-_c3avZPJd&terminal_id=7c8017940bb14838a818237491fa896b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US | pagina (WhatsApp): nome, foto | destino: https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=473518aaa615456cabd081478e5a0b0e-1798420342051-01540-_c3avZPJd&tt=CPS_NORMAL&aff_fsk=_c3avZPJd&aff"
     },
     {
       "slug": "interruptor-de-luz-inteligente-tuya-wifi-touch-brasil",
       "produto": "Interruptor de Luz Inteligente Tuya Wifi Touch Brasil",
       "link": "https://s.click.aliexpress.com/e/_c3EOGQpd",
-      "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): Too many redirects.https://s.click.aliexpress.com/e/_c3EOGQpd, https://www.aliexpress.com/item/1005005278664613.html?aff_fcid=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&terminal_id=b0a04a6185394466b9b1e936f36230ce&afSmartRedirect=y, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&terminal_id=b0a04a6185394466b9b1e936f36230ce&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26terminal_id%3Db0a04a6185394466b9b1e936f36230ce%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=3105a2ac93d349ea8009c12f3c1a413a&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26terminal_id%3Db0a04a6185394466b9b1e936f36230ce%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1185163207115019.1798404561293, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&terminal_id=b0a04a6185394466b9b1e936f36230ce&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26terminal_id%3Db0a04a6185394466b9b1e936f36230ce%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=d1c9bf66670a431e8a34e12e33b934bd&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26terminal_id%3Db0a04a6185394466b9b1e936f36230ce%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1510509884115019.1798404561945, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&terminal_id=b0a04a6185394466b9b1e936f36230ce&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26terminal_id%3Db0a04a6185394466b9b1e936f36230ce%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=b436ffdc40304b34878193eb5735cd5e&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26terminal_id%3Db0a04a6185394466b9b1e936f36230ce%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1621018596115019.1798404562191, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&terminal_id=b0a04a6185394466b9b1e936f36230ce&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26terminal_id%3Db0a04a6185394466b9b1e936f36230ce%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=3fc6a71d094042f68e25c66770fbea7a&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26terminal_id%3Db0a04a6185394466b9b1e936f36230ce%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.781715026115019.1798404562417, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&terminal_id=b0a04a6185394466b9b1e936f36230ce&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26terminal_id%3Db0a04a6185394466b9b1e936f36230ce%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=0a87f9cc2a204e2b81fdd903fcddc318&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26terminal_id%3Db0a04a6185394466b9b1e936f36230ce%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1094317355115019.1798404562714, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&terminal_id=b0a04a6185394466b9b1e936f36230ce&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26terminal_id%3Db0a04a6185394466b9b1e936f36230ce%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=138ed9d51de54f84a17d2815d0849755&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd%26terminal_id%3Db0a04a6185394466b9b1e936f36230ce%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.587795115115019.1798404562918, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=04e773f5f4264161ad5981bea77e14cd-1798404560294-07581-_c3EOGQpd&terminal_id=b0a04a6185394466b9b1e936f36230ce&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US | pagina (navegador): Too many redirects.https://s.click.aliexpress.com/e/_c3EOGQpd, https://www.aliexpress.com/item/1005005278664613.html?aff_fcid=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&terminal_id=fdeec77d5c9c4690b9df0a44a73be038&afSmartRedirect=y, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&terminal_id=fdeec77d5c9c4690b9df0a44a73be038&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26terminal_id%3Dfdeec77d5c9c4690b9df0a44a73be038%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=ce55deb5cd0d4a688fbbc0c14b7c2d13&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26terminal_id%3Dfdeec77d5c9c4690b9df0a44a73be038%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.777333901115019.1798404563485, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&terminal_id=fdeec77d5c9c4690b9df0a44a73be038&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26terminal_id%3Dfdeec77d5c9c4690b9df0a44a73be038%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=c3d6c13bdb5f49c8b4ebd2df1765dd26&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26terminal_id%3Dfdeec77d5c9c4690b9df0a44a73be038%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.2069229121115019.1798404563675, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&terminal_id=fdeec77d5c9c4690b9df0a44a73be038&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26terminal_id%3Dfdeec77d5c9c4690b9df0a44a73be038%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=cde87c56bffd4d3a817012568317a6c9&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26terminal_id%3Dfdeec77d5c9c4690b9df0a44a73be038%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.281749837115019.1798404563888, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&terminal_id=fdeec77d5c9c4690b9df0a44a73be038&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26terminal_id%3Dfdeec77d5c9c4690b9df0a44a73be038%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=fde0c19ae0ce4c8e99c3b6210dd723cc&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26terminal_id%3Dfdeec77d5c9c4690b9df0a44a73be038%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.239702519115019.1798404564072, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&terminal_id=fdeec77d5c9c4690b9df0a44a73be038&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26terminal_id%3Dfdeec77d5c9c4690b9df0a44a73be038%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=4c401c09951342d396ede99b19a3538d&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26terminal_id%3Dfdeec77d5c9c4690b9df0a44a73be038%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1281159096115019.1798404564327, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&terminal_id=fdeec77d5c9c4690b9df0a44a73be038&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26terminal_id%3Dfdeec77d5c9c4690b9df0a44a73be038%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=7ed34d506a6b4eb5961de14ef4748aae&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd%26terminal_id%3Dfdeec77d5c9c4690b9df0a44a73be038%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1809594744115019.1798404564583, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=8edcb4f6cd9144a1a913251ac035b1ef-1798404563277-02506-_c3EOGQpd&terminal_id=fdeec77d5c9c4690b9df0a44a73be038&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US | pagina (WhatsApp): nome, foto | destino: https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=33a89ee560284103b268cb0f14b7486f-1798404564810-00536-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff"
+      "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): Too many redirects.https://s.click.aliexpress.com/e/_c3EOGQpd, https://www.aliexpress.com/item/1005005278664613.html?aff_fcid=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&terminal_id=47b1f3afe04943008a7d07f372b6893e&afSmartRedirect=y, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&terminal_id=47b1f3afe04943008a7d07f372b6893e&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26terminal_id%3D47b1f3afe04943008a7d07f372b6893e%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=90d2948c1740404da8fb22fed40d0c82&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26terminal_id%3D47b1f3afe04943008a7d07f372b6893e%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1302594160126013.1798420349595, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&terminal_id=47b1f3afe04943008a7d07f372b6893e&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26terminal_id%3D47b1f3afe04943008a7d07f372b6893e%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=56b5aaeb6e8047938cddabc9e18b0c51&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26terminal_id%3D47b1f3afe04943008a7d07f372b6893e%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.2142279129126013.1798420350364, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&terminal_id=47b1f3afe04943008a7d07f372b6893e&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26terminal_id%3D47b1f3afe04943008a7d07f372b6893e%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=0eae989acfca4cb498ce41d5c46bddee&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26terminal_id%3D47b1f3afe04943008a7d07f372b6893e%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.733236616126012.1798420350658, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&terminal_id=47b1f3afe04943008a7d07f372b6893e&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26terminal_id%3D47b1f3afe04943008a7d07f372b6893e%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=ccfe18b7d07144a291c70192aa164084&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26terminal_id%3D47b1f3afe04943008a7d07f372b6893e%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1465929165126013.1798420351062, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&terminal_id=47b1f3afe04943008a7d07f372b6893e&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26terminal_id%3D47b1f3afe04943008a7d07f372b6893e%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=76bf130436aa4918b7edffadee3da364&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26terminal_id%3D47b1f3afe04943008a7d07f372b6893e%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1842359835126012.1798420351487, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&terminal_id=47b1f3afe04943008a7d07f372b6893e&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26terminal_id%3D47b1f3afe04943008a7d07f372b6893e%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=cae20709e054431b9c364e2600f18725&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3D334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd%26terminal_id%3D47b1f3afe04943008a7d07f372b6893e%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1723238959126013.1798420352044, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=334c72c9fd3b467c92c6cea63e50e377-1798420348257-06245-_c3EOGQpd&terminal_id=47b1f3afe04943008a7d07f372b6893e&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US | pagina (navegador): Too many redirects.https://s.click.aliexpress.com/e/_c3EOGQpd, https://www.aliexpress.com/item/1005005278664613.html?aff_fcid=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&terminal_id=d63e5e83e55540569cd8aeaf57e5657b&afSmartRedirect=y, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&terminal_id=d63e5e83e55540569cd8aeaf57e5657b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26terminal_id%3Dd63e5e83e55540569cd8aeaf57e5657b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=6e31180d8144431e9090739c0dda3e19&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26terminal_id%3Dd63e5e83e55540569cd8aeaf57e5657b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1240531727126013.1798420352552, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&terminal_id=d63e5e83e55540569cd8aeaf57e5657b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26terminal_id%3Dd63e5e83e55540569cd8aeaf57e5657b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=6ceedd8cb927401b87e835ed9d4c3d9c&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26terminal_id%3Dd63e5e83e55540569cd8aeaf57e5657b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1261830850126013.1798420352893, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&terminal_id=d63e5e83e55540569cd8aeaf57e5657b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26terminal_id%3Dd63e5e83e55540569cd8aeaf57e5657b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=fa3d05a4876c4594a3f8c1057ed53e98&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26terminal_id%3Dd63e5e83e55540569cd8aeaf57e5657b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.864271849126012.1798420353161, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&terminal_id=d63e5e83e55540569cd8aeaf57e5657b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26terminal_id%3Dd63e5e83e55540569cd8aeaf57e5657b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=e76a827b5a784ac38912361e1add5504&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26terminal_id%3Dd63e5e83e55540569cd8aeaf57e5657b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1168923258126013.1798420353586, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&terminal_id=d63e5e83e55540569cd8aeaf57e5657b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26terminal_id%3Dd63e5e83e55540569cd8aeaf57e5657b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=b4adda2362e94a6ca9d445b801364ac9&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26terminal_id%3Dd63e5e83e55540569cd8aeaf57e5657b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.1939513783126013.1798420353876, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&terminal_id=d63e5e83e55540569cd8aeaf57e5657b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US, https://login.aliexpress.com/sync_cookie_read.htm?xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26terminal_id%3Dd63e5e83e55540569cd8aeaf57e5657b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS, https://login.aliexpress.us/sync_cookie_write.htm?acs_random_token=705469516dac4ac59f4339f3420fea36&xman_goto=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805092349861.html%3Faff_fcid%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26tt%3DCPS_NORMAL%26aff_fsk%3D_c3EOGQpd%26aff_platform%3DshareComponent-detail%26sk%3D_c3EOGQpd%26aff_trace_key%3Dc9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd%26terminal_id%3Dd63e5e83e55540569cd8aeaf57e5657b%26afSmartRedirect%3Dy%26gatewayAdapt%3Dglo2usa4itemAdapt%26_randl_shipto%3DUS&_ga=GA1.1.883886895126013.1798420354087, https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff_platform=shareComponent-detail&sk=_c3EOGQpd&aff_trace_key=c9d7c3d131a04505b3ad665bd3d62bee-1798420352232-04510-_c3EOGQpd&terminal_id=d63e5e83e55540569cd8aeaf57e5657b&afSmartRedirect=y&gatewayAdapt=glo2usa4itemAdapt&_randl_shipto=US | pagina (WhatsApp): nome, foto | destino: https://www.aliexpress.us/item/3256805092349861.html?aff_fcid=cc7ce83d92144c9dae16fa5f69226d82-1798420354375-06667-_c3EOGQpd&tt=CPS_NORMAL&aff_fsk=_c3EOGQpd&aff"
     },
     {
       "slug": "apple-iphone-16-128-gb",
@@ -208,7 +262,7 @@
       "slug": "wap-extratora-portatil-spot-cleaner-power-brush-3-em-1",
       "produto": "WAP Extratora Portátil SPOT CLEANER POWER BRUSH 3 em 1",
       "link": "https://link.amazon/B06UgjVOR",
-      "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): status 404 | pagina (navegador): status 404 | pagina (WhatsApp): nome, foto | destino: https://amzlinks.in/B06UgjVOR"
+      "motivo": "pagina (facebookexternalhit): nome, foto | pagina (farejadinhos): status 500 | pagina (navegador): status 404 | pagina (WhatsApp): nome, foto | destino: https://amzlinks.in/B06UgjVOR"
     },
     {
       "slug": "bola-voadora-magica-interativa-disco-voador",
@@ -287,6 +341,14 @@
       "referencia": "preco posto a mao em 18/10 23:09"
     },
     {
+      "slug": "adaptador-carplay-sem-fio-para-iphone",
+      "produto": "Adaptador CarPlay Sem Fio para iPhone",
+      "link": "https://meli.la/1KCY5ac",
+      "atual": "R$ 72,99",
+      "lido": "186,21",
+      "referencia": "R$ 69,50"
+    },
+    {
       "slug": "kit-12-enfeites-natalinos-de-pelucia-para-arvore",
       "produto": "Kit 12 Enfeites Natalinos de Pelúcia para Árvore",
       "link": "https://s.shopee.com.br/gR9dLSdIF",
@@ -339,7 +401,7 @@
       "produto": "Cafeteira Espresso Philips Walita Cor Preto",
       "link": "https://meli.la/1h4v88c",
       "atual": "R$ 212,90",
-      "lido": "719,10",
+      "lido": "4709,00",
       "referencia": "R$ 219,90"
     },
     {
@@ -347,7 +409,7 @@
       "produto": "Amazon Echo Show 11 Modelo Com Tela Vibrant Fullhd",
       "link": "https://meli.la/2tF3HG4",
       "atual": "R$ 1.735,00",
-      "lido": "622,25",
+      "lido": "534,53",
       "referencia": "R$ 1.822,00"
     },
     {
@@ -357,22 +419,6 @@
       "atual": "R$ 3.939,00",
       "lido": "758,00",
       "referencia": "R$ 3.229,00"
-    },
-    {
-      "slug": "ar-condicionado-12000-btus-hw-inverter-midea-frio",
-      "produto": "Ar Condicionado 12000 Btus Hw Inverter Midea Frio",
-      "link": "https://meli.la/1zgNhmd",
-      "atual": "R$ 1.970,00",
-      "lido": "4398,00",
-      "referencia": "R$ 1.991,00"
-    },
-    {
-      "slug": "ar-condicionado-split-inverter-12000-btus-hisense",
-      "produto": "Ar Condicionado Split Inverter 12000 BTUs Hisense",
-      "link": "https://link.amazon/B0j4czlPx",
-      "atual": "R$ 2.219,00",
-      "lido": "156,00",
-      "referencia": "R$ 2.070,90"
     },
     {
       "slug": "cortador-fatiador-de-ovos-cozido-em-aco-inoxidavel",
@@ -937,7 +983,7 @@
   ],
   "shopee": {
     "status": {
-      "quando": "2026-12-27T20:38:23Z",
+      "quando": "2026-12-28T01:01:29Z",
       "teste": false,
       "links": 446,
       "ok": 422,
@@ -946,376 +992,397 @@
   },
   "anuncios": {
     "conferidos": 168,
-    "iguais": 92,
+    "iguais": 74,
     "pendentes": [
       {
-        "slug": "iphone-17-pro-256gb-laranja-cosmico",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B017sKQOO",
-        "atual": "R$ 9.799,00",
-        "lido": "R$ 10.399,00"
-      },
-      {
-        "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B04pJlKfA",
-        "atual": "R$ 2.199,99",
-        "lido": "R$ 2.084,58"
-      },
-      {
-        "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
+        "slug": "samsung-galaxy-s25-5g-256gb-12gb-camera-tripla",
         "loja": "Mercado Livre",
-        "link": "https://meli.la/21kTHWX",
-        "atual": "R$ 1.989,00",
-        "lido": "R$ 2.003,00"
+        "link": "https://meli.la/2ALJ41f",
+        "atual": "R$ 3.499,00",
+        "lido": "R$ 2.123,00"
       },
-      {
-        "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
-        "loja": "Mercado Livre",
-        "link": "https://meli.la/1yGd4Kv",
-        "atual": "R$ 8.175,00",
-        "lido": "R$ 8.114,00"
-      },
-      {
-        "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B0hTD3IKp",
-        "atual": "R$ 3.314,00",
-        "lido": "R$ 3.332,00"
-      },
-      {
-        "slug": "amazon-echo-dot-5-geracao-com-alexa-e-som",
-        "loja": "Outra loja",
-        "link": "https://link.amazon/B0dP1cCZs",
-        "atual": "R$ 389,00",
-        "lido": "R$ 579,01"
-      },
-      {
-        "slug": "iphone-17-256-gb-branco-distribuidor-autorizado",
-        "loja": "Mercado Livre",
-        "link": "https://meli.la/1uyKpPq",
-        "atual": "R$ 6.050,00",
-        "lido": "R$ 6.095,00"
-      },
-      {
-        "slug": "iphone-17-256-gb-branco-distribuidor-autorizado",
-        "loja": "Mercado Livre",
-        "link": "https://meli.la/1cKsiyi",
-        "atual": "R$ 5.872,00",
-        "lido": "R$ 5.933,00"
-      },
-      {
-        "slug": "iphone-16e-128-gb-preto-distribuidor-autorizado",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B08KF6g2R",
-        "atual": "R$ 2.804,15",
-        "lido": "R$ 3.376,72"
-      },
-      {
-        "slug": "apple-iphone-16-128-gb",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B00xHyOg1",
-        "atual": "R$ 4.060,17",
-        "lido": "R$ 5.221,11"
-      }
-    ],
-    "mudaram": [
       {
         "slug": "samsung-galaxy-s25-5g-256gb-12gb-camera-tripla",
         "loja": "Amazon",
         "link": "https://link.amazon/B0ggIgIKA",
-        "de": "R$ 3.304,61",
-        "para": "R$ 3.887,78"
+        "atual": "R$ 3.887,78",
+        "lido": "R$ 3.304,61"
       },
       {
         "slug": "samsung-galaxy-s25-5g-256gb-12gb-camera-tripla",
         "loja": "Amazon",
         "link": "https://link.amazon/B0ftidB4r",
-        "de": "R$ 3.290,56",
-        "para": "R$ 3.693,39"
+        "atual": "R$ 3.693,39",
+        "lido": "R$ 3.290,56"
       },
       {
         "slug": "samsung-galaxy-s25-5g-256gb-12gb-camera-tripla",
         "loja": "Amazon",
         "link": "https://link.amazon/B0dLfPPU4",
-        "de": "R$ 3.289,39",
-        "para": "R$ 3.887,78"
+        "atual": "R$ 3.887,78",
+        "lido": "R$ 3.289,39"
       },
       {
         "slug": "samsung-galaxy-s25-5g-256gb-12gb-camera-tripla",
         "loja": "Amazon",
         "link": "https://link.amazon/B04VwUtUN",
-        "de": "R$ 3.888,00",
-        "para": "R$ 4.332,00"
+        "atual": "R$ 4.332,00",
+        "lido": "R$ 3.888,00"
       },
       {
         "slug": "celular-samsung-galaxy-s26-5g-256gb-12gb-ram-cmera",
         "loja": "Outra loja",
         "link": "https://link.amazon/B0epLOItP",
-        "de": "R$ 3.878,04",
-        "para": "R$ 4.432,28"
+        "atual": "R$ 4.432,28",
+        "lido": "R$ 3.878,04"
+      },
+      {
+        "slug": "celular-samsung-galaxy-s26-fe-128gb-8gb-ram-tela",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/26bkgPQ",
+        "atual": "R$ 3.499,00",
+        "lido": "R$ 3.888,00"
       },
       {
         "slug": "celular-samsung-galaxy-s26-fe-128gb-8gb-ram-tela",
         "loja": "Amazon",
         "link": "https://link.amazon/B00NtuwcS",
-        "de": "R$ 3.054,86",
-        "para": "R$ 3.554,00"
+        "atual": "R$ 3.554,00",
+        "lido": "R$ 3.054,86"
       },
       {
         "slug": "celular-samsung-galaxy-s26-fe-128gb-8gb-ram-tela",
         "loja": "Amazon",
         "link": "https://link.amazon/B01aESrhc",
-        "de": "R$ 3.887,77",
-        "para": "R$ 3.554,00"
+        "atual": "R$ 3.554,00",
+        "lido": "R$ 3.887,77"
       },
       {
         "slug": "iphone-18-pro-256gb-preto-somente-esim",
         "loja": "Amazon",
         "link": "https://link.amazon/B0gjV7qSG",
-        "de": "R$ 10.754,25",
-        "para": "R$ 10.749,63"
+        "atual": "R$ 10.749,63",
+        "lido": "R$ 10.754,25"
       },
       {
         "slug": "iphone-18-pro-256gb-preto-somente-esim",
         "loja": "Amazon",
         "link": "https://link.amazon/B005XNMIm",
-        "de": "R$ 10.763,22",
-        "para": "R$ 10.199,15"
+        "atual": "R$ 10.199,15",
+        "lido": "R$ 10.763,22"
       },
       {
         "slug": "iphone-18-pro-256gb-preto-somente-esim",
         "loja": "Amazon",
         "link": "https://link.amazon/B0bgJJ3Qi",
-        "de": "R$ 10.582,84",
-        "para": "R$ 10.601,00"
+        "atual": "R$ 10.601,00",
+        "lido": "R$ 10.582,84"
       },
       {
         "slug": "iphone-17-pro-256gb-laranja-cosmico",
         "loja": "Amazon",
         "link": "https://link.amazon/B0b3Rh0DK",
-        "de": "R$ 9.799,00",
-        "para": "R$ 9.893,95"
+        "atual": "R$ 9.893,95",
+        "lido": "R$ 9.799,00"
       },
       {
         "slug": "celular-samsung-galaxy-s25-ultra-5g-256gb",
         "loja": "Amazon",
         "link": "https://link.amazon/B0f2dJClJ",
-        "de": "R$ 5.849,00",
-        "para": "R$ 6.554,00"
+        "atual": "R$ 6.554,00",
+        "lido": "R$ 5.849,00"
       },
       {
         "slug": "celular-samsung-galaxy-s25-ultra-5g-256gb",
         "loja": "Amazon",
         "link": "https://link.amazon/B06N9fcDA",
-        "de": "R$ 5.999,00",
-        "para": "R$ 6.554,00"
+        "atual": "R$ 6.554,00",
+        "lido": "R$ 5.999,00"
       },
       {
         "slug": "celular-samsung-galaxy-s25-ultra-5g-256gb",
         "loja": "Amazon",
         "link": "https://link.amazon/B00uSmv1Q",
-        "de": "R$ 5.699,00",
-        "para": "R$ 6.431,10"
+        "atual": "R$ 6.431,10",
+        "lido": "R$ 5.699,00"
+      },
+      {
+        "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1WhcE1a",
+        "atual": "R$ 2.091,00",
+        "lido": "R$ 2.123,00"
       },
       {
         "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
         "loja": "Amazon",
         "link": "https://link.amazon/B0gyjVkQF",
-        "de": "R$ 2.776,67",
-        "para": "R$ 2.749,47"
+        "atual": "R$ 2.749,47",
+        "lido": "R$ 2.776,67"
       },
       {
         "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
         "loja": "Amazon",
         "link": "https://link.amazon/B03VydtYP",
-        "de": "R$ 2.699,00",
-        "para": "R$ 2.776,67"
+        "atual": "R$ 2.776,67",
+        "lido": "R$ 2.699,00"
       },
       {
         "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
         "loja": "Amazon",
         "link": "https://link.amazon/B0acaCsyw",
-        "de": "R$ 2.776,67",
-        "para": "R$ 2.719,24"
+        "atual": "R$ 2.719,24",
+        "lido": "R$ 2.776,67"
       },
       {
         "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
         "loja": "Amazon",
         "link": "https://link.amazon/B016qFRCn",
-        "de": "R$ 2.699,00",
-        "para": "R$ 2.340,78"
+        "atual": "R$ 2.340,78",
+        "lido": "R$ 2.699,00"
       },
       {
         "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
         "loja": "Amazon",
         "link": "https://link.amazon/B01rKoMmq",
-        "de": "R$ 2.179,00",
-        "para": "R$ 2.221,00"
+        "atual": "R$ 2.221,00",
+        "lido": "R$ 2.179,00"
       },
       {
         "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
         "loja": "Amazon",
         "link": "https://link.amazon/B02CSyq28",
-        "de": "R$ 2.150,00",
-        "para": "R$ 2.221,00"
+        "atual": "R$ 2.221,00",
+        "lido": "R$ 2.150,00"
       },
       {
         "slug": "celular-samsung-galaxy-a57-256gb-cinza-2",
         "loja": "Amazon",
         "link": "https://link.amazon/B09NMtUSS",
-        "de": "R$ 1.617,98",
-        "para": "R$ 2.221,00"
+        "atual": "R$ 2.221,00",
+        "lido": "R$ 1.617,98"
       },
       {
         "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
         "loja": "Amazon",
         "link": "https://link.amazon/B0cxsOo6f",
-        "de": "R$ 1.487,42",
-        "para": "R$ 1.913,24"
+        "atual": "R$ 1.913,24",
+        "lido": "R$ 1.487,42"
       },
       {
         "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
         "loja": "Amazon",
         "link": "https://link.amazon/B0fRmgyha",
-        "de": "R$ 1.470,38",
-        "para": "R$ 2.099,00"
+        "atual": "R$ 2.099,00",
+        "lido": "R$ 1.470,38"
       },
       {
         "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
         "loja": "Amazon",
         "link": "https://link.amazon/B09Sq7d4e",
-        "de": "R$ 1.512,32",
-        "para": "R$ 2.099,00"
+        "atual": "R$ 2.099,00",
+        "lido": "R$ 1.512,32"
       },
       {
         "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
         "loja": "Amazon",
         "link": "https://link.amazon/B01BqD45T",
-        "de": "R$ 1.327,62",
-        "para": "R$ 2.010,00"
+        "atual": "R$ 2.010,00",
+        "lido": "R$ 1.327,62"
+      },
+      {
+        "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2cAgZxT",
+        "atual": "R$ 1.894,00",
+        "lido": "R$ 2.110,00"
       },
       {
         "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
         "loja": "Amazon",
         "link": "https://link.amazon/B0dDnp4Kg",
-        "de": "R$ 1.650,23",
-        "para": "R$ 2.210,00"
+        "atual": "R$ 2.210,00",
+        "lido": "R$ 1.650,23"
       },
       {
         "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
         "loja": "Outra loja",
         "link": "https://link.amazon/B098ObooL",
-        "de": "R$ 5.949,92",
-        "para": "R$ 8.483,23"
+        "atual": "R$ 8.483,23",
+        "lido": "R$ 5.949,92"
+      },
+      {
+        "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1yVXM5E",
+        "atual": "R$ 2.998,00",
+        "lido": "R$ 3.499,00"
+      },
+      {
+        "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2iaFhf3",
+        "atual": "R$ 2.998,00",
+        "lido": "R$ 3.499,00"
       },
       {
         "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
         "loja": "Amazon",
         "link": "https://link.amazon/B03whGMBe",
-        "de": "R$ 2.463,89",
-        "para": "R$ 4.447,39"
+        "atual": "R$ 4.447,39",
+        "lido": "R$ 2.463,89"
       },
       {
         "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
         "loja": "Amazon",
         "link": "https://link.amazon/B0eDWBHba",
-        "de": "R$ 3.399,06",
-        "para": "R$ 3.798,95"
+        "atual": "R$ 3.798,95",
+        "lido": "R$ 3.399,06"
       },
       {
-        "slug": "amazon-echo-dot-5-geracao-com-alexa-e-som",
-        "loja": "Outra loja",
-        "link": "https://link.amazon/B0h5C2Xke",
-        "de": "R$ 578,99",
-        "para": "R$ 579,01"
+        "slug": "fritadeira-eletrica-afon-12l-bg-forno-oven",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2YpnSfA",
+        "atual": "R$ 476,00",
+        "lido": "R$ 554,38"
+      },
+      {
+        "slug": "medicube-pdrn-pink-collagen-volume-multi-balm-10g",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2FLd15n",
+        "atual": "R$ 65,49",
+        "lido": "R$ 97,35"
       },
       {
         "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
         "loja": "Amazon",
         "link": "https://link.amazon/B03gBwdmU",
-        "de": "R$ 4.767,49",
-        "para": "R$ 4.578,70"
+        "atual": "R$ 4.578,70",
+        "lido": "R$ 4.767,49"
       },
       {
         "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
         "loja": "Amazon",
         "link": "https://link.amazon/B0bOdid5e",
-        "de": "R$ 5.215,65",
-        "para": "R$ 5.214,46"
-      },
-      {
-        "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B02dNIG9s",
-        "de": "R$ 5.167,81",
-        "para": "R$ 5.168,08"
+        "atual": "R$ 5.214,46",
+        "lido": "R$ 5.215,65"
       },
       {
         "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
         "loja": "Amazon",
         "link": "https://link.amazon/B0bELM6O4",
-        "de": "R$ 7.299,00",
-        "para": "R$ 7.499,00"
+        "atual": "R$ 7.499,00",
+        "lido": "R$ 7.299,00"
+      },
+      {
+        "slug": "iphone-17-256-gb-branco-distribuidor-autorizado",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/2t9Qoe6",
+        "atual": "R$ 5.834,00",
+        "lido": "R$ 5.878,00"
       },
       {
         "slug": "iphone-16e-128-gb-preto-distribuidor-autorizado",
         "loja": "Amazon",
         "link": "https://link.amazon/B0hj2pBal",
-        "de": "R$ 3.299,00",
-        "para": "R$ 3.453,28"
+        "atual": "R$ 3.453,28",
+        "lido": "R$ 3.299,00"
       },
       {
         "slug": "apple-iphone-16-128-gb",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B05Xze2Si",
-        "de": "R$ 5.186,94",
-        "para": "R$ 5.221,11"
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/131ADZ2",
+        "atual": "R$ 4.542,00",
+        "lido": "R$ 4.576,00"
       },
       {
         "slug": "apple-iphone-16-128-gb",
         "loja": "Amazon",
         "link": "https://link.amazon/B00GfZWJj",
-        "de": "R$ 4.883,77",
-        "para": "R$ 4.884,41"
+        "atual": "R$ 4.884,41",
+        "lido": "R$ 4.883,77"
       },
       {
         "slug": "apple-iphone-16-128-gb",
         "loja": "Amazon",
         "link": "https://link.amazon/B0gSsCjyT",
-        "de": "R$ 5.110,00",
-        "para": "R$ 5.221,11"
+        "atual": "R$ 5.221,11",
+        "lido": "R$ 5.110,00"
       },
       {
         "slug": "iphone-17e-256gb-preto-distribuidor-autorizado",
         "loja": "Amazon",
         "link": "https://link.amazon/B04whvWJL",
-        "de": "R$ 4.829,00",
-        "para": "R$ 4.887,78"
+        "atual": "R$ 4.887,78",
+        "lido": "R$ 4.829,00"
       },
       {
         "slug": "iphone-17e-256gb-preto-distribuidor-autorizado",
         "loja": "Amazon",
         "link": "https://link.amazon/B01pAp3qR",
-        "de": "R$ 4.633,49",
-        "para": "R$ 5.221,11"
-      },
-      {
-        "slug": "iphone-17e-256gb-preto-distribuidor-autorizado",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B0gJWljEU",
-        "de": "R$ 4.887,78",
-        "para": "R$ 4.961,37"
+        "atual": "R$ 5.221,11",
+        "lido": "R$ 4.633,49"
       },
       {
         "slug": "celular-samsung-galaxy-s26-5g-256gb-5",
         "loja": "Amazon",
         "link": "https://link.amazon/B0bIPnoe1",
-        "de": "R$ 4.105,13",
-        "para": "R$ 6.554,00"
+        "atual": "R$ 6.554,00",
+        "lido": "R$ 4.105,13"
+      }
+    ],
+    "mudaram": [
+      {
+        "slug": "celular-samsung-galaxy-a37-5g-128gb-4",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/21kTHWX",
+        "de": "R$ 1.989,00",
+        "para": "R$ 2.003,00"
+      },
+      {
+        "slug": "kit-maquina-para-tosar-pet-tesoura-pente",
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/6L5XvU7ThA",
+        "de": "R$ 34,99",
+        "para": "R$ 38,99"
+      },
+      {
+        "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1yGd4Kv",
+        "de": "R$ 8.175,00",
+        "para": "R$ 8.114,00"
+      },
+      {
+        "slug": "bb-creambase-corretivo-com-esponja-com-formato",
+        "loja": "Shopee",
+        "link": "https://s.shopee.com.br/7KyGOzRSWh",
+        "de": "R$ 31,99",
+        "para": "R$ 33,99"
+      },
+      {
+        "slug": "iphone-17-256-gb-branco-distribuidor-autorizado",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1uyKpPq",
+        "de": "R$ 6.050,00",
+        "para": "R$ 6.095,00"
+      },
+      {
+        "slug": "iphone-17-256-gb-branco-distribuidor-autorizado",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1cKsiyi",
+        "de": "R$ 5.872,00",
+        "para": "R$ 5.933,00"
       }
     ],
     "barrados": [
+      {
+        "slug": "celular-samsung-galaxy-s26-5g-256gb-12gb-ram-cmera",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/1WPbdmM",
+        "lido": "R$ 977,80",
+        "principal": "R$ 4.665,56"
+      },
       {
         "slug": "celular-samsung-galaxy-s26-5g-256gb-12gb-ram-cmera",
         "loja": "Mercado Livre",
@@ -1324,46 +1391,32 @@
         "principal": "R$ 4.665,56"
       },
       {
-        "slug": "celular-samsung-galaxy-s26-fe-128gb-8gb-ram-tela",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B037xHfGh",
-        "lido": "R$ 576,00",
-        "principal": "R$ 3.554,00"
-      },
-      {
-        "slug": "iphone-18-pro-256gb-preto-somente-esim",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B00i1rCGe",
-        "lido": "R$ 3.346,96",
-        "principal": "R$ 9.499,00"
-      },
-      {
         "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1gtPdfZ",
-        "lido": "R$ 1.780,00",
-        "principal": "R$ 5.898,00"
+        "lido": "R$ 1.991,00",
+        "principal": "R$ 6.999,00"
       },
       {
         "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1vwFpuw",
-        "lido": "R$ 977,80",
-        "principal": "R$ 5.898,00"
+        "lido": "R$ 989,10",
+        "principal": "R$ 6.999,00"
       },
       {
         "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
         "loja": "Mercado Livre",
         "link": "https://meli.la/2R6f1fE",
         "lido": "R$ 1.399,00",
-        "principal": "R$ 5.898,00"
+        "principal": "R$ 6.999,00"
       },
       {
         "slug": "samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1wVtQsx",
         "lido": "R$ 977,80",
-        "principal": "R$ 5.898,00"
+        "principal": "R$ 6.999,00"
       },
       {
         "slug": "ventilador-portatil-de-mesa-com-nebulizacao-2",
@@ -1380,11 +1433,46 @@
         "principal": "R$ 15,19"
       },
       {
-        "slug": "medicube-pdrn-pink-collagen-volume-multi-balm-10g",
-        "loja": "Mercado Livre",
-        "link": "https://meli.la/2FLd15n",
-        "lido": "R$ 45,54",
-        "principal": "R$ 121,79"
+        "slug": "amazon-echo-dot-5-geracao-com-alexa-e-som",
+        "loja": "Outra loja",
+        "link": "https://link.amazon/B0dP1cCZs",
+        "lido": "R$ 19,90",
+        "principal": "R$ 720,72"
+      },
+      {
+        "slug": "amazon-echo-dot-5-geracao-com-alexa-e-som",
+        "loja": "Outra loja",
+        "link": "https://link.amazon/B04dJ4css",
+        "lido": "R$ 19,90",
+        "principal": "R$ 720,72"
+      },
+      {
+        "slug": "amazon-echo-dot-5-geracao-com-alexa-e-som",
+        "loja": "Outra loja",
+        "link": "https://link.amazon/B0h5C2Xke",
+        "lido": "R$ 19,90",
+        "principal": "R$ 720,72"
+      },
+      {
+        "slug": "amazon-alexa-show-5-3a-geracao-cor-preto",
+        "loja": "Outra loja",
+        "link": "https://link.amazon/B09ondv1V",
+        "lido": "R$ 19,90",
+        "principal": "R$ 627,89"
+      },
+      {
+        "slug": "echo-spot-com-alexa-despertador-inteligente-preto",
+        "loja": "Outra loja",
+        "link": "https://link.amazon/B03w4joYd",
+        "lido": "R$ 19,90",
+        "principal": "R$ 846,20"
+      },
+      {
+        "slug": "amazon-echo-dot-max-geracao-mais-recente",
+        "loja": "Outra loja",
+        "link": "https://link.amazon/B0fjVSGPO",
+        "lido": "R$ 19,90",
+        "principal": "R$ 759,01"
       },
       {
         "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
@@ -1399,20 +1487,6 @@
         "link": "https://meli.la/2gL3k5B",
         "lido": "R$ 758,00",
         "principal": "R$ 3.939,00"
-      },
-      {
-        "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B0hT2Qcs8",
-        "lido": "R$ 12.399,00",
-        "principal": "R$ 3.939,00"
-      },
-      {
-        "slug": "ar-condicionado-split-hi-wall-gree-g-side-auto",
-        "loja": "Amazon",
-        "link": "https://link.amazon/B09udojRu",
-        "lido": "R$ 156,00",
-        "principal": "R$ 1.970,00"
       }
     ],
     "semPreco": [
@@ -1452,14 +1526,84 @@
         "link": "https://meli.la/1uKWzjz"
       },
       {
+        "slug": "celular-samsung-galaxy-s25-fe-5g-128gb-2",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B0hInp9wQ"
+      },
+      {
         "slug": "celular-samsung-galaxy-s25-43-5g-512gb-2",
         "loja": "Mercado Livre",
         "link": "https://meli.la/1xaZ7ij"
       },
       {
+        "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B04BKfcOJ"
+      },
+      {
+        "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B02dNIG9s"
+      },
+      {
+        "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B08Vq6QDF"
+      },
+      {
+        "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B0hT2Qcs8"
+      },
+      {
+        "slug": "apple-ipad-11-a3354-wi-fi-128gb-e-6gb-de-ram-color",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B09sobyL3"
+      },
+      {
+        "slug": "iphone-17-256-gb-branco-distribuidor-autorizado",
+        "loja": "Mercado Livre",
+        "link": "https://meli.la/22H6evE"
+      },
+      {
         "slug": "apple-iphone-16-128-gb",
         "loja": "Mercado Livre",
         "link": "https://meli.la/16eNDbQ"
+      },
+      {
+        "slug": "apple-iphone-16-128-gb",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B05Xze2Si"
+      },
+      {
+        "slug": "apple-iphone-16-128-gb",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B03q9GNti"
+      },
+      {
+        "slug": "iphone-17e-256gb-preto-distribuidor-autorizado",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B0gJWljEU"
+      },
+      {
+        "slug": "apple-2025-ipad-air-de-13-polegadas",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B00KS1zMh"
+      },
+      {
+        "slug": "apple-2025-ipad-air-de-13-polegadas",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B017tI3Ka"
+      },
+      {
+        "slug": "apple-2025-ipad-air-de-13-polegadas",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B07JHIMvz"
+      },
+      {
+        "slug": "celular-samsung-galaxy-s26-5g-256gb-5",
+        "loja": "Amazon",
+        "link": "https://link.amazon/B0gZQr6hx"
       }
     ],
     "erros": [
